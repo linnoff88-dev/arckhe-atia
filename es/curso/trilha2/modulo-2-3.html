@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Módulo 2.3 - Marketing digital con IA | ATIA</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#FACC15',
+            dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
+          }
+        }
+      }
+    }
+  </script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+    body { font-family: 'Inter', sans-serif; }
+    .dark body { background-color: #111827; }
+    .topic-explanation { display: none; }
+    .topic-explanation.active { display: block; }
+    html:not(.dark) body { background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #f1f5f9 100%); }
+    html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
+    html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
+    html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
+    html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
+    html:not(.dark) .text-neutral-100 { color: #111827; }
+    html:not(.dark) .text-neutral-300 { color: #4b5563; }
+    html:not(.dark) .text-neutral-400 { color: #6b7280; }
+    html:not(.dark) .text-neutral-500 { color: #9ca3af; }
+    html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
+    html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
+  </style>
+<link href="https://inematds.github.io/ATIA/curso/trilha2/modulo-2-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ATIA/en/curso/trilha2/modulo-2-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ATIA/es/curso/trilha2/modulo-2-3.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<!-- NAVIGATION -->
+<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-14">
+<div class="flex items-center space-x-4">
+<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
+<span class="text-2xl">🎓</span>
+<span class="font-bold text-lg hidden sm:inline">ATIA</span>
+</a>
+<span class="text-neutral-600">|</span>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+</div>
+<div class="flex items-center space-x-1 sm:space-x-2">
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
+<span class="sm:hidden">T1</span>
+<span class="hidden sm:inline">Fundamentos</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html">
+<span class="sm:hidden">T2</span>
+<span class="hidden sm:inline">Aplicación</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
+<span class="sm:hidden">T3</span>
+<span class="hidden sm:inline">Estratégico</span>
+</a>
+<button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- BREADCRUMB -->
+<nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex items-center space-x-2 text-sm text-neutral-400">
+<a class="hover:text-blue-400" href="../../index.html">Inicio</a>
+<span>/</span>
+<a class="hover:text-blue-400" href="index.html">Ruta 2</a>
+<span>/</span>
+<span class="text-blue-400">Módulo 2.3</span>
+</div>
+</nav>
+<!-- HEADER -->
+<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">
+        MÓDULO 2.3
+      </span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">📱 Marketing digital con IA</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Domina las herramientas de IA para crear contenido a gran escala, segmentar audiencias con precisión y automatizar campañas de marketing que convierten más con menos esfuerzo.</p>
+<div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-blue-400">6</div>
+<div class="text-xs text-neutral-400">Temas</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-blue-400">40</div>
+<div class="text-xs text-neutral-400">Minutos</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-blue-400">Interm.</div>
+<div class="text-xs text-neutral-400">Nivel</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-blue-400">Práctico</div>
+<div class="text-xs text-neutral-400">Tipo</div>
+</div>
+</div>
+</div>
+</header>
+<!-- CONTEUDO -->
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+<!-- TOPICO 1 -->
+<section class="mb-16" id="topico-1">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
+<h2 class="text-2xl font-bold">✍️ Generación de contenido</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed">
+        La generación de contenido con IA transformó por completo la forma en que las marcas producen material para sus canales digitales. Las herramientas de IA generativa permiten crear <strong class="text-blue-400">textos para blogs, publicaciones para redes sociales, imágenes para campañas e incluso videos promocionales</strong> en una fracción del tiempo y costo tradicionales. El secreto no es sustituir la creatividad humana, sino amplificarla exponencialmente.
+      </p>
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📝</span> Tipos de contenido con IA
+        </h3>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Publicaciones de blog:</strong> Artículos optimizados para SEO generados a partir de palabras clave y briefs</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Redes sociales:</strong> Carruseles, subtítulos, stories y reels adaptados para cada plataforma</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Anuncios:</strong> Textos para Google Ads, Meta Ads y LinkedIn Ads con variantes para pruebas A/B</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Visual:</strong> Imágenes, banners y miniaturas generados con Midjourney, DALL-E 3 o Canva AI</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Video:</strong> Videos promocionales y de marketing con Kling AI 3.0, Runway y Pika — con audio sincronizado y narrativa multicena a partir de un prompt</span>
+</li>
+</ul>
+</div>
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📊</span> Impacto en cifras
+        </h3>
+<ul class="space-y-2 text-neutral-300">
+<li><strong>5x</strong> más contenido producido con el mismo equipo al adoptar IA generativa</li>
+<li><strong>70%</strong> de reducción en el costo de producción de contenido por pieza</li>
+<li><strong>82%</strong> de los profesionales de marketing ya usan alguna herramienta de IA</li>
+<li><strong>75%</strong> de los videos de marketing se generarán o contarán con asistencia de IA para finales de 2026</li>
+<li><strong>US$ 21 bi</strong> - proyección del mercado de generación de video con IA hasta 2034 (de US$ 1,23 bi en 2025)</li>
+</ul>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> Consejo práctico
+        </h3>
+<p class="text-neutral-300">Crea un prompt maestro para cada tipo de contenido que produces con regularidad. Por ejemplo, para publicaciones de LinkedIn, incluye: tono profesional, formato con gancho + desarrollo + CTA, uso moderado de emojis, hashtags relevantes y extensión ideal. Guarda estos prompts y reutilízalos como plantillas.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
+<h4 class="font-bold text-emerald-400 mb-4">✓ Qué HACER</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Revisar y editar siempre el contenido generado por la IA</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Agregar experiencias personales y datos propios</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Mantener una voz de marca coherente en todos los canales</span>
+</li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h4 class="font-bold text-red-400 mb-4">✗ Qué NO hacer</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Publicar contenido de IA sin revisión humana</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Usar el mismo prompt genérico para todos los tipos de contenido</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Ignorar las pautas de uso de IA de las plataformas</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- TOPICO 2 -->
+<section class="mb-16" id="topico-2">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
+<h2 class="text-2xl font-bold">🎯 Segmentación inteligente</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed">
+        La segmentación tradicional divide a las audiencias en grupos demográficos básicos. La segmentación con IA va mucho más allá: analiza <strong class="text-blue-400">patrones de comportamiento, historial de compras, interacciones con contenido y señales de intención</strong> para crear microsegmentos muy específicos. El resultado son campañas que hablan directamente de las necesidades de cada grupo y aumentan considerablemente las tasas de conversión.
+      </p>
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">🎯</span> Técnicas de segmentación con IA
+        </h3>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Lookalike Audiences:</strong> La IA identifica a personas similares a tus mejores clientes</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Agrupamiento conductual:</strong> Agrupa a los usuarios según patrones de comportamiento, no datos demográficos</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Puntuación predictiva:</strong> Predice qué leads tienen mayor probabilidad de convertir</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Dynamic Segments:</strong> Segmentos que se actualizan automáticamente según datos en tiempo real</span>
+</li>
+</ul>
+</div>
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📊</span> Resultados comprobados
+        </h3>
+<ul class="space-y-2 text-neutral-300">
+<li><strong>3x</strong> mayor tasa de conversión en campañas con segmentación por IA frente a la manual</li>
+<li><strong>50%</strong> de reducción en el costo por adquisición (CPA) con segmentación inteligente</li>
+<li><strong>25%</strong> de aumento en el valor de vida del cliente adquirido a través de segmentos de IA</li>
+</ul>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> Consejo práctico
+        </h3>
+<p class="text-neutral-300">Empieza creando audiencias similares basadas en el 20% de tus mejores clientes. Exporta la lista de correos electrónicos o IDs de los clientes con mayor LTV y usa las herramientas de Meta Ads o Google Ads para encontrar perfiles similares. Esta única acción puede reducir tu CPA en un 30% de inmediato.</p>
+</div>
+</section>
+<!-- TOPICO 3 -->
+<section class="mb-16" id="topico-3">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
+<h2 class="text-2xl font-bold">📊 Analítica con IA</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed">
+        Analytics con IA transforma datos brutos de marketing en <strong class="text-blue-400">insights accionables de forma automática</strong>. En lugar de pasar horas creando informes e intentando interpretar gráficos, las herramientas de IA analizan tus datos, identifican patrones, detectan anomalías y sugieren acciones concretas. La diferencia es tener un analista de datos trabajando 24 horas al día, 7 días a la semana, monitoreando cada métrica relevante.
+      </p>
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">🔍</span> Capacidades de analítica con IA
+        </h3>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Detección de anomalías:</strong> Detecta caídas o picos inusuales en las métricas y envía alertas automáticamente</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Analítica predictiva:</strong> Predice tendencias futuras a partir de datos históricos</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Modelado de atribución:</strong> Identifica qué canales y puntos de contacto realmente generan conversiones</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Consultas en lenguaje natural:</strong> Pregunta en lenguaje natural y recibe respuestas con datos</span>
+</li>
+</ul>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> Consejo práctico
+        </h3>
+<p class="text-neutral-300">Configura alertas inteligentes en Google Analytics 4 o en tu herramienta de BI. Define umbrales para métricas críticas como CPA, tasa de conversión y tasa de rebote. La IA monitorea las 24 horas del día, los 7 días de la semana, y te avisa cuando algo se sale de lo normal, lo que te permite actuar de inmediato antes de que los problemas empeoren.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
+<h4 class="font-bold text-emerald-400 mb-4">✓ Qué HACER</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Definir KPIs claros antes de configurar analytics</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Usar atribución multi-touch para entender el recorrido completo</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Actuar rápidamente sobre los insights generados por la IA</span>
+</li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h4 class="font-bold text-red-400 mb-4">✗ Qué NO hacer</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Confiar únicamente en la atribución del último clic</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Ignorar los datos cualitativos y enfocarse solo en las métricas</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Recopilar datos que nunca vas a analizar</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- TOPICO 4 -->
+<section class="mb-16" id="topico-4">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
+<h2 class="text-2xl font-bold">🤖 Chatbots de marketing</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed">
+        Los chatbots de marketing impulsados por IA no son los bots rígidos del pasado que seguían guiones predefinidos. Los chatbots modernos basados en LLM <strong class="text-blue-400">mantienen conversaciones naturales, entienden el contexto, califican leads en tiempo real y guían a los visitantes hasta la conversión</strong> de forma personalizada. Funcionan como vendedores incansables disponibles las 24 horas del día: nunca pierden la paciencia y aprenden con cada interacción.
+      </p>
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">💬</span> Funciones de un chatbot de marketing
+        </h3>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Calificación de Leads:</strong> Hace preguntas estratégicas para identificar leads potenciales</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Recomendación:</strong> Sugiere productos o servicios según las necesidades expresadas</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Programación:</strong> Agenda demostraciones y reuniones directamente en el calendario del equipo</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Nurturing:</strong> Nutre a los leads con contenido relevante hasta que estén listos para comprar</span>
+</li>
+</ul>
+</div>
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📊</span> Impacto de los chatbots
+        </h3>
+<ul class="space-y-2 text-neutral-300">
+<li><strong>45%</strong> de aumento en la tasa de conversión de sitios que implementan chatbots de IA</li>
+<li><strong>67%</strong> de los consumidores interactuaron con un chatbot en el último año</li>
+<li><strong>80%</strong> de las consultas rutinarias resueltas sin intervención humana</li>
+<li><strong>35%</strong> de reducción en el costo de adquisición de clientes con chatbots calificadores</li>
+</ul>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> Consejo práctico
+        </h3>
+<p class="text-neutral-300">Implementa un chatbot en la página de precios de tu sitio web. Es la página con mayor intención de compra y donde las dudas específicas impiden la conversión. Configura el chatbot para responder sobre planes, diferencias entre paquetes y formas de pago. Este único punto de contacto puede aumentar las conversiones entre un 20% y un 30%.</p>
+</div>
+</section>
+<!-- TOPICO 5 -->
+<section class="mb-16" id="topico-5">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
+<h2 class="text-2xl font-bold">📧 Email marketing con IA</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed">
+        El email marketing sigue siendo uno de los canales con mayor ROI del marketing digital, y la IA lo está haciendo aún más potente. Con inteligencia artificial, cada email puede <strong class="text-blue-400">personalizado individualmente en cuanto al tema, contenido, productos recomendados y horario de envío</strong>. El resultado son campañas que parecen escritas personalmente para cada destinatario, pero se ejecutan automáticamente a gran escala.
+      </p>
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📨</span> IA aplicada al correo electrónico
+        </h3>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Asuntos:</strong> La IA genera y prueba múltiples líneas de asunto para maximizar las aperturas</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Optimización de la hora de envío:</strong> Envía cada email en el horario ideal para cada destinatario</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Contenido dinámico:</strong> Bloques de contenido que cambian según el perfil del lector</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Prevención de la pérdida de clientes:</strong> Identifica a suscriptores a punto de cancelar y activa campañas de retención</span>
+</li>
+</ul>
+</div>
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📊</span> Datos de rendimiento
+        </h3>
+<ul class="space-y-2 text-neutral-300">
+<li><strong>26%</strong> de aumento en la tasa de apertura con asuntos generados por IA</li>
+<li><strong>41%</strong> de aumento en la tasa de clics con contenido personalizado</li>
+<li><strong>$42</strong> de retorno por cada $1 invertido en email marketing optimizado con IA</li>
+<li><strong>14%</strong> de aumento en los ingresos con la optimización de la hora de envío</li>
+</ul>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> Consejo práctico
+        </h3>
+<p class="text-neutral-300">Activa la función de optimización de la hora de envío (send time optimization) en tu plataforma de correo electrónico (Mailchimp, Brevo, ActiveCampaign). Esta función usa IA para enviar cada correo en el momento en que es más probable que el destinatario lo abra. Es una configuración sencilla que genera resultados inmediatos sin ningún costo adicional.</p>
+</div>
+</section>
+<!-- TOPICO 6 -->
+<section class="mb-16" id="topico-6">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
+<h2 class="text-2xl font-bold">📈 ROI y métricas</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed">
+        Medir el retorno de la inversión de las acciones de marketing con IA es fundamental para justificar presupuestos y optimizar la asignación de recursos. La IA no solo ayuda a <strong class="text-blue-400">medir los resultados con mayor precisión</strong>, sino que también permite optimizar campañas en tiempo real y reasignar automáticamente el presupuesto a los canales y creatividades que tienen mejor rendimiento.
+      </p>
+<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
+<span class="mr-2">📊</span> Métricas esenciales
+        </h3>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>ROAS (Return on Ad Spend):</strong> Ingresos generados por cada real invertido en anuncios</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>CAC (costo de adquisición de clientes):</strong> Costo total para adquirir un nuevo cliente</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>LTV (valor del ciclo de vida):</strong> Valor total que genera un cliente a lo largo de la relación</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-blue-400 mt-1">•</span>
+<span><strong>Relación LTV/CAC:</strong> La métrica más importante: relación entre valor y costo de adquisición</span>
+</li>
+</ul>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
+<span class="mr-2">💡</span> Consejo práctico
+        </h3>
+<p class="text-neutral-300">Implementa el cálculo de LTV/CAC para cada canal de adquisición. Un canal puede tener un CAC bajo, pero atraer clientes de bajo valor, mientras que otro canal más caro atrae clientes que permanecen más tiempo y gastan más. La IA puede calcularlo automáticamente y redirigir el presupuesto a los canales con una mejor relación LTV/CAC.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
+<h4 class="font-bold text-emerald-400 mb-4">✓ Qué HACER</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Dar seguimiento al LTV/CAC por canal y campaña</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Usar atribución algorítmica en lugar de last-click</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-emerald-400">✓</span>
+<span>Automatizar el rebalanceo del presupuesto con reglas de IA</span>
+</li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h4 class="font-bold text-red-400 mb-4">✗ Qué NO hacer</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Enfocarse únicamente en métricas de vanidad (likes, followers)</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Tomar decisiones basadas en muestras pequeñas</span>
+</li>
+<li class="flex items-start space-x-2">
+<span class="text-red-400">✗</span>
+<span>Ignorar el costo de la propia herramienta de IA al calcular el ROI</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- RESUMO -->
+<section class="mb-12">
+<div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
+<h2 class="text-2xl font-bold mb-6 flex items-center">
+<span class="mr-3">📋</span> Resumen del módulo
+        </h2>
+<div class="space-y-4 mb-8">
+<div class="flex items-start space-x-3">
+<span class="text-blue-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Generación de contenido</strong>
+<span class="text-neutral-400"> - La IA permite producir 5x más contenido con un 70% menos de costo</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-blue-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Segmentación inteligente</strong>
+<span class="text-neutral-400"> - Los microsegmentos de comportamiento generan 3x más conversiones</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-blue-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Analytics con IA</strong>
+<span class="text-neutral-400"> - Insights automatizados y detección de anomalías en tiempo real</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-blue-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Chatbots de marketing</strong>
+<span class="text-neutral-400"> - Aumento del 45% en la conversión con atención 24/7</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-blue-400 mt-1">✓</span>
+<div>
+<strong class="text-white">Email marketing con IA</strong>
+<span class="text-neutral-400"> - Personalización individual con un ROI de $42 por cada $1 invertido</span>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<span class="text-blue-400 mt-1">✓</span>
+<div>
+<strong class="text-white">ROI y Métricas</strong>
+<span class="text-neutral-400"> - LTV/CAC como métrica central para optimizar el presupuesto</span>
+</div>
+</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-4 mb-8">
+<h3 class="font-semibold text-blue-400 mb-2">Siguiente módulo:</h3>
+<p class="text-neutral-300">2.4 - Ventas automatizadas con IA</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="modulo-2-2.html">
+            ← Módulo anterior
+          </a>
+<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-4.html">
+            Siguiente módulo →
+          </a>
+</div>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="border-t border-dark-600 py-8 mt-16">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
+<p>ATIA - Curso de IA y Oportunidades Digitales - 2026</p>
+</div>
+</footer>
+<!-- SCRIPTS -->
+<script>
+    function toggleTopic(button) {
+      const topicItem = button.closest('.topic-item');
+      const explanation = topicItem.querySelector('.topic-explanation');
+      const moduleCard = button.closest('.bg-dark-800');
+      moduleCard.querySelectorAll('.topic-explanation.active').forEach(exp => {
+        if (exp !== explanation) exp.classList.remove('active');
+      });
+      explanation.classList.toggle('active');
+    }
+
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+    const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+    const html = document.documentElement;
+
+    if (localStorage.getItem('theme') === 'light' || (!localStorage.getItem('theme') && !html.classList.contains('dark'))) {
+      themeToggleDarkIcon.classList.remove('hidden');
+      html.classList.remove('dark');
+    } else {
+      themeToggleLightIcon.classList.remove('hidden');
+    }
+
+    themeToggle.addEventListener('click', () => {
+      themeToggleDarkIcon.classList.toggle('hidden');
+      themeToggleLightIcon.classList.toggle('hidden');
+      html.classList.toggle('dark');
+      localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+    });
+  </script>
+</body>
+</html>

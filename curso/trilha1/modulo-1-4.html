@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Modulo 1.4 - Engenharia de Contexto | ATIA</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } }
+        }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .dark body { background-color: #111827; }
+        html:not(.dark) body { background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #f1f5f9 100%); }
+        html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
+        html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
+        html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
+        html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
+        html:not(.dark) .text-neutral-100 { color: #111827; }
+        html:not(.dark) .text-neutral-300 { color: #4b5563; }
+        html:not(.dark) .text-neutral-400 { color: #6b7280; }
+        html:not(.dark) .text-neutral-500 { color: #9ca3af; }
+        html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
+        html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
+    </style>
+<link href="https://inematds.github.io/ATIA/curso/trilha1/modulo-1-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ATIA/en/curso/trilha1/modulo-1-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ATIA/es/curso/trilha1/modulo-1-4.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha1/modulo-1-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha1/modulo-1-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<!-- NAV -->
+<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-14">
+<div class="flex items-center space-x-4">
+<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
+<span class="text-2xl">🎓</span><span class="font-bold text-lg hidden sm:inline">ATIA</span>
+</a>
+<span class="text-neutral-600">|</span>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+</div>
+<div class="flex items-center space-x-1 sm:space-x-2">
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Aplicacao</span></a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Estrategico</span></a>
+<button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- BREADCRUMB -->
+<nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex items-center space-x-2 text-sm text-neutral-400">
+<a class="hover:text-emerald-400" href="../../index.html">Inicio</a><span>/</span>
+<a class="hover:text-emerald-400" href="index.html">Trilha 1</a><span>/</span>
+<span class="text-emerald-400">Modulo 1.4</span>
+</div>
+</nav>
+<!-- HEADER -->
+<header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MODULO 1.4</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">🧩 Engenharia de Contexto</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">A competencia mais valorizada em IA em 2026. Aprenda a projetar ecossistemas inteligentes que fornecem o contexto certo a IA — memoria, dados, ferramentas e protocolos como MCP — transformando-a de ferramenta reativa em agente verdadeiramente capaz.</p>
+<div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">7</div><div class="text-xs text-neutral-400">Topicos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">45</div><div class="text-xs text-neutral-400">Minutos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Basico</div><div class="text-xs text-neutral-400">Nivel</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Teoria</div><div class="text-xs text-neutral-400">Tipo</div></div>
+</div>
+</div>
+</header>
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+<!-- TOPICO 1 -->
+<section class="mb-16" id="topico-1">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
+<h2 class="text-2xl font-bold">🏗️ Arquitetura Contextual</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed">Enquanto a engenharia de prompt foca em <strong class="text-emerald-400">como voce instrui a IA</strong>, a engenharia de contexto foca em <strong class="text-emerald-400">quais informacoes voce fornece</strong>. Sao complementares: um bom prompt sem contexto adequado e limitado.</p>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center"><span class="mr-2">🏛️</span> Os 4 Pilares da Engenharia de Contexto</h3>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>Gestao de Memoria:</strong> Manter informacoes ao longo do tempo para continuidade</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>Integracao de Dados:</strong> Conectar a IA a multiplas fontes de informacao</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>Orquestracao de Ferramentas:</strong> Permitir que a IA use ferramentas externas</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>Filtragem de Relevancia:</strong> Determinar quais informacoes sao pertinentes</span></li>
+</ul>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Dica Pratica</h3>
+<p class="text-neutral-300">Pense na engenharia de contexto como montar o "escritorio" da sua IA: voce organiza documentos, ferramentas e referencias para que ela trabalhe de forma eficiente, sem precisar pedir tudo a cada interacao.</p>
+</div>
+</section>
+<!-- TOPICO 2 -->
+<section class="mb-16" id="topico-2">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
+<h2 class="text-2xl font-bold">🔍 RAG - Retrieval-Augmented Generation</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed">RAG e uma arquitetura que combina <strong class="text-emerald-400">busca de informacoes</strong> com <strong class="text-emerald-400">geracao de texto pela IA</strong>. Primeiro o sistema busca documentos relevantes numa base de conhecimento, depois usa essas informacoes como contexto para gerar respostas precisas.</p>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center"><span class="mr-2">🔄</span> Como RAG Funciona</h3>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">1.</span><span>Usuario faz uma pergunta ao sistema</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">2.</span><span>Sistema busca documentos relevantes na base de conhecimento</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">3.</span><span>Documentos encontrados sao inseridos como contexto no prompt</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">4.</span><span>IA gera resposta baseada nos documentos reais, reduzindo alucinacoes</span></li>
+</ul>
+</div>
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">📊</span> Por que RAG e Importante</h3>
+<ul class="space-y-2 text-neutral-300">
+<li><strong>Conhecimento atualizado:</strong> A IA acessa dados recentes, nao apenas o treinamento</li>
+<li><strong>Reducao de alucinacoes:</strong> RAG bem implementado reduz alucinacoes em 40-96% (dados de 2025-2026)</li>
+<li><strong>Dados proprietarios:</strong> A IA usa conhecimento especifico da sua empresa com seguranca</li>
+<li><strong>Fontes verificaveis:</strong> Cada resposta pode citar a fonte original</li>
+<li><strong>RAG multimodal:</strong> Em 2026, RAG ja combina texto, imagens e dados estruturados, sendo usado em financas, saude e juridico</li>
+</ul>
+</div>
+</section>
+<!-- TOPICO 3 -->
+<section class="mb-16" id="topico-3">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
+<h2 class="text-2xl font-bold">📐 Embeddings Vetoriais e Busca Semantica</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed">Embeddings sao representacoes numericas (vetores) que capturam o <strong class="text-emerald-400">significado semantico</strong> de textos. Permitem que computadores "entendam" que "cachorro" e "cao" sao similares, possibilitando busca por significado em vez de palavras exatas.</p>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center"><span class="mr-2">🧮</span> Conceito Principal</h3>
+<p class="text-neutral-300 mb-4">Imagine que cada frase ou documento pode ser representado como um ponto num espaco multidimensional. Frases com significados similares ficam proximas nesse espaco, permitindo encontrar conteudo relevante mesmo sem usar as mesmas palavras.</p>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>Modelos de embedding:</strong> OpenAI Ada, Cohere, Sentence-BERT</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>Bancos vetoriais:</strong> Pinecone, Weaviate, Chroma, FAISS</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>Similaridade:</strong> Cosseno, distancia euclidiana</span></li>
+</ul>
+</div>
+</section>
+<!-- TOPICO 4 -->
+<section class="mb-16" id="topico-4">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
+<h2 class="text-2xl font-bold">🕸️ Grafos de Conhecimento</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed">Grafos de conhecimento representam informacoes como uma <strong class="text-emerald-400">rede de entidades conectadas por relacionamentos</strong>. Similar a como o cerebro humano organiza conhecimento, permitindo a IA entender conexoes complexas entre conceitos.</p>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center"><span class="mr-2">🌐</span> Exemplos de Grafos</h3>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>Google Knowledge Graph:</strong> Alimenta as respostas diretas do Google</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>Wikidata:</strong> Base de conhecimento aberta com milhoes de entidades</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>Enterprise KGs:</strong> Grafos internos de empresas com dados proprietarios</span></li>
+</ul>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
+<h4 class="font-bold text-emerald-400 mb-4">✓ Quando usar Grafos</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Dados com muitos relacionamentos</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Perguntas que conectam multiplas entidades</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Descoberta de padroes ocultos</span></li>
+</ul>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h4 class="font-bold text-red-400 mb-4">✗ Quando evitar</h4>
+<ul class="space-y-3 text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Dados simples sem relacionamentos</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Buscas puramente textuais</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Projetos com prazo muito curto</span></li>
+</ul>
+</div>
+</div>
+</section>
+<!-- TOPICO 5 -->
+<section class="mb-16" id="topico-5">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
+<h2 class="text-2xl font-bold">⚡ Function Calling</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed">Function calling e a capacidade da IA de <strong class="text-emerald-400">identificar quando precisa usar uma ferramenta externa</strong> e automaticamente chamar essa funcao. Transforma a IA de chatbot passivo em agente ativo que executa acoes concretas. Em 2025-2026, o Model Context Protocol (MCP) padronizou como essas conexoes funcionam — veja o proximo topico.</p>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center"><span class="mr-2">🔧</span> O que Function Calling Permite</h3>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span>Buscar dados em tempo real (clima, precos, noticias)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span>Fazer calculos precisos via APIs</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span>Integrar com sistemas empresariais (CRM, ERP)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span>Automatizar workflows complexos</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span>Enviar emails, criar documentos, agendar reunioes</span></li>
+</ul>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Dica Pratica</h3>
+<p class="text-neutral-300">Comece com funcoes simples (buscar dados, calcular) e evolua para workflows complexos. Plataformas como n8n, Make.com e Zapier permitem criar function calls sem programacao, e cada vez mais suportam MCP nativamente.</p>
+</div>
+</section>
+<!-- TOPICO 6 -->
+<section class="mb-16" id="topico-6">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
+<h2 class="text-2xl font-bold">🧠 Sistemas de Memoria</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed">Sistemas de memoria permitem que a IA <strong class="text-emerald-400">mantenha e organize informacoes ao longo do tempo</strong>, aprendendo com interacoes passadas e mantendo continuidade em relacionamentos de longo prazo.</p>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center"><span class="mr-2">📦</span> Tipos de Memoria</h3>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>Curto prazo:</strong> Contexto da conversa atual (janela de contexto)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>Longo prazo:</strong> Preferencias, historico, padroes do usuario</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>Episodica:</strong> Eventos e experiencias especificas passadas</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>Semantica:</strong> Conhecimento factual e conceitual organizado</span></li>
+</ul>
+</div>
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">📊</span> Aplicacoes Praticas</h3>
+<ul class="space-y-2 text-neutral-300">
+<li><strong>Atendimento ao cliente:</strong> IA lembra historico do cliente e preferencias</li>
+<li><strong>Assistente pessoal:</strong> Aprende suas rotinas e prioridades ao longo do tempo</li>
+<li><strong>Tutoria:</strong> Adapta conteudo baseado no progresso do aluno</li>
+</ul>
+</div>
+</section>
+<!-- TOPICO 7 -->
+<section class="mb-16" id="topico-7">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">7</span>
+<h2 class="text-2xl font-bold">🔌 MCP - O USB-C dos Agentes de IA</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed">O Model Context Protocol (MCP) e o desenvolvimento mais importante em engenharia de contexto de 2025-2026. Criado pela Anthropic e agora mantido pela Linux Foundation, o MCP e um <strong class="text-emerald-400">protocolo padrao que define como modelos de IA se conectam a ferramentas, APIs, bancos de dados e servicos externos</strong> — como um "USB-C" universal para agentes de IA.</p>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center"><span class="mr-2">🚀</span> Por que o MCP Mudou Tudo</h3>
+<p class="text-neutral-300 mb-4">Antes do MCP, cada sistema de IA precisava de integracoes customizadas para cada ferramenta — como ter um carregador diferente para cada dispositivo. Com MCP, um servidor anuncia suas capacidades a qualquer agente compativel, e o agente sabe usar aquela ferramenta sem configuracao especifica.</p>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>Novembro 2024:</strong> Anthropic lanca o MCP (~100 mil downloads)</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>Marco 2025:</strong> OpenAI adota MCP no ChatGPT Desktop</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>Abril 2025:</strong> Google confirma suporte no Gemini. 8 milhoes de downloads; 5.800+ servidores MCP</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>Dezembro 2025:</strong> MCP e doado a Linux Foundation (AAIF), com OpenAI, Google, Microsoft e AWS como co-fundadores</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">•</span><span><strong>Fevereiro 2026:</strong> 97 milhoes de downloads mensais — crescimento de quase 1000x em 15 meses</span></li>
+</ul>
+</div>
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">🤝</span> MCP e A2A: Protocolos Complementares</h3>
+<ul class="space-y-2 text-neutral-300">
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span><strong>MCP (Model Context Protocol):</strong> Conecta agentes a ferramentas e dados — como um agente "usa" recursos externos</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span><strong>A2A (Agent-to-Agent Protocol):</strong> Criado pelo Google em abril de 2025, padroniza como agentes se comunicam e colaboram entre si</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span>Juntos, esses protocolos formam a infraestrutura da proxima geracao de sistemas de IA, assim como HTTP e TCP/IP formam a base da web</span></li>
+</ul>
+</div>
+<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Dica Pratica</h3>
+<p class="text-neutral-300">Voce nao precisa programar para usar MCP. Ferramentas como Claude Desktop, Cursor e n8n ja suportam MCP nativamente. Experimente instalar um servidor MCP simples (como acesso a arquivos ou busca web) e observe como a IA ganha capacidades novas automaticamente. Ha mais de 10.000 servidores MCP publicos disponiveis para uso.</p>
+</div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
+<h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">⚠️</span> Atencao: Seguranca</h3>
+<p class="text-neutral-300">Pesquisas encontraram vulnerabilidades de injecao em 43% das implementacoes MCP testadas. Sempre use servidores MCP de fontes confiaveis e verifique as permissoes concedidas. O protocolo esta evoluindo rapidamente para resolver essas questoes.</p>
+</div>
+</section>
+<!-- RESUMO -->
+<section class="mb-12">
+<div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">📋</span> Resumo do Modulo</h2>
+<div class="space-y-4 mb-8">
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Arquitetura contextual</strong><span class="text-neutral-400"> - 4 pilares: memoria, dados, ferramentas, relevancia</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">RAG</strong><span class="text-neutral-400"> - Busca + geracao para respostas precisas (reduz alucinacoes em 40-96%)</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Embeddings</strong><span class="text-neutral-400"> - Representacoes vetoriais para busca semantica</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Grafos de conhecimento</strong><span class="text-neutral-400"> - Redes de entidades e relacionamentos</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Function calling</strong><span class="text-neutral-400"> - IA que executa acoes no mundo real</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Sistemas de memoria</strong><span class="text-neutral-400"> - Continuidade e aprendizado ao longo do tempo</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">MCP e A2A</strong><span class="text-neutral-400"> - Protocolos padrao para conectar agentes a ferramentas e entre si</span></div></div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-4 mb-8">
+<h3 class="font-semibold text-emerald-400 mb-2">Proximo Modulo:</h3>
+<p class="text-neutral-300">1.5 - Automacao de Processos Empresariais com IA</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">← Voltar para Trilha</a>
+<a class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors" href="modulo-1-5.html">Proximo Modulo →</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-dark-600 py-8 mt-16">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>ATIA - Oportunidades Digitais com IA - 2026</p></div>
+</footer>
+<script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+        const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+        const html = document.documentElement;
+        if (localStorage.getItem('theme') === 'light') { themeToggleDarkIcon.classList.remove('hidden'); html.classList.remove('dark'); } else { themeToggleLightIcon.classList.remove('hidden'); }
+        themeToggle.addEventListener('click', () => { themeToggleDarkIcon.classList.toggle('hidden'); themeToggleLightIcon.classList.toggle('hidden'); html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light'); });
+    </script>
+</body>
+</html>
