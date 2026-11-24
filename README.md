@@ -1,4 +1,4 @@
-﻿# ðŸŽ“ ATIA - Oportunidades Digitais com IA
+# ðŸŽ“ ATIA - Oportunidades Digitais com IA
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -8,9 +8,9 @@
 
 > **Do Tsunami TecnolÃ³gico Ã s Novas ProfissÃµes: Curso Completo de IA Aplicada**
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Ativo-brightgreen)](https://inematds.github.io/ATIA/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Ativo-brightgreen)](https://linnoff88-dev.github.io/
 [![LicenÃ§a](https://img.shields.io/badge/LicenÃ§a-MIT-blue.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellow)](https://github.com/inematds/ATIA)
+[![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellow)](https://github.com/linnoff88-dev/ATIA)
 
 ---
 
@@ -56,13 +56,13 @@ Baseado no manual "A Tsunami da InteligÃªncia Artificial e as Novas Oportunida
 ## ðŸš€ Acesso ao Curso
 
 ### ðŸŒ Online (GitHub Pages)
-**[Acessar Curso â†’](https://inematds.github.io/ATIA/)**
+**[Acessar Curso â†’](https://linnoff88-dev.github.io/
 
 ### ðŸ’» Local
 
 1. Clone o repositÃ³rio:
 ```bash
-git clone https://github.com/inematds/ATIA.git
+git clone https://github.com/linnoff88-dev/ATIA.git
 cd ATIA
 ```
 
@@ -194,8 +194,8 @@ Este projeto estÃ¡ sob a licenÃ§a MIT. Veja o arquivo [LICENSE](LICENSE) par
 
 ## ðŸ“¬ Contato
 
-**Email:** inematds@gmail.com
-**GitHub:** [@inematds](https://github.com/inematds)
+**Email:** linnoff88-dev@gmail.com
+**GitHub:** [@linnoff88-dev](https://github.com/linnoff88-dev)
 
 ---
 
@@ -226,21 +226,21 @@ Este projeto estÃ¡ sob a licenÃ§a MIT. Veja o arquivo [LICENSE](LICENSE) par
 
 <div align="center">
 
-**[ðŸš€ ComeÃ§ar Curso](https://inematds.github.io/ATIA/)** | **[ðŸ“– DocumentaÃ§Ã£o](docs/)** | **[ðŸ› Reportar Bug](https://github.com/inematds/ATIA/issues)**
+**[ðŸš€ ComeÃ§ar Curso](https://linnoff88-dev.github.io/ | **[ðŸ“– DocumentaÃ§Ã£o](docs/)** | **[ðŸ› Reportar Bug](https://github.com/linnoff88-dev/ATIA/issues)**
 
 ---
 
-Feito com â¤ï¸ por [inematds](https://github.com/inematds) | Powered by **BMad Method**
+Feito com â¤ï¸ por [linnoff88-dev](https://github.com/linnoff88-dev) | Powered by **BMad Method**
 
 </div>
 
-<!-- inema-backlink:v1 -->
-## Mais no INEMA.CLUB
+<!-- ARCKHÉ-backlink:v1 -->
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/2-atia-oportunidades-digitais-com-ia/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
-<!-- /inema-backlink:v1 -->
+- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/2-atia-oportunidades-digitais-com-ia/)
+- [Guia: como aprender inteligÃªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
+<!-- /ARCKHÉ-backlink:v1 -->
 
 ---
 

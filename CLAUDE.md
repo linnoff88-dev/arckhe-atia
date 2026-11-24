@@ -1,10 +1,10 @@
-# CLAUDE.md
+﻿# CLAUDE.md
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Project Overview
 
-ATIA (Aprendizado em Tecnologias de Inteligencia Artificial) is a free online course about AI and digital opportunities. It's a static website hosted on GitHub Pages at https://inematds.github.io/ATIA/.
+ATIA (Aprendizado em Tecnologias de Inteligencia Artificial) is a free online course about AI and digital opportunities. It's a static website hosted on GitHub Pages at https://linnoff88-dev.github.io/
 
 ## Development Commands
 
