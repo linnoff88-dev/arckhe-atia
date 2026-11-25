@@ -1,4 +1,4 @@
-# ðŸŽ“ ATIA - Oportunidades Digitais com IA
+# ê°Å¸Å½â ATIA - Oportunidades Digitais com IA
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,241 +6,241 @@
 </div>
 
 
-> **Do Tsunami TecnolÃ³gico Ã s Novas ProfissÃµes: Curso Completo de IA Aplicada**
+> **Do Tsunami TecnolêÂ³gico êÂ s Novas ProfissêÂµes: Curso Completo de IA Aplicada**
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Ativo-brightgreen)](https://linnoff88-dev.github.io/
-[![LicenÃ§a](https://img.shields.io/badge/LicenÃ§a-MIT-blue.svg)](LICENSE)
+[![LicenêÂ§a](https://img.shields.io/badge/LicenêÂ§a-MIT-blue.svg)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellow)](https://github.com/linnoff88-dev/ATIA)
 
 ---
 
-## ðŸ“– Sobre o Projeto
+## ê°Å¸ââ Sobre o Projeto
 
-**ATIA** (*Aprendizado em Tecnologias de InteligÃªncia Artificial*) Ã© um curso online completo e gratuito sobre InteligÃªncia Artificial e as novas oportunidades que ela cria no mercado digital.
+**ATIA** (*Aprendizado em Tecnologias de InteligêÂªncia Artificial*) êÂ© um curso online completo e gratuito sobre InteligêÂªncia Artificial e as novas oportunidades que ela cria no mercado digital.
 
-Baseado no manual "A Tsunami da InteligÃªncia Artificial e as Novas Oportunidades Digitais" e atualizado com as mais recentes inovaÃ§Ãµes de 2025, incluindo:
+Baseado no manual "A Tsunami da InteligêÂªncia Artificial e as Novas Oportunidades Digitais" e atualizado com as mais recentes inovaêÂ§êÂµes de 2025, incluindo:
 
-- ðŸ¤– **GPT-5, Claude 4, Gemini 2.5 Pro** - Modelos mais recentes
-- ðŸ’¼ **Novas ProfissÃµes 2025** - Prompt Engineer, AI Ethics Specialist, MLOps
-- ðŸ› ï¸ **Ferramentas No-Code** - Zapier Agents, Make.com, Latenode
-- âš–ï¸ **RegulamentaÃ§Ã£o Atual** - EU AI Act, Brazil AI Act
+- ê°Å¸Â¤â **GPT-5, Claude 4, Gemini 2.5 Pro** - Modelos mais recentes
+- ê°Å¸âÂ¼ **Novas ProfissêÂµes 2025** - Prompt Engineer, AI Ethics Specialist, MLOps
+- ê°Å¸âºÂ ê¯Â¸Â **Ferramentas No-Code** - Zapier Agents, Make.com, Latenode
+- ê¢Å¡âê¯Â¸Â **RegulamentaêÂ§êÂ£o Atual** - EU AI Act, Brazil AI Act
 
 ---
 
-## ðŸŽ¯ Estrutura do Curso
+## ê°Å¸Å½Â¯ Estrutura do Curso
 
-### ðŸŒŸ NÃ­vel 1: Fundamentos (4-6 horas)
-1. O Tsunami da IA - Compreendendo a RevoluÃ§Ã£o Digital
-2. TransformaÃ§Ã£o Digital e o Novo Mercado de Trabalho
+### ê°Å¸ÅÅ¸ NêÂ­vel 1: Fundamentos (4-6 horas)
+1. O Tsunami da IA - Compreendendo a RevoluêÂ§êÂ£o Digital
+2. TransformaêÂ§êÂ£o Digital e o Novo Mercado de Trabalho
 3. Engenharia de Prompt - A Nova Linguagem do Futuro
 4. Engenharia de Contexto - Criando Ecossistemas Inteligentes
-5. AutomaÃ§Ã£o de Processos Empresariais com IA
+5. AutomaêÂ§êÂ£o de Processos Empresariais com IA
 
-### âš¡ NÃ­vel 2: AplicaÃ§Ã£o (5-7 horas)
+### ê¢Å¡Â¡ NêÂ­vel 2: AplicaêÂ§êÂ£o (5-7 horas)
 6. GPTs Personalizados e Agentes de IA
-7. As Novas ProfissÃµes da Era da IA
-8. CriaÃ§Ã£o de ConteÃºdo e Marketing Digital com IA
-9. ProspecÃ§Ã£o e Vendas Automatizadas
-10. EducaÃ§Ã£o e Desenvolvimento de Habilidades na Era IA
+7. As Novas ProfissêÂµes da Era da IA
+8. CriaêÂ§êÂ£o de ConteêÂºdo e Marketing Digital com IA
+9. ProspecêÂ§êÂ£o e Vendas Automatizadas
+10. EducaêÂ§êÂ£o e Desenvolvimento de Habilidades na Era IA
 
-### ðŸ‘‘ NÃ­vel 3: EstratÃ©gico (3-4 horas)
-11. Ã‰tica, GovernanÃ§a e Responsabilidade em IA
-12. ImplementaÃ§Ã£o EstratÃ©gica de IA nas OrganizaÃ§Ãµes
+### ê°Å¸ââ NêÂ­vel 3: EstratêÂ©gico (3-4 horas)
+11. êâ°tica, GovernanêÂ§a e Responsabilidade em IA
+12. ImplementaêÂ§êÂ£o EstratêÂ©gica de IA nas OrganizaêÂ§êÂµes
 13. O Futuro do Trabalho e da Sociedade
-14. Guia PrÃ¡tico de ImplementaÃ§Ã£o
+14. Guia PrêÂ¡tico de ImplementaêÂ§êÂ£o
 
-**DuraÃ§Ã£o Total:** 12-15 horas
+**DuraêÂ§êÂ£o Total:** 12-15 horas
 
 ---
 
-## ðŸš€ Acesso ao Curso
+## ê°Å¸Å¡â¬ Acesso ao Curso
 
-### ðŸŒ Online (GitHub Pages)
-**[Acessar Curso â†’](https://linnoff88-dev.github.io/
+### ê°Å¸ÅÂ Online (GitHub Pages)
+**[Acessar Curso ê¢â â](https://linnoff88-dev.github.io/
 
-### ðŸ’» Local
+### ê°Å¸âÂ» Local
 
-1. Clone o repositÃ³rio:
+1. Clone o repositêÂ³rio:
 ```bash
 git clone https://github.com/linnoff88-dev/ATIA.git
 cd ATIA
 ```
 
-2. **IMPORTANTE:** Use um servidor local (necessÃ¡rio para carregar conteÃºdo markdown):
+2. **IMPORTANTE:** Use um servidor local (necessêÂ¡rio para carregar conteêÂºdo markdown):
 
 ```bash
-# OpÃ§Ã£o 1: NPM (recomendado)
+# OpêÂ§êÂ£o 1: NPM (recomendado)
 npm start
 # Acesse: http://localhost:8080
 
-# OpÃ§Ã£o 2: NPM com auto-open
+# OpêÂ§êÂ£o 2: NPM com auto-open
 npm run dev
 
-# OpÃ§Ã£o 3: Python
+# OpêÂ§êÂ£o 3: Python
 python -m http.server 8080
 
-# OpÃ§Ã£o 4: Node.js direto
+# OpêÂ§êÂ£o 4: Node.js direto
 npx http-server -p 8080
 ```
 
-âš ï¸ **Nota:** NÃ£o abra o `index.html` diretamente no navegador (`file://`), pois causarÃ¡ erros de CORS ao carregar os capÃ­tulos markdown.
+ê¢Å¡Â ê¯Â¸Â **Nota:** NêÂ£o abra o `index.html` diretamente no navegador (`file://`), pois causarêÂ¡ erros de CORS ao carregar os capêÂ­tulos markdown.
 
 ---
 
-## ðŸ› ï¸ Tecnologias
+## ê°Å¸âºÂ ê¯Â¸Â Tecnologias
 
-- **HTML5** - Estrutura semÃ¢ntica
-- **CSS3** + **Tailwind CSS** - EstilizaÃ§Ã£o moderna
+- **HTML5** - Estrutura semêÂ¢ntica
+- **CSS3** + **Tailwind CSS** - EstilizaêÂ§êÂ£o moderna
 - **Vanilla JavaScript** - Interatividade sem frameworks
-- **Markdown** - ConteÃºdo dinÃ¢mico
+- **Markdown** - ConteêÂºdo dinêÂ¢mico
 - **GitHub Pages** - Hospedagem gratuita
 
-### CaracterÃ­sticas TÃ©cnicas
+### CaracterêÂ­sticas TêÂ©cnicas
 
-âœ… **JAMstack Architecture** - RÃ¡pido e seguro
-âœ… **Mobile-First Design** - Responsivo em todos os dispositivos
-âœ… **PWA Ready** - Funciona offline
-âœ… **Acessibilidade** - WCAG 2.1 AA compliant
-âœ… **SEO Otimizado** - Meta tags e structured data
-âœ… **Performance** - Lighthouse score >90
+ê¢Åâ¦ **JAMstack Architecture** - RêÂ¡pido e seguro
+ê¢Åâ¦ **Mobile-First Design** - Responsivo em todos os dispositivos
+ê¢Åâ¦ **PWA Ready** - Funciona offline
+ê¢Åâ¦ **Acessibilidade** - WCAG 2.1 AA compliant
+ê¢Åâ¦ **SEO Otimizado** - Meta tags e structured data
+ê¢Åâ¦ **Performance** - Lighthouse score >90
 
 ---
 
-## ðŸ“ Estrutura do Projeto
+## ê°Å¸âÂ Estrutura do Projeto
 
 ```
 ATIA/
-â”œâ”€â”€ index.html              # Landing page
-â”œâ”€â”€ nivel-fundamentos.html  # NÃ­vel 1
-â”œâ”€â”€ nivel-aplicacao.html    # NÃ­vel 2
-â”œâ”€â”€ nivel-estrategico.html  # NÃ­vel 3
-â”œâ”€â”€ capitulo.html           # Template de capÃ­tulo
-â”‚
-â”œâ”€â”€ css/
-â”‚   â””â”€â”€ main.css            # Estilos customizados
-â”‚
-â”œâ”€â”€ js/
-â”‚   â”œâ”€â”€ app.js              # JavaScript principal
-â”‚   â”œâ”€â”€ markdown-loader.js  # Parser de Markdown
-â”‚   â””â”€â”€ progress-tracker.js # Sistema de progresso
-â”‚
-â”œâ”€â”€ content/
-â”‚   â”œâ”€â”€ capitulo-01-tsunami-ia.md
-â”‚   â”œâ”€â”€ capitulo-02-mercado-trabalho.md
-â”‚   â””â”€â”€ ... (14 capÃ­tulos)
-â”‚
-â”œâ”€â”€ data/
-â”‚   â”œâ”€â”€ course-structure.json
-â”‚   â””â”€â”€ video-references.json
-â”‚
-â”œâ”€â”€ assets/
-â”‚   â”œâ”€â”€ images/             # Imagens dos capÃ­tulos
-â”‚   â””â”€â”€ downloads/          # Recursos para download
-â”‚
-â””â”€â”€ docs/
-    â”œâ”€â”€ proposta-curso-atia.md
-    â”œâ”€â”€ frontend-specification.md
-    â””â”€â”€ style-guide.md
+ê¢âÅê¢ââ¬ê¢ââ¬ index.html              # Landing page
+ê¢âÅê¢ââ¬ê¢ââ¬ nivel-fundamentos.html  # NêÂ­vel 1
+ê¢âÅê¢ââ¬ê¢ââ¬ nivel-aplicacao.html    # NêÂ­vel 2
+ê¢âÅê¢ââ¬ê¢ââ¬ nivel-estrategico.html  # NêÂ­vel 3
+ê¢âÅê¢ââ¬ê¢ââ¬ capitulo.html           # Template de capêÂ­tulo
+ê¢ââ
+ê¢âÅê¢ââ¬ê¢ââ¬ css/
+ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ main.css            # Estilos customizados
+ê¢ââ
+ê¢âÅê¢ââ¬ê¢ââ¬ js/
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ app.js              # JavaScript principal
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ markdown-loader.js  # Parser de Markdown
+ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ progress-tracker.js # Sistema de progresso
+ê¢ââ
+ê¢âÅê¢ââ¬ê¢ââ¬ content/
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ capitulo-01-tsunami-ia.md
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ capitulo-02-mercado-trabalho.md
+ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ ... (14 capêÂ­tulos)
+ê¢ââ
+ê¢âÅê¢ââ¬ê¢ââ¬ data/
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ course-structure.json
+ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ video-references.json
+ê¢ââ
+ê¢âÅê¢ââ¬ê¢ââ¬ assets/
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ images/             # Imagens dos capêÂ­tulos
+ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ downloads/          # Recursos para download
+ê¢ââ
+ê¢ââê¢ââ¬ê¢ââ¬ docs/
+    ê¢âÅê¢ââ¬ê¢ââ¬ proposta-curso-atia.md
+    ê¢âÅê¢ââ¬ê¢ââ¬ frontend-specification.md
+    ê¢ââê¢ââ¬ê¢ââ¬ style-guide.md
 ```
 
 ---
 
-## ðŸŽ¨ Design System
+## ê°Å¸Å½Â¨ Design System
 
-Baseado no **FEP Style Guide** com identidade visual por nÃ­vel:
+Baseado no **FEP Style Guide** com identidade visual por nêÂ­vel:
 
-- ðŸŒŸ **Fundamentos:** Verde (Emerald #10B981)
-- âš¡ **AplicaÃ§Ã£o:** Azul (Blue #3B82F6)
-- ðŸ‘‘ **EstratÃ©gico:** Roxo (Purple #8B5CF6)
-
----
-
-## ðŸ“š Para Quem Ã© Este Curso?
-
-- âœ… Profissionais em transiÃ§Ã£o de carreira
-- âœ… EmpresÃ¡rios e gestores buscando automaÃ§Ã£o
-- âœ… Estudantes interessados em novas profissÃµes
-- âœ… Desenvolvedores querendo entender IA
-- âœ… Qualquer pessoa que quer prosperar na era da IA
+- ê°Å¸ÅÅ¸ **Fundamentos:** Verde (Emerald #10B981)
+- ê¢Å¡Â¡ **AplicaêÂ§êÂ£o:** Azul (Blue #3B82F6)
+- ê°Å¸ââ **EstratêÂ©gico:** Roxo (Purple #8B5CF6)
 
 ---
 
-## ðŸ¤ Contribuindo
+## ê°Å¸âÅ¡ Para Quem êÂ© Este Curso?
 
-ContribuiÃ§Ãµes sÃ£o bem-vindas! Para contribuir:
+- ê¢Åâ¦ Profissionais em transiêÂ§êÂ£o de carreira
+- ê¢Åâ¦ EmpresêÂ¡rios e gestores buscando automaêÂ§êÂ£o
+- ê¢Åâ¦ Estudantes interessados em novas profissêÂµes
+- ê¢Åâ¦ Desenvolvedores querendo entender IA
+- ê¢Åâ¦ Qualquer pessoa que quer prosperar na era da IA
+
+---
+
+## ê°Å¸Â¤Â Contribuindo
+
+ContribuiêÂ§êÂµes sêÂ£o bem-vindas! Para contribuir:
 
 1. Fork o projeto
 2. Crie uma branch para sua feature (`git checkout -b feature/NovaFuncionalidade`)
-3. Commit suas mudanÃ§as (`git commit -m 'Adiciona nova funcionalidade'`)
+3. Commit suas mudanêÂ§as (`git commit -m 'Adiciona nova funcionalidade'`)
 4. Push para a branch (`git push origin feature/NovaFuncionalidade`)
 5. Abra um Pull Request
 
-### Ãreas para ContribuiÃ§Ã£o
+### êÂreas para ContribuiêÂ§êÂ£o
 
-- ðŸ“¹ Curadoria de vÃ­deos YouTube
-- ðŸ“ Melhoria de conteÃºdo
-- ðŸŽ¨ Design e UX
-- ðŸ› CorreÃ§Ã£o de bugs
-- ðŸŒ TraduÃ§Ãµes
-- â™¿ Acessibilidade
-
----
-
-## ðŸ“„ LicenÃ§a
-
-Este projeto estÃ¡ sob a licenÃ§a MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+- ê°Å¸âÂ¹ Curadoria de vêÂ­deos YouTube
+- ê°Å¸âÂ Melhoria de conteêÂºdo
+- ê°Å¸Å½Â¨ Design e UX
+- ê°Å¸Ââº CorreêÂ§êÂ£o de bugs
+- ê°Å¸ÅÂ TraduêÂ§êÂµes
+- ê¢â¢Â¿ Acessibilidade
 
 ---
 
-## ðŸ“¬ Contato
+## ê°Å¸ââ LicenêÂ§a
+
+Este projeto estêÂ¡ sob a licenêÂ§a MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+---
+
+## ê°Å¸âÂ¬ Contato
 
 **Email:** linnoff88-dev@gmail.com
 **GitHub:** [@linnoff88-dev](https://github.com/linnoff88-dev)
 
 ---
 
-## ðŸ™ Agradecimentos
+## ê°Å¸â¢Â Agradecimentos
 
 - **BMad Method** - Framework de desenvolvimento
-- **FEP** - InspiraÃ§Ã£o para design system
+- **FEP** - InspiraêÂ§êÂ£o para design system
 - **Comunidade Open Source** - Ferramentas e bibliotecas
 
 ---
 
-## ðŸ“Š Status do Projeto
+## ê°Å¸âÅ  Status do Projeto
 
-- [x] âœ… Proposta e planejamento
-- [x] âœ… Design system e estrutura base
-- [x] âœ… Landing page
-- [x] âœ… Curadoria inicial de vÃ­deos (Cap 1-3)
-- [ ] â³ PÃ¡ginas de nÃ­veis
-- [ ] â³ ConteÃºdo Markdown (14 capÃ­tulos)
-- [ ] â³ Sistema de progresso
-- [ ] â³ Certificado digital
-- [ ] â³ PWA e modo offline
+- [x] ê¢Åâ¦ Proposta e planejamento
+- [x] ê¢Åâ¦ Design system e estrutura base
+- [x] ê¢Åâ¦ Landing page
+- [x] ê¢Åâ¦ Curadoria inicial de vêÂ­deos (Cap 1-3)
+- [ ] ê¢ÂÂ³ PêÂ¡ginas de nêÂ­veis
+- [ ] ê¢ÂÂ³ ConteêÂºdo Markdown (14 capêÂ­tulos)
+- [ ] ê¢ÂÂ³ Sistema de progresso
+- [ ] ê¢ÂÂ³ Certificado digital
+- [ ] ê¢ÂÂ³ PWA e modo offline
 
-**Ãšltima atualizaÃ§Ã£o:** 04/11/2025
-**VersÃ£o:** 0.1.0 (Alpha)
+**êÅ¡ltima atualizaêÂ§êÂ£o:** 04/11/2025
+**VersêÂ£o:** 0.1.0 (Alpha)
 
 ---
 
 <div align="center">
 
-**[ðŸš€ ComeÃ§ar Curso](https://linnoff88-dev.github.io/ | **[ðŸ“– DocumentaÃ§Ã£o](docs/)** | **[ðŸ› Reportar Bug](https://github.com/linnoff88-dev/ATIA/issues)**
+**[ê°Å¸Å¡â¬ ComeêÂ§ar Curso](https://linnoff88-dev.github.io/ | **[ê°Å¸ââ DocumentaêÂ§êÂ£o](docs/)** | **[ê°Å¸Ââº Reportar Bug](https://github.com/linnoff88-dev/ATIA/issues)**
 
 ---
 
-Feito com â¤ï¸ por [linnoff88-dev](https://github.com/linnoff88-dev) | Powered by **BMad Method**
+Feito com ê¢ÂÂ¤ê¯Â¸Â por [linnoff88-dev](https://github.com/linnoff88-dev) | Powered by **BMad Method**
 
 </div>
 
-<!-- ARCKHÉ-backlink:v1 -->
-## Mais no ARCKHÉ AI
+<!-- ARCKHê-backlink:v1 -->
+## Mais no ARCKHê AI
 
-- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/2-atia-oportunidades-digitais-com-ia/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
-<!-- /ARCKHÉ-backlink:v1 -->
+- [Ficha completa deste curso](https://www.ARCKHê AI/cursos/2-atia-oportunidades-digitais-com-ia/)
+- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHê AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHê AI/cursos/)
+<!-- /ARCKHê-backlink:v1 -->
 
 ---
 

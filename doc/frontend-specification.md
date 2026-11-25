@@ -1,16 +1,16 @@
-﻿# âš™ï¸ FEP - Front-End Specification
+ï»¿# ê¢Å¡â¢ê¯Â¸Â FEP - Front-End Specification
 
-> **EspecificaÃ§Ã£o TÃ©cnica de Front-End do projeto FEP (Fundamentos e Engenharia de Prompt)**
+> **EspecificaêÂ§êÂ£o TêÂ©cnica de Front-End do projeto FEP (Fundamentos e Engenharia de Prompt)**
 
 ---
 
-## ðŸ“‹ Ãndice
+## ê°Å¸ââ¹ êÂndice
 
-1. [VisÃ£o Geral](#visÃ£o-geral)
+1. [VisêÂ£o Geral](#visêÂ£o-geral)
 2. [Arquitetura](#arquitetura)
-3. [Stack TecnolÃ³gica](#stack-tecnolÃ³gica)
+3. [Stack TecnolêÂ³gica](#stack-tecnolêÂ³gica)
 4. [Estrutura de Arquivos](#estrutura-de-arquivos)
-5. [Componentes e MÃ³dulos](#componentes-e-mÃ³dulos)
+5. [Componentes e MêÂ³dulos](#componentes-e-mêÂ³dulos)
 6. [Sistema de Dados](#sistema-de-dados)
 7. [Interatividade e JavaScript](#interatividade-e-javascript)
 8. [Responsividade e Layout](#responsividade-e-layout)
@@ -18,22 +18,22 @@
 10. [SEO e Meta Tags](#seo-e-meta-tags)
 11. [Acessibilidade](#acessibilidade)
 12. [Build e Deploy](#build-e-deploy)
-13. [PrÃ³ximos Passos](#prÃ³ximos-passos)
+13. [PrêÂ³ximos Passos](#prêÂ³ximos-passos)
 
 ---
 
-## ðŸŽ¯ VisÃ£o Geral
+## ê°Å¸Å½Â¯ VisêÂ£o Geral
 
-### PropÃ³sito
+### PropêÂ³sito
 
-O FEP (Fundamentos e Engenharia de Prompt) Ã© uma plataforma educacional estÃ¡tica que oferece um curso completo e gratuito de Engenharia de Prompt, estruturado em trÃªs nÃ­veis de aprendizado.
+O FEP (Fundamentos e Engenharia de Prompt) êÂ© uma plataforma educacional estêÂ¡tica que oferece um curso completo e gratuito de Engenharia de Prompt, estruturado em trêÂªs nêÂ­veis de aprendizado.
 
-### Tipo de AplicaÃ§Ã£o
+### Tipo de AplicaêÂ§êÂ£o
 
 **Static Website / SPA Hybrid**
-- PÃ¡ginas HTML estÃ¡ticas com conteÃºdo dinÃ¢mico carregado via JavaScript
-- Sem backend (conteÃºdo em arquivos Markdown e JavaScript)
-- RenderizaÃ§Ã£o client-side
+- PêÂ¡ginas HTML estêÂ¡ticas com conteêÂºdo dinêÂ¢mico carregado via JavaScript
+- Sem backend (conteêÂºdo em arquivos Markdown e JavaScript)
+- RenderizaêÂ§êÂ£o client-side
 
 ### Tecnologia Principal
 
@@ -44,54 +44,54 @@ O FEP (Fundamentos e Engenharia de Prompt) Ã© uma plataforma educacional estÃ
 
 ---
 
-## ðŸ—ï¸ Arquitetura
+## ê°Å¸Ââê¯Â¸Â Arquitetura
 
 ### Modelo de Arquitetura
 
 **JAMstack Simplificado**
-- **J**avaScript: LÃ³gica e interatividade client-side
-- **M**arkdown: ConteÃºdo dos mÃ³dulos
+- **J**avaScript: LêÂ³gica e interatividade client-side
+- **M**arkdown: ConteêÂºdo dos mêÂ³dulos
 - **Static Files**: HTML, CSS, JS hospedados diretamente
 
 ### Fluxo de Dados
 
 ```
-[Markdown Files] â†’ [Parser (remark/unified)] â†’ [JavaScript Data Objects]
-                                                        â†“
-                                            [RenderizaÃ§Ã£o DinÃ¢mica]
-                                                        â†“
+[Markdown Files] ê¢â â [Parser (remark/unified)] ê¢â â [JavaScript Data Objects]
+                                                        ê¢â â
+                                            [RenderizaêÂ§êÂ£o DinêÂ¢mica]
+                                                        ê¢â â
                                                    [DOM/HTML]
 ```
 
-### PadrÃ£o de RenderizaÃ§Ã£o
+### PadrêÂ£o de RenderizaêÂ§êÂ£o
 
-1. **PÃ¡ginas EstÃ¡ticas**: `index.html`, `nivel-*.html`, `exercicios.html`, etc.
-2. **ConteÃºdo DinÃ¢mico**: MÃ³dulos carregados de arquivos `.md` via JavaScript
-3. **Modais**: ConteÃºdo renderizado dinamicamente em overlay
-4. **PÃ¡ginas de Detalhes**: `topico-detalhes.html` com query params
+1. **PêÂ¡ginas EstêÂ¡ticas**: `index.html`, `nivel-*.html`, `exercicios.html`, etc.
+2. **ConteêÂºdo DinêÂ¢mico**: MêÂ³dulos carregados de arquivos `.md` via JavaScript
+3. **Modais**: ConteêÂºdo renderizado dinamicamente em overlay
+4. **PêÂ¡ginas de Detalhes**: `topico-detalhes.html` com query params
 
 ---
 
-## ðŸ› ï¸ Stack TecnolÃ³gica
+## ê°Å¸âºÂ ê¯Â¸Â Stack TecnolêÂ³gica
 
 ### Core Technologies
 
-| Tecnologia | VersÃ£o | Uso |
+| Tecnologia | VersêÂ£o | Uso |
 |------------|--------|-----|
-| **HTML5** | - | Estrutura semÃ¢ntica |
+| **HTML5** | - | Estrutura semêÂ¢ntica |
 | **CSS3** | - | Estilos customizados |
-| **JavaScript (ES6+)** | - | LÃ³gica e interatividade |
+| **JavaScript (ES6+)** | - | LêÂ³gica e interatividade |
 | **Tailwind CSS** | Latest (CDN) | Utility-first styling |
-| **Markdown** | - | ConteÃºdo dos mÃ³dulos |
+| **Markdown** | - | ConteêÂºdo dos mêÂ³dulos |
 
-### Libraries e DependÃªncias
+### Libraries e DependêÂªncias
 
 #### Front-End
 
 1. **Tailwind CSS**
    - **Source**: CDN (`https://cdn.tailwindcss.com`)
-   - **Purpose**: Utility classes para estilizaÃ§Ã£o rÃ¡pida
-   - **Configuration**: Via `tailwind.config` inline (se necessÃ¡rio)
+   - **Purpose**: Utility classes para estilizaêÂ§êÂ£o rêÂ¡pida
+   - **Configuration**: Via `tailwind.config` inline (se necessêÂ¡rio)
 
 2. **Google Fonts - Inter**
    - **Source**: Google Fonts CDN
@@ -107,12 +107,12 @@ O FEP (Fundamentos e Engenharia de Prompt) Ã© uma plataforma educacional estÃ
 
 2. **Markdown Tree Parser**
    - **Package**: `@kayvan/markdown-tree-parser`
-   - **Purpose**: Estruturar conteÃºdo Markdown em Ã¡rvore navegÃ¡vel
+   - **Purpose**: Estruturar conteêÂºdo Markdown em êÂ¡rvore navegêÂ¡vel
 
 #### Utilities
 
 1. **Lodash** (opcional)
-   - FunÃ§Ãµes utilitÃ¡rias
+   - FunêÂ§êÂµes utilitêÂ¡rias
    - FP (Functional Programming) module
 
 ### Dev Dependencies
@@ -130,81 +130,81 @@ O FEP (Fundamentos e Engenharia de Prompt) Ã© uma plataforma educacional estÃ
 
 ---
 
-## ðŸ“ Estrutura de Arquivos
+## ê°Å¸âÂ Estrutura de Arquivos
 
-### DiretÃ³rio Root
+### DiretêÂ³rio Root
 
 ```
 FEP/
-â”œâ”€â”€ index.html                  # Homepage principal
-â”œâ”€â”€ nivel-iniciante.html        # PÃ¡gina do nÃ­vel Iniciante
-â”œâ”€â”€ nivel-tecnico.html          # PÃ¡gina do nÃ­vel TÃ©cnico
-â”œâ”€â”€ nivel-masterclass.html      # PÃ¡gina do nÃ­vel Masterclass
-â”œâ”€â”€ exercicios.html             # PÃ¡gina de exercÃ­cios
-â”œâ”€â”€ recursos.html               # PÃ¡gina de recursos adicionais
-â”œâ”€â”€ 100-prompts.html            # Biblioteca de 100 prompts
-â”œâ”€â”€ topico-detalhes.html        # Template para pÃ¡ginas de tÃ³pico
-â”‚
-â”œâ”€â”€ styles.css                  # Estilos customizados globais
-â”œâ”€â”€ script.js                   # JavaScript global
-â”œâ”€â”€ topicos-data.js             # Dados de todos os tÃ³picos
-â”œâ”€â”€ topicos-modal.js            # LÃ³gica do modal de tÃ³picos
-â”œâ”€â”€ prompts-data.js             # Dados dos prompts (100 prompts)
-â”œâ”€â”€ prompts-app.js              # LÃ³gica da app de prompts
-â”‚
-â”œâ”€â”€ conteudo/                   # ConteÃºdo Markdown dos mÃ³dulos
-â”‚   â”œâ”€â”€ modulo1-fundamentos-llms.md
-â”‚   â”œâ”€â”€ modulo2-tecnicas-fundamentais.md
-â”‚   â”œâ”€â”€ modulo3-tecnicas-avancadas.md
-â”‚   â”œâ”€â”€ ...
-â”‚   â””â”€â”€ modulo8-etica-seguranca.md
-â”‚
-â”œâ”€â”€ docs/                       # DocumentaÃ§Ã£o do projeto
-â”‚   â”œâ”€â”€ prd.md
-â”‚   â”œâ”€â”€ architecture.md
-â”‚   â”œâ”€â”€ style-guide.md
-â”‚   â””â”€â”€ frontend-specification.md
-â”‚
-â”œâ”€â”€ .bmad-core/                 # ConfiguraÃ§Ã£o BMad
-â”œâ”€â”€ node_modules/               # DependÃªncias npm
-â”œâ”€â”€ package.json                # ConfiguraÃ§Ã£o npm
-â””â”€â”€ README.md                   # DocumentaÃ§Ã£o principal
+ê¢âÅê¢ââ¬ê¢ââ¬ index.html                  # Homepage principal
+ê¢âÅê¢ââ¬ê¢ââ¬ nivel-iniciante.html        # PêÂ¡gina do nêÂ­vel Iniciante
+ê¢âÅê¢ââ¬ê¢ââ¬ nivel-tecnico.html          # PêÂ¡gina do nêÂ­vel TêÂ©cnico
+ê¢âÅê¢ââ¬ê¢ââ¬ nivel-masterclass.html      # PêÂ¡gina do nêÂ­vel Masterclass
+ê¢âÅê¢ââ¬ê¢ââ¬ exercicios.html             # PêÂ¡gina de exercêÂ­cios
+ê¢âÅê¢ââ¬ê¢ââ¬ recursos.html               # PêÂ¡gina de recursos adicionais
+ê¢âÅê¢ââ¬ê¢ââ¬ 100-prompts.html            # Biblioteca de 100 prompts
+ê¢âÅê¢ââ¬ê¢ââ¬ topico-detalhes.html        # Template para pêÂ¡ginas de têÂ³pico
+ê¢ââ
+ê¢âÅê¢ââ¬ê¢ââ¬ styles.css                  # Estilos customizados globais
+ê¢âÅê¢ââ¬ê¢ââ¬ script.js                   # JavaScript global
+ê¢âÅê¢ââ¬ê¢ââ¬ topicos-data.js             # Dados de todos os têÂ³picos
+ê¢âÅê¢ââ¬ê¢ââ¬ topicos-modal.js            # LêÂ³gica do modal de têÂ³picos
+ê¢âÅê¢ââ¬ê¢ââ¬ prompts-data.js             # Dados dos prompts (100 prompts)
+ê¢âÅê¢ââ¬ê¢ââ¬ prompts-app.js              # LêÂ³gica da app de prompts
+ê¢ââ
+ê¢âÅê¢ââ¬ê¢ââ¬ conteudo/                   # ConteêÂºdo Markdown dos mêÂ³dulos
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ modulo1-fundamentos-llms.md
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ modulo2-tecnicas-fundamentais.md
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ modulo3-tecnicas-avancadas.md
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ ...
+ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ modulo8-etica-seguranca.md
+ê¢ââ
+ê¢âÅê¢ââ¬ê¢ââ¬ docs/                       # DocumentaêÂ§êÂ£o do projeto
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ prd.md
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ architecture.md
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ style-guide.md
+ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ frontend-specification.md
+ê¢ââ
+ê¢âÅê¢ââ¬ê¢ââ¬ .bmad-core/                 # ConfiguraêÂ§êÂ£o BMad
+ê¢âÅê¢ââ¬ê¢ââ¬ node_modules/               # DependêÂªncias npm
+ê¢âÅê¢ââ¬ê¢ââ¬ package.json                # ConfiguraêÂ§êÂ£o npm
+ê¢ââê¢ââ¬ê¢ââ¬ README.md                   # DocumentaêÂ§êÂ£o principal
 ```
 
 ### Arquivos HTML Principais
 
-| Arquivo | PropÃ³sito |
+| Arquivo | PropêÂ³sito |
 |---------|-----------|
-| `index.html` | Landing page com hero, cards de nÃ­veis, sobre |
-| `nivel-iniciante.html` | MÃ³dulos 1-2 (Iniciante) |
-| `nivel-tecnico.html` | MÃ³dulos 3-5 (TÃ©cnico) |
-| `nivel-masterclass.html` | MÃ³dulos 6-8 (Masterclass) |
-| `topico-detalhes.html` | Template para pÃ¡ginas individuais de tÃ³pico |
-| `exercicios.html` | Lista de exercÃ­cios prÃ¡ticos |
+| `index.html` | Landing page com hero, cards de nêÂ­veis, sobre |
+| `nivel-iniciante.html` | MêÂ³dulos 1-2 (Iniciante) |
+| `nivel-tecnico.html` | MêÂ³dulos 3-5 (TêÂ©cnico) |
+| `nivel-masterclass.html` | MêÂ³dulos 6-8 (Masterclass) |
+| `topico-detalhes.html` | Template para pêÂ¡ginas individuais de têÂ³pico |
+| `exercicios.html` | Lista de exercêÂ­cios prêÂ¡ticos |
 | `recursos.html` | Recursos adicionais (ferramentas, links) |
 | `100-prompts.html` | Biblioteca de prompts com filtros |
 
 ### Arquivos JavaScript
 
-| Arquivo | PropÃ³sito | DependÃªncias |
+| Arquivo | PropêÂ³sito | DependêÂªncias |
 |---------|-----------|--------------|
-| `script.js` | JavaScript global (nav, animaÃ§Ãµes, progress tracking) | - |
-| `topicos-data.js` | Objeto com dados de todos os tÃ³picos | - |
-| `topicos-modal.js` | LÃ³gica para abrir/fechar modais e renderizar Markdown | `topicos-data.js` |
-| `prompts-app.js` | LÃ³gica da app de 100 prompts (filtros, busca, favoritos) | `prompts-data.js` |
+| `script.js` | JavaScript global (nav, animaêÂ§êÂµes, progress tracking) | - |
+| `topicos-data.js` | Objeto com dados de todos os têÂ³picos | - |
+| `topicos-modal.js` | LêÂ³gica para abrir/fechar modais e renderizar Markdown | `topicos-data.js` |
+| `prompts-app.js` | LêÂ³gica da app de 100 prompts (filtros, busca, favoritos) | `prompts-data.js` |
 | `prompts-data.js` | Array de objetos com os 100 prompts | - |
 
 ### Arquivos Python (Scripts Auxiliares)
 
-| Arquivo | PropÃ³sito |
+| Arquivo | PropêÂ³sito |
 |---------|-----------|
-| `add-topic-buttons.py` | Adiciona botÃµes Modal/PÃ¡gina aos tÃ³picos |
-| `list-modules-topics.py` | Lista mÃ³dulos e tÃ³picos para debug |
-| `extract-content-to-md.py` | Extrai conteÃºdo para Markdown |
+| `add-topic-buttons.py` | Adiciona botêÂµes Modal/PêÂ¡gina aos têÂ³picos |
+| `list-modules-topics.py` | Lista mêÂ³dulos e têÂ³picos para debug |
+| `extract-content-to-md.py` | Extrai conteêÂºdo para Markdown |
 
 ---
 
-## ðŸ§© Componentes e MÃ³dulos
+## ê°Å¸Â§Â© Componentes e MêÂ³dulos
 
 ### 1. Navigation Component
 
@@ -241,13 +241,13 @@ FEP/
 **Estrutura**:
 ```html
 <section class="bg-gradient-to-br from-blue-600 via-blue-700 to-purple-700">
-  <h1>TÃ­tulo Principal</h1>
-  <p>SubtÃ­tulo</p>
+  <h1>TêÂ­tulo Principal</h1>
+  <p>SubtêÂ­tulo</p>
   <a href="#niveis" class="cta-button">CTA</a>
 </section>
 ```
 
-**CaracterÃ­sticas**:
+**CaracterêÂ­sticas**:
 - Gradiente de fundo
 - Texto centralizado
 - CTA com scroll suave
@@ -258,23 +258,23 @@ FEP/
 
 **Arquivo**: `index.html`
 
-**Componente ReusÃ¡vel**: 3 instÃ¢ncias (Iniciante, TÃ©cnico, Masterclass)
+**Componente ReusêÂ¡vel**: 3 instêÂ¢ncias (Iniciante, TêÂ©cnico, Masterclass)
 
 **Estrutura**:
 ```html
 <div class="level-card bg-gradient-to-br from-[color]-50 to-white">
   <div class="text-6xl">[Emoji]</div>
-  <h3>[TÃ­tulo]</h3>
+  <h3>[TêÂ­tulo]</h3>
   <div class="badge-[nivel]">[Horas]</div>
-  <p>[DescriÃ§Ã£o]</p>
-  <ul>[TÃ³picos]</ul>
+  <p>[DescriêÂ§êÂ£o]</p>
+  <ul>[TêÂ³picos]</ul>
   <a href="nivel-[nome].html" class="btn-[nivel]">CTA</a>
 </div>
 ```
 
 **Estados**:
 - Default
-- Hover (elevaÃ§Ã£o + sombra)
+- Hover (elevaêÂ§êÂ£o + sombra)
 - Focus (outline)
 
 ---
@@ -283,37 +283,37 @@ FEP/
 
 **Arquivo**: `nivel-*.html`
 
-**RenderizaÃ§Ã£o**: DinÃ¢mica via JavaScript
+**RenderizaêÂ§êÂ£o**: DinêÂ¢mica via JavaScript
 
 **Estrutura**:
 ```html
 <div class="module-card border-2 border-[nivel]-200">
-  <span class="badge-[nivel]">[NÃ­vel]</span>
-  <h3>[TÃ­tulo do MÃ³dulo]</h3>
-  <p>[DescriÃ§Ã£o breve]</p>
+  <span class="badge-[nivel]">[NêÂ­vel]</span>
+  <h3>[TêÂ­tulo do MêÂ³dulo]</h3>
+  <p>[DescriêÂ§êÂ£o breve]</p>
 
-  <!-- Lista de tÃ³picos -->
+  <!-- Lista de têÂ³picos -->
   <ul id="modulo-N-topicos">
     <li class="topic-item">
-      <strong>[TÃ³pico]</strong>
+      <strong>[TêÂ³pico]</strong>
       <div class="topic-buttons">
-        <button class="btn-modal">ðŸ“– Ver em Modal</button>
-        <a href="topico-detalhes.html?id=X" class="btn-page">ðŸ“„ Abrir PÃ¡gina</a>
+        <button class="btn-modal">ê°Å¸ââ Ver em Modal</button>
+        <a href="topico-detalhes.html?id=X" class="btn-page">ê°Å¸ââ Abrir PêÂ¡gina</a>
       </div>
-      <div class="topic-explanation hidden">[ExplicaÃ§Ã£o]</div>
+      <div class="topic-explanation hidden">[ExplicaêÂ§êÂ£o]</div>
     </li>
   </ul>
 
-  <!-- BotÃ£o expandir (se > 5 tÃ³picos) -->
-  <button class="expand-topics">Ver todos os tÃ³picos (N) â–¼</button>
+  <!-- BotêÂ£o expandir (se > 5 têÂ³picos) -->
+  <button class="expand-topics">Ver todos os têÂ³picos (N) ê¢âÂ¼</button>
 </div>
 ```
 
 **Funcionalidades**:
-1. **BotÃ£o Modal**: Abre conteÃºdo em modal overlay
-2. **BotÃ£o PÃ¡gina**: Navega para pÃ¡gina dedicada
-3. **Expand/Collapse**: Mostra/oculta tÃ³picos extras
-4. **ExplicaÃ§Ã£o Toggle**: Toggle inline de explicaÃ§Ã£o breve
+1. **BotêÂ£o Modal**: Abre conteêÂºdo em modal overlay
+2. **BotêÂ£o PêÂ¡gina**: Navega para pêÂ¡gina dedicada
+3. **Expand/Collapse**: Mostra/oculta têÂ³picos extras
+4. **ExplicaêÂ§êÂ£o Toggle**: Toggle inline de explicaêÂ§êÂ£o breve
 
 ---
 
@@ -326,24 +326,24 @@ FEP/
 <div id="modal" class="fixed inset-0 bg-black bg-opacity-50 hidden">
   <div class="modal-container bg-white rounded-lg max-w-4xl">
     <div class="modal-header">
-      <h2 id="modalTitulo">[TÃ­tulo]</h2>
-      <button id="closeModal">Ã—</button>
+      <h2 id="modalTitulo">[TêÂ­tulo]</h2>
+      <button id="closeModal">êâ</button>
     </div>
     <div id="modalConteudoCompleto" class="modal-body">
-      <!-- ConteÃºdo Markdown renderizado -->
+      <!-- ConteêÂºdo Markdown renderizado -->
     </div>
   </div>
 </div>
 ```
 
 **Funcionalidades**:
-- Abrir modal via botÃ£o "ðŸ“– Ver em Modal"
+- Abrir modal via botêÂ£o "ê°Å¸ââ Ver em Modal"
 - Fechar via:
-  - BotÃ£o Ã— (close)
+  - BotêÂ£o êâ (close)
   - Clique fora do modal (overlay)
   - Tecla ESC
 - Scroll interno
-- RenderizaÃ§Ã£o de Markdown â†’ HTML
+- RenderizaêÂ§êÂ£o de Markdown ê¢â â HTML
 
 **JavaScript**:
 ```javascript
@@ -363,11 +363,11 @@ function abrirModalTopico(topicoId) {
 **URL Pattern**: `topico-detalhes.html?id=modulo1-fundamentos-llms`
 
 **Funcionalidades**:
-- Query param `id` identifica o tÃ³pico
+- Query param `id` identifica o têÂ³pico
 - JavaScript carrega dados de `topicos-data.js`
-- Breadcrumb dinÃ¢mico
-- RenderizaÃ§Ã£o de Markdown
-- BotÃµes de navegaÃ§Ã£o (anterior/prÃ³ximo)
+- Breadcrumb dinêÂ¢mico
+- RenderizaêÂ§êÂ£o de Markdown
+- BotêÂµes de navegaêÂ§êÂ£o (anterior/prêÂ³ximo)
 
 ---
 
@@ -396,8 +396,8 @@ function abrirModalTopico(topicoId) {
 ```
 
 **Funcionalidades**:
-1. **Filtros**: Por categoria (Criativo, TÃ©cnico, AnÃ¡lise, etc.)
-2. **Busca**: Texto livre nos tÃ­tulos e conteÃºdo
+1. **Filtros**: Por categoria (Criativo, TêÂ©cnico, AnêÂ¡lise, etc.)
+2. **Busca**: Texto livre nos têÂ­tulos e conteêÂºdo
 3. **Favoritos**: LocalStorage para salvar favoritos
 4. **Copy to Clipboard**: Copiar prompt com um clique
 
@@ -408,8 +408,8 @@ const promptsData = [
   {
     id: 1,
     categoria: "criativo",
-    titulo: "Gerador de HistÃ³rias",
-    prompt: "Crie uma histÃ³ria sobre...",
+    titulo: "Gerador de HistêÂ³rias",
+    prompt: "Crie uma histêÂ³ria sobre...",
     tags: ["storytelling", "criatividade"]
   },
   // ...
@@ -420,12 +420,12 @@ const promptsData = [
 
 ### 8. Breadcrumbs
 
-**Arquivo**: Inline em pÃ¡ginas de detalhe
+**Arquivo**: Inline em pêÂ¡ginas de detalhe
 
 **Estrutura**:
 ```html
 <nav class="breadcrumb">
-  <a href="index.html">InÃ­cio</a>
+  <a href="index.html">InêÂ­cio</a>
   <span>/</span>
   <a href="nivel-iniciante.html">Iniciante</a>
   <span>/</span>
@@ -433,7 +433,7 @@ const promptsData = [
 </nav>
 ```
 
-**GeraÃ§Ã£o DinÃ¢mica**: Via JavaScript baseado na pÃ¡gina atual
+**GeraêÂ§êÂ£o DinêÂ¢mica**: Via JavaScript baseado na pêÂ¡gina atual
 
 ---
 
@@ -442,16 +442,16 @@ const promptsData = [
 **Arquivo**: `script.js`
 
 **Funcionalidades**:
-- Rastreia mÃ³dulos visitados (LocalStorage)
+- Rastreia mêÂ³dulos visitados (LocalStorage)
 - Atualiza barra de progresso
-- Marca mÃ³dulos como "visitados" com checkmark
+- Marca mêÂ³dulos como "visitados" com checkmark
 
 **Estrutura**:
 ```html
 <div class="progress-bar" data-total="8">
   <div class="progress-fill" style="width: 0%"></div>
 </div>
-<p>Progresso: <span id="progress-text">0/8</span> mÃ³dulos</p>
+<p>Progresso: <span id="progress-text">0/8</span> mêÂ³dulos</p>
 ```
 
 **JavaScript**:
@@ -476,7 +476,7 @@ function trackModuleVisit(moduleId) {
 <footer class="bg-gray-900 text-white py-12">
   <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
     <div><!-- Sobre --></div>
-    <div><!-- Links RÃ¡pidos --></div>
+    <div><!-- Links RêÂ¡pidos --></div>
     <div><!-- Comunidade --></div>
   </div>
   <div class="border-t pt-8 text-center">
@@ -487,11 +487,11 @@ function trackModuleVisit(moduleId) {
 
 ---
 
-## ðŸ’¾ Sistema de Dados
+## ê°Å¸âÂ¾ Sistema de Dados
 
 ### Formato de Dados
 
-#### 1. TÃ³picos (MÃ³dulos)
+#### 1. TêÂ³picos (MêÂ³dulos)
 
 **Arquivo**: `topicos-data.js`
 
@@ -503,13 +503,13 @@ const topicosData = {
     titulo: "Fundamentos de LLMs",
     nivel: "iniciante",
     modulo: 1,
-    descricao: "DescriÃ§Ã£o breve do mÃ³dulo",
+    descricao: "DescriêÂ§êÂ£o breve do mêÂ³dulo",
     duracao: "4-5 horas",
     topicos: [
       {
-        nome: "O que sÃ£o LLMs",
-        explicacao: "Breve explicaÃ§Ã£o inline",
-        conteudo: "# O que sÃ£o LLMs\n\n[ConteÃºdo Markdown completo]"
+        nome: "O que sêÂ£o LLMs",
+        explicacao: "Breve explicaêÂ§êÂ£o inline",
+        conteudo: "# O que sêÂ£o LLMs\n\n[ConteêÂºdo Markdown completo]"
       },
       // ...
     ]
@@ -518,9 +518,9 @@ const topicosData = {
 };
 ```
 
-**Fonte de Dados**: ExtraÃ­do de arquivos Markdown em `conteudo/`
+**Fonte de Dados**: ExtraêÂ­do de arquivos Markdown em `conteudo/`
 
-**Parsing**: Scripts Python processam `.md` â†’ `.js`
+**Parsing**: Scripts Python processam `.md` ê¢â â `.js`
 
 ---
 
@@ -534,11 +534,11 @@ const promptsData = [
   {
     id: 1,
     categoria: "criativo",
-    titulo: "Gerador de HistÃ³rias Interativas",
+    titulo: "Gerador de HistêÂ³rias Interativas",
     descricao: "Cria narrativas interativas com escolhas",
-    prompt: `VocÃª Ã© um contador de histÃ³rias interativo...`,
+    prompt: `VocêÂª êÂ© um contador de histêÂ³rias interativo...`,
     tags: ["storytelling", "interativo", "criatividade"],
-    dificuldade: "intermediÃ¡rio"
+    dificuldade: "intermediêÂ¡rio"
   },
   // ...
 ];
@@ -546,11 +546,11 @@ const promptsData = [
 
 **Categorias**:
 - Criativo
-- TÃ©cnico
-- AnÃ¡lise
+- TêÂ©cnico
+- AnêÂ¡lise
 - Educacional
 - Produtividade
-- CÃ³digo
+- CêÂ³digo
 
 ---
 
@@ -558,11 +558,11 @@ const promptsData = [
 
 **Chaves Utilizadas**:
 
-| Chave | Tipo | ConteÃºdo |
+| Chave | Tipo | ConteêÂºdo |
 |-------|------|----------|
-| `visitedModules` | Array | IDs dos mÃ³dulos visitados |
+| `visitedModules` | Array | IDs dos mêÂ³dulos visitados |
 | `favoritePrompts` | Array | IDs dos prompts favoritados |
-| `darkMode` | Boolean | PreferÃªncia de dark mode (futuro) |
+| `darkMode` | Boolean | PreferêÂªncia de dark mode (futuro) |
 
 **Exemplo**:
 ```javascript
@@ -571,7 +571,7 @@ localStorage.setItem('visitedModules', JSON.stringify(['modulo1', 'modulo2']));
 
 ---
 
-## ðŸŽ›ï¸ Interatividade e JavaScript
+## ê°Å¸Å½âºê¯Â¸Â Interatividade e JavaScript
 
 ### Script Global (`script.js`)
 
@@ -585,7 +585,7 @@ localStorage.setItem('visitedModules', JSON.stringify(['modulo1', 'modulo2']));
    ```
 
 2. **Smooth Scroll**
-   - Links Ã¢ncora (`href="#section"`) scrollam suavemente
+   - Links êÂ¢ncora (`href="#section"`) scrollam suavemente
    - `scroll-behavior: smooth` no CSS
 
 3. **Intersection Observer (Scroll Animations)**
@@ -610,11 +610,11 @@ localStorage.setItem('visitedModules', JSON.stringify(['modulo1', 'modulo2']));
 
 5. **Keyboard Navigation**
    - ESC: Fecha menu mobile e modais
-   - Tab: NavegaÃ§Ã£o por foco
+   - Tab: NavegaêÂ§êÂ£o por foco
 
 6. **External Links**
    - Adiciona `target="_blank"` e `rel="noopener"`
-   - Ãcone de link externo (â†—)
+   - êÂcone de link externo (ê¢â â)
 
 7. **Lazy Load Images**
    - Intersection Observer para `img[data-src]`
@@ -637,15 +637,15 @@ localStorage.setItem('visitedModules', JSON.stringify(['modulo1', 'modulo2']));
    ```
 
 2. **Fechar Modal**
-   - BotÃ£o Ã—
+   - BotêÂ£o êâ
    - Clique no overlay
    - Tecla ESC
 
 3. **Renderizar Markdown**
-   - OpÃ§Ã£o 1: Library (marked.js, remarkable.js)
-   - OpÃ§Ã£o 2: PrÃ©-processado em HTML
+   - OpêÂ§êÂ£o 1: Library (marked.js, remarkable.js)
+   - OpêÂ§êÂ£o 2: PrêÂ©-processado em HTML
 
-4. **Toggle ExplicaÃ§Ãµes**
+4. **Toggle ExplicaêÂ§êÂµes**
    ```javascript
    topicButton.addEventListener('click', () => {
      explanation.classList.toggle('hidden');
@@ -725,7 +725,7 @@ document.addEventListener('click', (e) => {
 
 ---
 
-## ðŸ“± Responsividade e Layout
+## ê°Å¸âÂ± Responsividade e Layout
 
 ### Abordagem
 
@@ -754,7 +754,7 @@ document.addEventListener('click', (e) => {
 **Container**:
 ```html
 <div class="container mx-auto px-4">
-  <!-- ConteÃºdo -->
+  <!-- ConteêÂºdo -->
 </div>
 ```
 
@@ -772,30 +772,30 @@ document.addEventListener('click', (e) => {
 | **Navigation** | Hamburger + Menu vertical | Menu horizontal + Dropdown |
 | **Hero** | 1 coluna, texto menor | 1 coluna, texto grande |
 | **Level Cards** | 1 coluna | 3 colunas |
-| **Module Cards** | 1 coluna | 2-3 colunas (depende da pÃ¡gina) |
+| **Module Cards** | 1 coluna | 2-3 colunas (depende da pêÂ¡gina) |
 | **Stats Section** | 2 colunas | 4 colunas |
 | **Footer** | 1 coluna | 3 colunas |
 
 ---
 
-## ðŸš€ Performance
+## ê°Å¸Å¡â¬ Performance
 
-### OtimizaÃ§Ãµes Implementadas
+### OtimizaêÂ§êÂµes Implementadas
 
 1. **CSS**
-   - Tailwind via CDN (produÃ§Ã£o deve usar build)
+   - Tailwind via CDN (produêÂ§êÂ£o deve usar build)
    - Custom CSS minificado
    - Critical CSS inline (futuro)
 
 2. **JavaScript**
    - Vanilla JS (sem frameworks pesados)
-   - Event delegation para elementos dinÃ¢micos
-   - Debounce em busca (se necessÃ¡rio)
+   - Event delegation para elementos dinêÂ¢micos
+   - Debounce em busca (se necessêÂ¡rio)
 
 3. **Images**
    - Lazy loading nativo: `<img loading="lazy">`
    - Intersection Observer fallback
-   - WebP format (se aplicÃ¡vel)
+   - WebP format (se aplicêÂ¡vel)
 
 4. **Fonts**
    - Google Fonts com `display=swap`
@@ -806,37 +806,37 @@ document.addEventListener('click', (e) => {
    - Respeita `prefers-reduced-motion`
 
 6. **LocalStorage**
-   - Dados pequenos (IDs, nÃ£o conteÃºdo completo)
-   - Evita re-fetch desnecessÃ¡rio
+   - Dados pequenos (IDs, nêÂ£o conteêÂºdo completo)
+   - Evita re-fetch desnecessêÂ¡rio
 
-### MÃ©tricas Alvo
+### MêÂ©tricas Alvo
 
-| MÃ©trica | Alvo | Ferramenta |
+| MêÂ©trica | Alvo | Ferramenta |
 |---------|------|------------|
 | **LCP** (Largest Contentful Paint) | < 2.5s | Lighthouse |
 | **FID** (First Input Delay) | < 100ms | Lighthouse |
 | **CLS** (Cumulative Layout Shift) | < 0.1 | Lighthouse |
 | **TTI** (Time to Interactive) | < 3.8s | Lighthouse |
 
-### Futuras OtimizaÃ§Ãµes
+### Futuras OtimizaêÂ§êÂµes
 
 - [ ] Build do Tailwind (apenas classes usadas)
 - [ ] Service Worker para cache
-- [ ] Code splitting (lazy load de mÃ³dulos)
-- [ ] PrÃ©-renderizaÃ§Ã£o de pÃ¡ginas crÃ­ticas
+- [ ] Code splitting (lazy load de mêÂ³dulos)
+- [ ] PrêÂ©-renderizaêÂ§êÂ£o de pêÂ¡ginas crêÂ­ticas
 - [ ] Bundler (Webpack, Vite, Parcel)
 
 ---
 
-## ðŸ” SEO e Meta Tags
+## ê°Å¸âÂ SEO e Meta Tags
 
-### Meta Tags PadrÃ£o
+### Meta Tags PadrêÂ£o
 
 ```html
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="FEP - Curso completo e gratuito de Engenharia de Prompt. Do zero ao especialista em 97-120 horas de conteÃºdo estruturado.">
+  <meta name="description" content="FEP - Curso completo e gratuito de Engenharia de Prompt. Do zero ao especialista em 97-120 horas de conteêÂºdo estruturado.">
   <title>FEP - Engenharia de Prompt | Do Zero ao Especialista</title>
 
   <!-- Open Graph -->
@@ -863,14 +863,14 @@ document.addEventListener('click', (e) => {
   "@context": "https://schema.org",
   "@type": "Course",
   "name": "FEP - Fundamentos e Engenharia de Prompt",
-  "description": "Curso completo de Engenharia de Prompt do zero ao avanÃ§ado",
+  "description": "Curso completo de Engenharia de Prompt do zero ao avanêÂ§ado",
   "provider": {
     "@type": "Organization",
     "name": "FEP",
     "sameAs": "https://github.com/linnoff88-dev/FEP"
   },
   "educationalLevel": "Beginner to Advanced",
-  "coursePrerequisites": "Nenhum conhecimento prÃ©vio necessÃ¡rio",
+  "coursePrerequisites": "Nenhum conhecimento prêÂ©vio necessêÂ¡rio",
   "hasCourseInstance": [
     {
       "@type": "CourseInstance",
@@ -911,27 +911,27 @@ Sitemap: https://[dominio].com/sitemap.xml
 
 ---
 
-## â™¿ Acessibilidade
+## ê¢â¢Â¿ Acessibilidade
 
-### PadrÃ£o
+### PadrêÂ£o
 
 **WCAG 2.1 Level AA**
 
-### ImplementaÃ§Ãµes
+### ImplementaêÂ§êÂµes
 
-1. **HTML SemÃ¢ntico**
+1. **HTML SemêÂ¢ntico**
    ```html
    <nav>, <main>, <article>, <section>, <footer>
    ```
 
 2. **ARIA Labels**
    ```html
-   <button aria-label="Abrir menu">â˜°</button>
+   <button aria-label="Abrir menu">ê¢ËÂ°</button>
    ```
 
 3. **Keyboard Navigation**
-   - Tab: NavegaÃ§Ã£o sequencial
-   - Enter/Space: Ativar botÃµes
+   - Tab: NavegaêÂ§êÂ£o sequencial
+   - Enter/Space: Ativar botêÂµes
    - ESC: Fechar modais/menu
 
 4. **Focus Management**
@@ -944,7 +944,7 @@ Sitemap: https://[dominio].com/sitemap.xml
 
 5. **Skip to Main**
    ```html
-   <a href="#main" class="skip-to-main">Pular para conteÃºdo</a>
+   <a href="#main" class="skip-to-main">Pular para conteêÂºdo</a>
    ```
 
 6. **Alt Text**
@@ -952,7 +952,7 @@ Sitemap: https://[dominio].com/sitemap.xml
    - Decorativas: `alt=""`
 
 7. **Color Contrast**
-   - Texto: MÃ­nimo 4.5:1
+   - Texto: MêÂ­nimo 4.5:1
    - Verificado com ferramentas WCAG
 
 8. **Reduced Motion**
@@ -969,26 +969,26 @@ Sitemap: https://[dominio].com/sitemap.xml
 
 ---
 
-## ðŸ”§ Build e Deploy
+## ê°Å¸âÂ§ Build e Deploy
 
 ### Ambiente de Desenvolvimento
 
 **Sem build process** (atualmente)
-- Serve arquivos estÃ¡ticos diretamente
+- Serve arquivos estêÂ¡ticos diretamente
 - Edita HTML/CSS/JS manualmente
 
 **Local Server**:
 ```bash
-# OpÃ§Ã£o 1: Python
+# OpêÂ§êÂ£o 1: Python
 python -m http.server 8000
 
-# OpÃ§Ã£o 2: Node.js (http-server)
+# OpêÂ§êÂ£o 2: Node.js (http-server)
 npx http-server
 
-# OpÃ§Ã£o 3: VS Code Live Server
+# OpêÂ§êÂ£o 3: VS Code Live Server
 ```
 
-### Build Process (Recomendado para ProduÃ§Ã£o)
+### Build Process (Recomendado para ProduêÂ§êÂ£o)
 
 **Etapas sugeridas**:
 
@@ -1014,18 +1014,18 @@ npx http-server
 
 1. **GitHub Pages**
    - Free, simples
-   - Commit â†’ Deploy automÃ¡tico
+   - Commit ê¢â â Deploy automêÂ¡tico
    - URL: `username.github.io/FEP`
 
 2. **Netlify**
    - CI/CD integrado
    - SSL gratuito
-   - DomÃ­nio customizado
+   - DomêÂ­nio customizado
 
 3. **Vercel**
-   - Deploy instantÃ¢neo
+   - Deploy instantêÂ¢neo
    - Edge network
-   - Serverless functions (se necessÃ¡rio no futuro)
+   - Serverless functions (se necessêÂ¡rio no futuro)
 
 4. **Cloudflare Pages**
    - CDN global
@@ -1039,7 +1039,7 @@ git commit -m "Deploy"
 git push origin main
 
 # 2. Habilitar GitHub Pages
-# Settings â†’ Pages â†’ Source: main branch â†’ /root
+# Settings ê¢â â Pages ê¢â â Source: main branch ê¢â â /root
 ```
 
 ### CI/CD Pipeline (Opcional)
@@ -1072,7 +1072,7 @@ jobs:
 
 ---
 
-## ðŸ”® PrÃ³ximos Passos
+## ê°Å¸âÂ® PrêÂ³ximos Passos
 
 ### Curto Prazo
 
@@ -1082,27 +1082,27 @@ jobs:
 - [ ] **Service Worker**: Cache para offline-first
 - [ ] **Analytics**: Integrar Google Analytics ou Plausible
 
-### MÃ©dio Prazo
+### MêÂ©dio Prazo
 
-- [ ] **Search**: Busca global por mÃ³dulos/tÃ³picos
-- [ ] **Certificates**: Gerar certificados de conclusÃ£o
-- [ ] **Progress Dashboard**: PÃ¡gina dedicada ao progresso do usuÃ¡rio
-- [ ] **Exercises**: Sistema interativo de exercÃ­cios com validaÃ§Ã£o
-- [ ] **Comments**: Sistema de comentÃ¡rios (Disqus ou similar)
+- [ ] **Search**: Busca global por mêÂ³dulos/têÂ³picos
+- [ ] **Certificates**: Gerar certificados de conclusêÂ£o
+- [ ] **Progress Dashboard**: PêÂ¡gina dedicada ao progresso do usuêÂ¡rio
+- [ ] **Exercises**: Sistema interativo de exercêÂ­cios com validaêÂ§êÂ£o
+- [ ] **Comments**: Sistema de comentêÂ¡rios (Disqus ou similar)
 
 ### Longo Prazo
 
-- [ ] **Backend**: API para autenticaÃ§Ã£o, progresso, certificados
-- [ ] **CMS**: Painel admin para editar conteÃºdo sem tocar cÃ³digo
+- [ ] **Backend**: API para autenticaêÂ§êÂ£o, progresso, certificados
+- [ ] **CMS**: Painel admin para editar conteêÂºdo sem tocar cêÂ³digo
 - [ ] **Mobile App**: PWA ou React Native
-- [ ] **AI Tutor**: Chatbot integrado para tirar dÃºvidas
-- [ ] **Community**: FÃ³rum ou Discord integrado
+- [ ] **AI Tutor**: Chatbot integrado para tirar dêÂºvidas
+- [ ] **Community**: FêÂ³rum ou Discord integrado
 
 ---
 
-## ðŸ“š ReferÃªncias TÃ©cnicas
+## ê°Å¸âÅ¡ ReferêÂªncias TêÂ©cnicas
 
-### DocumentaÃ§Ã£o
+### DocumentaêÂ§êÂ£o
 
 - **Tailwind CSS**: https://tailwindcss.com/docs
 - **MDN Web Docs**: https://developer.mozilla.org
@@ -1117,15 +1117,15 @@ jobs:
 
 ---
 
-## ðŸ“ Changelog
+## ê°Å¸âÂ Changelog
 
-| VersÃ£o | Data | AlteraÃ§Ãµes |
+| VersêÂ£o | Data | AlteraêÂ§êÂµes |
 |--------|------|------------|
-| 1.0 | 2025-11-04 | VersÃ£o inicial da especificaÃ§Ã£o |
+| 1.0 | 2025-11-04 | VersêÂ£o inicial da especificaêÂ§êÂ£o |
 
 ---
 
-**Ãšltima atualizaÃ§Ã£o**: 2025-11-04
-**VersÃ£o**: 1.0
+**êÅ¡ltima atualizaêÂ§êÂ£o**: 2025-11-04
+**VersêÂ£o**: 1.0
 **Autor**: FEP Team
 **Revisores**: Sally (UX Expert)
