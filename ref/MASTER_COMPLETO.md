@@ -148,7 +148,7 @@ projeto/
 | Cor | Codigo | Classe | Uso |
 |-----|--------|--------|-----|
 | Primary (Yellow) | `#FACC15` | `text-primary`, `bg-primary` | Logo, CTAs, destaques, dicas |
-| Sky | `#38bdf8` | `text-sky-400` | Link ARCKHÉ AI |
+| Sky | `#697B93` | `text-sky-400` | Link ARCKHÉ AI |
 | Red | `#f87171` | `text-red-400` | "Nao fazer", erros, alertas |
 | Neutral 300 | `#d4d4d4` | `text-neutral-300` | Texto principal |
 | Neutral 400 | `#a3a3a3` | `text-neutral-400` | Texto secundario |

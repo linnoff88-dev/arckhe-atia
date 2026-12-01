@@ -272,8 +272,8 @@ start index.html
 
 ### URLs Importantes
 - **RepositêÂ³rio:** https://github.com/linnoff88-dev/ITIA
-- **Site:** https://linnoff88-dev.github.io/
-- **Fundamentos:** https://linnoff88-dev.github.io/
+- **Site:** https://linnoff88-dev.github.io/arckhe-atia/
+- **Fundamentos:** https://linnoff88-dev.github.io/arckhe-atia/
 
 ---
 

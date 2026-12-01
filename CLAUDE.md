@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-ATIA (Aprendizado em Tecnologias de Inteligencia Artificial) is a free online course about AI and digital opportunities. It's a static website hosted on GitHub Pages at https://linnoff88-dev.github.io/
+ATIA (Aprendizado em Tecnologias de Inteligencia Artificial) is a free online course about AI and digital opportunities. It's a static website hosted on GitHub Pages at https://linnoff88-dev.github.io/arckhe-atia/
 
 ## Development Commands
 
