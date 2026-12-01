@@ -1,8 +1,8 @@
 # ê°Å¸Å½â ATIA - Oportunidades Digitais com IA
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -109,7 +109,7 @@ npx http-server -p 8080
 ## ê°Å¸âÂ Estrutura do Projeto
 
 ```
-ATIA/
+arckhe-atia/
 ê¢âÅê¢ââ¬ê¢ââ¬ index.html              # Landing page
 ê¢âÅê¢ââ¬ê¢ââ¬ nivel-fundamentos.html  # NêÂ­vel 1
 ê¢âÅê¢ââ¬ê¢ââ¬ nivel-aplicacao.html    # NêÂ­vel 2
@@ -226,7 +226,7 @@ Este projeto estêÂ¡ sob a licenêÂ§a MIT. Veja o arquivo [LICENSE](LICE
 
 <div align="center">
 
-**[ê°Å¸Å¡â¬ ComeêÂ§ar Curso](https://linnoff88-dev.github.io/ | **[ê°Å¸ââ DocumentaêÂ§êÂ£o](docs/)** | **[ê°Å¸Ââº Reportar Bug](https://github.com/linnoff88-dev/ATIA/issues)**
+**[ê°Å¸Å¡â¬ ComeêÂ§ar Curso](https://linnoff88-dev.github.io/ | **[ê°Å¸ââ DocumentaêÂ§êÂ£o](docs/)** | **[ê°Å¸Ââº Reportar Bug](https://github.com/linnoff88-dev/arckhe-atia/issues)**
 
 ---
 
@@ -245,6 +245,6 @@ Feito com ê¢ÂÂ¤ê¯Â¸Â por [linnoff88-dev](https://github.com/linnof
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
