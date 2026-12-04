@@ -2,8 +2,8 @@
 ## **Curso Baseado em Texto Dinâmico + Vídeos de Referência**
 
 **Data:** 2025-11-04
-**Versêo:** 1.0
-**Status:** Aprovado para Implementaçêo
+**Versão:** 1.0
+**Status:** Aprovado para Implementação
 
 ---
 
@@ -16,53 +16,53 @@
 "Do Tsunami Tecnológico às Novas Profissões: Curso Completo de IA Aplicada"
 
 **Tagline:**
-*"Aprenda Engenharia de Prompt, Automaçêo e as Profissões do Futuro - Da Teoria à Prática em 12-15 horas"*
+*"Aprenda Engenharia de Prompt, Automação e as Profissões do Futuro - Da Teoria à Prática em 12-15 horas"*
 
 ### Assunto Principal
-Transformaçêo digital através da Inteligência Artificial e as novas oportunidades profissionais e empresariais que ela cria, baseado no manual "A Tsunami da Inteligência Artificial e as Novas Oportunidades Digitais".
+Transformação digital através da Inteligência Artificial e as novas oportunidades profissionais e empresariais que ela cria, baseado no manual "A Tsunami da Inteligência Artificial e as Novas Oportunidades Digitais".
 
 ### Abordagem Pedagógica
 - **Conteúdo Principal:** Texto Markdown dinâmico e interativo
-- **Vídeos YouTube:** Links de referência complementar (nêo embarcados)
+- **Vídeos YouTube:** Links de referência complementar (não embarcados)
 - **Foco:** Leitura profunda e imersiva com recursos interativos
 
 ---
 
 ## 🎯 ESTRUTURA PEDAGÓGICA
 
-### Organizaçêo em 3 Níveis de Aprendizado
+### Organização em 3 Níveis de Aprendizado
 
 #### 🌟 **NÍVEL 1: FUNDAMENTOS** (Verde/Emerald)
 **5 Capítulos | 4-6 horas**
 
-1. O Tsunami da IA - Compreendendo a Revoluçêo Digital
-2. Transformaçêo Digital e o Novo Mercado de Trabalho
+1. O Tsunami da IA - Compreendendo a Revolução Digital
+2. Transformação Digital e o Novo Mercado de Trabalho
 3. Engenharia de Prompt - A Nova Linguagem do Futuro
 4. Engenharia de Contexto - Criando Ecossistemas Inteligentes
-5. Automaçêo de Processos Empresariais com IA
+5. Automação de Processos Empresariais com IA
 
-**Objetivo:** Compreensêo base da revoluçêo IA
+**Objetivo:** Compreensão base da revolução IA
 
-#### ⚡ **NÍVEL 2: APLICAÇêO** (Azul/Blue)
+#### ⚡ **NÍVEL 2: APLICAÇão** (Azul/Blue)
 **5 Capítulos | 5-7 horas**
 
 6. GPTs Personalizados e Agentes de IA
 7. As Novas Profissões da Era da IA
-8. Criaçêo de Conteúdo e Marketing Digital com IA
-9. Prospecçêo e Vendas Automatizadas
-10. Educaçêo e Desenvolvimento de Habilidades na Era IA
+8. Criação de Conteúdo e Marketing Digital com IA
+9. Prospecção e Vendas Automatizadas
+10. Educação e Desenvolvimento de Habilidades na Era IA
 
-**Objetivo:** Aplicaçêo prática das tecnologias
+**Objetivo:** Aplicação prática das tecnologias
 
 #### 👑 **NÍVEL 3: ESTRATÉGICO** (Roxo/Purple)
 **4 Capítulos | 3-4 horas**
 
 11. Ética, Governança e Responsabilidade em IA
-12. Implementaçêo Estratégica de IA nas Organizações
+12. Implementação Estratégica de IA nas Organizações
 13. O Futuro do Trabalho e da Sociedade
-14. Guia Prático de Implementaçêo
+14. Guia Prático de Implementação
 
-**Objetivo:** Liderança e visêo estratégica
+**Objetivo:** Liderança e visão estratégica
 
 ---
 
@@ -74,7 +74,7 @@ Transformaçêo digital através da Inteligência Artificial e as novas oportuni
 
 **GPT-5 (OpenAI, Agosto/2025)**
 - Sistema "reasoning-first"
-- 94.6% AIME (competiçêo de matemática)
+- 94.6% AIME (competição de matemática)
 - 74.9% SWE-bench (coding benchmark)
 
 **Claude 4 (Anthropic, Maio/2025)**
@@ -83,47 +83,47 @@ Transformaçêo digital através da Inteligência Artificial e as novas oportuni
 - Arquitetura híbrida com pensamento estendido
 
 **Gemini 2.5 Pro (Google, Junho/2025)**
-- 1 milhêo de tokens de contexto
+- 1 milhão de tokens de contexto
 - Capacidade multimodal avançada
-- Integraçêo com Google Workspace
+- Integração com Google Workspace
 
-**Seçêo Nova:** "Comparativo de Modelos 2025" com tabela interativa
+**Seção Nova:** "Comparativo de Modelos 2025" com tabela interativa
 
 #### 2. Profissões IA 2025 (Cap 7)
 
 **Novas Carreiras:**
 - **Prompt Engineer:** $100k-$335k/ano, mercado de $280M → $2.5B (2032)
-- **Knowledge Architect:** Estruturaçêo de conhecimento para IA
-- **Orchestration Engineer:** Coordenaçêo de sistemas IA
+- **Knowledge Architect:** Estruturação de conhecimento para IA
+- **Orchestration Engineer:** Coordenação de sistemas IA
 - **Conversation Designer:** Design de interações IA-humano
 - **MLOps Engineer:** Operações de machine learning
 - **AI Ethics Specialist:** Governança e compliance
 
-**Seçêo Nova:** "Roadmap de Carreira IA - 2025-2030"
+**Seção Nova:** "Roadmap de Carreira IA - 2025-2030"
 
 #### 3. Ferramentas No-Code (Caps 5, 6)
 
 - **Zapier Agents (2025):** 8,000+ integrações, agentes autônomos
-- **Make.com:** Workflows visuais complexos, integraçêo IA
+- **Make.com:** Workflows visuais complexos, integração IA
 - **Latenode:** Plataforma low-code com IA embarcada
-- **n8n:** Automaçêo open-source avançada
+- **n8n:** Automação open-source avançada
 
-**Seçêo Nova:** "Laboratório No-Code" com tutoriais práticos
+**Seção Nova:** "Laboratório No-Code" com tutoriais práticos
 
-#### 4. Regulamentaçêo Global (Cap 11)
+#### 4. Regulamentação Global (Cap 11)
 
 **EU AI Act**
-- Implementaçêo gradual 2024-2026
+- Implementação gradual 2024-2026
 - Guidelines publicadas Julho/2025
 - Abordagem baseada em risco
 
 **Brazil AI Act**
 - Bill 2338/2023
-- Aprovaçêo esperada 2025
+- Aprovação esperada 2025
 - Escopo mais amplo que EU
 - Obrigações específicas setor público
 
-**Seçêo Nova:** "Compliance IA - Guia Brasil/Europa"
+**Seção Nova:** "Compliance IA - Guia Brasil/Europa"
 
 ---
 
@@ -154,7 +154,7 @@ Transformaçêo digital através da Inteligência Artificial e as novas oportuni
 - Links para aprofundamento
 
 #### c) Highlights e Citações
-- **Warning boxes:** Pontos de atençêo
+- **Warning boxes:** Pontos de atenção
 - **Tip boxes:** Dicas práticas
 - **Info boxes:** Informações complementares
 - **Exercise boxes:** Atividades práticas
@@ -162,14 +162,14 @@ Transformaçêo digital através da Inteligência Artificial e as novas oportuni
 #### d) Progress Reading Indicator
 - Barra de progresso de leitura
 - Tempo estimado restante
-- Posiçêo salva automaticamente
+- Posição salva automaticamente
 - Marca capítulo como "lido" aos 90%
 
 ### 2. Callout Boxes (Destaques)
 
 **Tipos:**
-- `ℹ️ Info` - Informaçêo complementar
-- `⚠️ Atençêo` - Pontos importantes
+- `ℹ️ Info` - Informação complementar
+- `⚠️ Atenção` - Pontos importantes
 - `💡 Dica` - Sugestões práticas
 - `✏️ Exercício` - Atividades práticas
 
@@ -179,12 +179,12 @@ Transformaçêo digital através da Inteligência Artificial e as novas oportuni
 - Modelos de IA
 - Ferramentas no-code
 - Profissões e salários
-- Frameworks de regulamentaçêo
+- Frameworks de regulamentação
 
 **Progress Checklists:**
 - Objetivos de aprendizagem
 - Checklist de completude
-- Auto-avaliaçêo
+- Auto-avaliação
 
 **Estatísticas Visuais:**
 - Cards com números-chave
@@ -195,9 +195,9 @@ Transformaçêo digital através da Inteligência Artificial e as novas oportuni
 
 ## 🎬 VÍDEOS COMO REFERÊNCIA
 
-### Seçêo "Recursos Complementares"
+### Seção "Recursos Complementares"
 
-Ao final de cada capítulo ou seçêo importante:
+Ao final de cada capítulo ou seção importante:
 
 **Estrutura do Card de Vídeo:**
 ```html
@@ -213,19 +213,19 @@ Ao final de cada capítulo ou seçêo importante:
       <span class="canal">Nome do Canal</span>
       <span class="duracao">⏱️ 8:30</span>
     </p>
-    <p class="video-desc">Descriçêo breve</p>
+    <p class="video-desc">Descrição breve</p>
     <span class="external-link-icon">↗️</span>
   </div>
 </a>
 ```
 
-### Organizaçêo de Recursos
+### Organização de Recursos
 
 **Por Capítulo:**
 1. **Vídeos Recomendados** (3-5 por capítulo)
    - Link direto para YouTube
-   - Thumbnail, título, canal, duraçêo
-   - Descriçêo do conteúdo
+   - Thumbnail, título, canal, duração
+   - Descrição do conteúdo
    - Idioma e disponibilidade de legendas
 
 2. **Links Úteis**
@@ -308,7 +308,7 @@ Frontend:
 
   Interatividade:
     - Scroll progress tracker
-    - LocalStorage para posiçêo/progresso
+    - LocalStorage para posição/progresso
     - Smooth scroll e anchor links
     - Dark/Light mode toggle
 
@@ -417,9 +417,9 @@ ATIA-Course/
         "canal": "TechHistory",
         "duracao": "10:15",
         "thumbnail": "https://img.youtube.com/vi/VIDEO_ID/mqdefault.jpg",
-        "descricao": "Linha do tempo visual da evoluçêo da IA",
+        "descricao": "Linha do tempo visual da evolução da IA",
         "idioma": "pt-BR",
-        "tags": ["história", "timeline", "evoluçêo"]
+        "tags": ["história", "timeline", "evolução"]
       }
     ],
     "links": [
@@ -450,9 +450,9 @@ ATIA-Course/
 - ✅ Largura de leitura ideal (~65 caracteres por linha)
 - ✅ Modo dark/light
 - ✅ Tamanho de fonte ajustável
-- ✅ Posiçêo de leitura salva automaticamente
+- ✅ Posição de leitura salva automaticamente
 
-### 2. Navegaçêo Inteligente
+### 2. Navegação Inteligente
 - ✅ Índice flutuante (sticky sidebar)
 - ✅ Breadcrumbs
 - ✅ Anterior/Próximo capítulo
@@ -466,7 +466,7 @@ ATIA-Course/
 - ✅ Checklists salvos
 - ✅ Sistema de notas pessoais
 
-### 4. Progresso e Gamificaçêo
+### 4. Progresso e Gamificação
 - ✅ % de leitura por capítulo
 - ✅ Tempo estimado restante
 - ✅ Barra de progresso global
@@ -476,10 +476,10 @@ ATIA-Course/
 
 ---
 
-## 🚀 ROADMAP DE IMPLEMENTAÇêO
+## 🚀 ROADMAP DE IMPLEMENTAÇão
 
 ### FASE 1: Setup (Semana 1)
-**Objetivo:** Fundaçêo técnica
+**Objetivo:** Fundação técnica
 
 - [ ] Criar repositório GitHub
 - [ ] Configurar estrutura base HTML/CSS/JS
@@ -493,7 +493,7 @@ ATIA-Course/
 **Objetivo:** Preparar material didático
 
 - [ ] Dividir manual em 14 arquivos MD
-- [ ] Adicionar formataçêo Markdown avançada
+- [ ] Adicionar formatação Markdown avançada
 - [ ] Criar callouts, highlights, tooltips
 - [ ] Mapear e otimizar imagens
 - [ ] Criar glossário de termos
@@ -523,13 +523,13 @@ ATIA-Course/
 
 **Entregável:** Curso totalmente interativo
 
-### FASE 5: Atualizaçêo 2025 (Semana 6)
+### FASE 5: Atualização 2025 (Semana 6)
 **Objetivo:** Conteúdo atualizado
 
 - [ ] Adicionar seções GPT-5, Claude 4, Gemini 2.5
 - [ ] Atualizar capítulo de profissões com dados 2025
 - [ ] Incluir ferramentas no-code (Zapier Agents, Make)
-- [ ] Adicionar compliance e regulamentaçêo (EU + Brasil)
+- [ ] Adicionar compliance e regulamentação (EU + Brasil)
 - [ ] Criar comparativos interativos
 
 **Entregável:** Conteúdo 100% atualizado para 2025
@@ -538,25 +538,25 @@ ATIA-Course/
 **Objetivo:** Lançamento
 
 - [ ] Testes de usabilidade
-- [ ] Otimizaçêo de performance (Lighthouse >90)
+- [ ] Otimização de performance (Lighthouse >90)
 - [ ] Acessibilidade WCAG 2.1 AA
 - [ ] SEO e meta tags
 - [ ] PWA e modo offline
-- [ ] Deploy em produçêo
-- [ ] Documentaçêo final
+- [ ] Deploy em produção
+- [ ] Documentação final
 
-**Entregável:** Curso em produçêo
+**Entregável:** Curso em produção
 
 ---
 
 ## 📊 MÉTRICAS DE SUCESSO
 
 ### KPIs do Curso
-- **Taxa de conclusêo:** >40% (benchmark indústria: 15%)
-- **Tempo médio de conclusêo:** 12-15 horas
+- **Taxa de conclusão:** >40% (benchmark indústria: 15%)
+- **Tempo médio de conclusão:** 12-15 horas
 - **Net Promoter Score (NPS):** >50
 - **Engagement:** >70% leem pelo menos 3 capítulos
-- **Satisfaçêo:** >4.5/5.0
+- **Satisfação:** >4.5/5.0
 
 ### Métricas Técnicas
 - **Lighthouse Score:** >90 (Performance, Acessibilidade, SEO)
@@ -573,7 +573,7 @@ ATIA-Course/
 - **Designer UI/UX:** 20-30h
 - **Desenvolvedor Frontend:** 60-80h
 - **Content Curator (Vídeos):** 15-20h
-- **Content Writer (Atualizaçêo):** 20-25h
+- **Content Writer (Atualização):** 20-25h
 - **QA/Tester:** 10-15h
 
 **Total estimado:** 125-170 horas
@@ -592,9 +592,9 @@ ATIA-Course/
 
 ### 1. Certificado Digital
 - Design profissional personalizado
-- Verificaçêo por link único
+- Verificação por link único
 - LinkedIn shareable
-- QR Code para validaçêo
+- QR Code para validação
 - Badge digital
 
 ### 2. Comunidade (Opcional)
@@ -634,9 +634,9 @@ ATIA-Course/
 - 📖 Vídeos como "aprofundamento opcional"
 - 📖 Ritmo controlado pelo aluno
 
-### Manutençêo
+### Manutenção
 - 🔧 Fácil atualizar conteúdo MD
-- 🔧 Links de vídeo nêo quebram layout
+- 🔧 Links de vídeo não quebram layout
 - 🔧 Simples adicionar novos recursos
 - 🔧 Versionamento Git eficiente
 
@@ -665,27 +665,27 @@ ATIA-Course/
 
 Ao final deste capítulo, você será capaz de:
 - [ ] Compreender a metáfora do "tsunami" da IA
-- [ ] Identificar marcos históricos da evoluçêo da IA
-- [ ] Reconhecer o momento atual como ponto de inflexêo
-- [ ] Avaliar impactos setoriais da revoluçêo IA
+- [ ] Identificar marcos históricos da evolução da IA
+- [ ] Reconhecer o momento atual como ponto de inflexão
+- [ ] Avaliar impactos setoriais da revolução IA
 
 ---
 
-## 1. Introduçêo: A Metáfora que Define Nossa Era
+## 1. Introdução: A Metáfora que Define Nossa Era
 
 [Conteúdo principal...]
 
 <details>
-<summary>📖 Aprofundamento: O que é um "ponto de inflexêo"?</summary>
+<summary>📖 Aprofundamento: O que é um "ponto de inflexão"?</summary>
 
-Um ponto de inflexêo é o momento em que...
+Um ponto de inflexão é o momento em que...
 [Conteúdo expandido]
 
 </details>
 
 ---
 
-## 2. A Natureza Exponencial da Transformaçêo
+## 2. A Natureza Exponencial da Transformação
 
 :::{.callout-important}
 ⚠️ **Crescimento Exponencial vs Linear**
@@ -718,9 +718,9 @@ Pense em 3 processos no seu trabalho que poderiam ser automatizados.
 
 ### Principais Takeaways
 
-1. ✅ A IA é uma força exponencial, nêo linear
-2. ✅ Estamos no "ponto de inflexêo" histórico
-3. ✅ A democratizaçêo da IA é sem precedentes
+1. ✅ A IA é uma força exponencial, não linear
+2. ✅ Estamos no "ponto de inflexão" histórico
+3. ✅ A democratização da IA é sem precedentes
 4. ✅ Convergência de múltiplas tecnologias
 
 ---
@@ -730,10 +730,10 @@ Pense em 3 processos no seu trabalho que poderiam ser automatizados.
 ### Vídeos Recomendados
 
 1. [🎥 A História da IA em 10 Minutos](https://youtube.com/...)
-   - Canal: TechHistory | Duraçêo: 10:15
+   - Canal: TechHistory | Duração: 10:15
 
 2. [🎥 Entendendo Crescimento Exponencial](https://youtube.com/...)
-   - Canal: Matemática Aplicada | Duraçêo: 8:30
+   - Canal: Matemática Aplicada | Duração: 8:30
 
 ### Links Úteis
 
@@ -747,7 +747,7 @@ Pense em 3 processos no seu trabalho que poderiam ser automatizados.
 
 ---
 
-## ✏️ Quiz de Revisêo
+## ✏️ Quiz de Revisão
 
 **5 questões** | **50 XP** | **Tempo: 5 min**
 
@@ -755,7 +755,7 @@ Pense em 3 processos no seu trabalho que poderiam ser automatizados.
 
 ## 📖 Continue Aprendendo
 
-**Próximo:** [Cap 2: Transformaçêo Digital →]
+**Próximo:** [Cap 2: Transformação Digital →]
 
 **Progresso:** 7% completo (1/14 capítulos)
 ```
@@ -771,9 +771,9 @@ Pense em 3 processos no seu trabalho que poderiam ser automatizados.
 
 ### Ações Recomendadas
 - **Para iniciar:** Execute Fase 1 do roadmap
-- **Para conteúdo:** Começar divisêo do manual MD
+- **Para conteúdo:** Começar divisão do manual MD
 - **Para vídeos:** Iniciar curadoria YouTube
-- **Para design:** Finalizar adaptaçêo FEP
+- **Para design:** Finalizar adaptação FEP
 
 ---
 
@@ -791,10 +791,10 @@ Como BMad Orchestrator, posso coordenar:
 
 ## 📞 CONTATO E REVISÕES
 
-**Versêo atual:** 1.0
-**Última atualizaçêo:** 2025-11-04
-**Próxima revisêo:** Após Fase 1
+**Versão atual:** 1.0
+**Última atualização:** 2025-11-04
+**Próxima revisão:** Após Fase 1
 
 ---
 
-**Documento aprovado e pronto para implementaçêo.**
+**Documento aprovado e pronto para implementação.**

@@ -27,7 +27,7 @@ async function loadMarkdown(chapterId) {
         return markdown;
     } catch (error) {
         console.error('Error loading markdown:', error);
-        return `# Erro ao Carregar Capítulo\n\nNêo foi possível carregar o conteúdo. Tente novamente mais tarde.`;
+        return `# Erro ao Carregar Capítulo\n\nNão foi possível carregar o conteúdo. Tente novamente mais tarde.`;
     }
 }
 
@@ -112,7 +112,7 @@ function processarTopicosExpandiveis(html) {
     return html;
 }
 
-// Funçêo para expandir/colapsar tópicos (será chamada globalmente)
+// Função para expandir/colapsar tópicos (será chamada globalmente)
 window.toggleTopico = function(id) {
     const conteudo = document.getElementById(id);
     const container = conteudo.parentElement;
@@ -331,7 +331,7 @@ async function loadChapter(chapterId) {
 
     } catch (error) {
         console.error('Error loading chapter:', error);
-        contentDiv.innerHTML = '<div class="callout callout-warning"><span class="callout-icon">⚠️</span><div class="callout-content"><strong>Erro ao carregar capítulo</strong><p>Nêo foi possível carregar o conteúdo. Tente novamente mais tarde.</p></div></div>';
+        contentDiv.innerHTML = '<div class="callout callout-warning"><span class="callout-icon">⚠️</span><div class="callout-content"><strong>Erro ao carregar capítulo</strong><p>Não foi possível carregar o conteúdo. Tente novamente mais tarde.</p></div></div>';
     }
 }
 

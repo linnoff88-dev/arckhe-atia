@@ -1,13 +1,13 @@
 # 📋 Proposta de Menu Superior e Recursos - ATIA
 
 **Data:** 04/11/2025
-**Status:** Proposta para Implementaçêo Futura
+**Status:** Proposta para Implementação Futura
 
 ---
 
 ## ✅ O QUE JÁ FOI CONCLUÍDO
 
-### Expansêo do Sistema de Tópicos Compactos ATIA
+### Expansão do Sistema de Tópicos Compactos ATIA
 
 **Commit:** `5d21939` - "feat: Expand ATIA Compact Topics System with comprehensive topic coverage"
 
@@ -25,16 +25,16 @@
 
 #### Detalhamento por Capítulo:
 
-**Nível Aplicaçêo:**
+**Nível Aplicação:**
 - Cap 6 (GPTs Personalizados): 4 → 6 tópicos
 - Cap 7 (Novas Profissões): 3 → 7 tópicos
 - Cap 8 (Marketing Digital): 1 → 5 tópicos ⭐
 - Cap 9 (Vendas Automatizadas): 1 → 4 tópicos ⭐
-- Cap 10 (Educaçêo com IA): 1 → 4 tópicos ⭐
+- Cap 10 (Educação com IA): 1 → 4 tópicos ⭐
 
 **Nível Estratégico:**
 - Cap 11 (Ética e Governança): 1 → 5 tópicos ⭐
-- Cap 12 (Implementaçêo Estratégica): 1 → 5 tópicos ⭐
+- Cap 12 (Implementação Estratégica): 1 → 5 tópicos ⭐
 - Cap 13 (Futuro do Trabalho): 1 → 5 tópicos ⭐
 - Cap 14 (Guia Prático): 1 → 5 tópicos ⭐
 
@@ -42,12 +42,12 @@
 
 ## 🎯 PROPOSTA: ESTRUTURA DO MENU SUPERIOR
 
-### OPÇêO 1: Menu Simplificado (Atual)
+### OPÇão 1: Menu Simplificado (Atual)
 ```
-🎓 ATIA | Início | Fundamentos | Aplicaçêo | Estratégico | Recursos
+🎓 ATIA | Início | Fundamentos | Aplicação | Estratégico | Recursos
 ```
 
-### OPÇêO 2: Menu Completo e Expandido (RECOMENDADO)
+### OPÇão 2: Menu Completo e Expandido (RECOMENDADO)
 ```
 🎓 ATIA | Níveis ▼ | Recursos ▼ | Ferramentas ▼ | Comunidade ▼ | [Meu Progresso]
 ```
@@ -62,18 +62,18 @@
   - Cap 2: Mercado de Trabalho
   - Cap 3: Engenharia de Prompt
   - Cap 4: Engenharia de Contexto
-  - Cap 5: Automaçêo de Processos
+  - Cap 5: Automação de Processos
 
-- **⚡ Aplicaçêo** (Caps 6-10)
+- **⚡ Aplicação** (Caps 6-10)
   - Cap 6: GPTs Personalizados
   - Cap 7: Novas Profissões
   - Cap 8: Marketing Digital com IA
   - Cap 9: Vendas Automatizadas
-  - Cap 10: Educaçêo com IA
+  - Cap 10: Educação com IA
 
 - **👑 Estratégico** (Caps 11-14)
   - Cap 11: Ética e Governança
-  - Cap 12: Implementaçêo Estratégica
+  - Cap 12: Implementação Estratégica
   - Cap 13: Futuro do Trabalho
   - Cap 14: Guia Prático
 
@@ -89,10 +89,10 @@
 #### Templates de Prompt Engineering
 - **50+ templates prontos** categorizados por:
   - Marketing e Copywriting
-  - Programaçêo e Debugging
+  - Programação e Debugging
   - Análise de Dados
-  - Criaçêo de Conteúdo
-  - Educaçêo e Tutoria
+  - Criação de Conteúdo
+  - Educação e Tutoria
   - Negócios e Estratégia
 
 - **Bibliotecas de prompts** por área:
@@ -108,16 +108,16 @@
   - Agentes especializados
 
 #### Checklists e Frameworks
-- ✅ **Checklist de Implementaçêo de IA**
-  - Avaliaçêo de prontidêo
-  - Seleçêo de casos de uso
-  - Implementaçêo faseada
-  - Mediçêo de sucesso
+- ✅ **Checklist de Implementação de IA**
+  - Avaliação de prontidão
+  - Seleção de casos de uso
+  - Implementação faseada
+  - Medição de sucesso
 
-- 📊 **Framework de Avaliaçêo de Maturidade**
+- 📊 **Framework de Avaliação de Maturidade**
   - 5 níveis de maturidade
-  - Assessment por dimensêo
-  - Roadmap de evoluçêo
+  - Assessment por dimensão
+  - Roadmap de evolução
 
 - 🏛️ **Guia de Governança de IA**
   - Estruturas organizacionais
@@ -127,7 +127,7 @@
 - 🎯 **AI Strategy Canvas**
   - Template visual
   - Alinhamento estratégico
-  - Priorizaçêo de iniciativas
+  - Priorização de iniciativas
 
 #### Slides e Apresentações
 - 📑 **Decks por capítulo** (PDF editável)
@@ -138,7 +138,7 @@
 - 📊 **Infográficos didáticos**
   - Conceitos visuais
   - Estatísticas importantes
-  - Fluxogramas de decisêo
+  - Fluxogramas de decisão
 
 - 🗺️ **Mapas mentais interativos**
   - Estrutura do conhecimento
@@ -147,8 +147,8 @@
 
 #### E-books e Guias
 - 📘 **PDF completo do curso ATIA**
-  - Versêo para impressêo
-  - Versêo otimizada mobile
+  - Versão para impressão
+  - Versão otimizada mobile
   - Com índice navegável
 
 - 💼 **Guia de Carreira em IA 2025**
@@ -166,7 +166,7 @@
 - ⚖️ **Manual de Ética em IA**
   - Princípios fundamentais
   - Casos práticos
-  - Frameworks de decisêo
+  - Frameworks de decisão
   - Compliance regulatório
 
 ### 2.2 Biblioteca
@@ -176,13 +176,13 @@
   - Papers seminais de IA
   - Pesquisas recentes (2024-2025)
   - Reviews anotados
-  - Classificaçêo por nível
+  - Classificação por nível
 
 - **Artigos sobre tendências**
   - Análises de mercado
   - Novos modelos e técnicas
   - Aplicações emergentes
-  - Regulamentaçêo global
+  - Regulamentação global
 
 - **Case studies reais**
   - Implementações bem-sucedidas
@@ -193,7 +193,7 @@
 #### Livros Recomendados
 - **Lista anotada por nível**
   - Fundamentos: 10 livros essenciais
-  - Aplicaçêo: 15 livros práticos
+  - Aplicação: 15 livros práticos
   - Estratégico: 12 livros avançados
 
 - **Reviews e sumários**
@@ -222,21 +222,21 @@
 
 ### 2.3 Certificados
 
-#### Certificados de Conclusêo
+#### Certificados de Conclusão
 - ✓ **Fundamentos** (verificável blockchain)
   - Requisito: 100% capítulos + quiz 70%
   - Badge digital LinkedIn
-  - PDF para impressêo
+  - PDF para impressão
 
-- ✓ **Aplicaçêo** (verificável blockchain)
+- ✓ **Aplicação** (verificável blockchain)
   - Requisito: 100% capítulos + projeto prático
   - Badge digital LinkedIn
-  - PDF para impressêo
+  - PDF para impressão
 
 - ✓ **Estratégico** (verificável blockchain)
   - Requisito: 100% capítulos + case study
   - Badge digital LinkedIn
-  - PDF para impressêo
+  - PDF para impressão
 
 #### Badges Digitais
 - 🎖️ **Por capítulo completado**
@@ -247,12 +247,12 @@
 - 🏆 **Por projetos práticos**
   - Portfolio badges
   - Skill endorsements
-  - Especializaçêo demonstrada
+  - Especialização demonstrada
 
 - 💼 **Compartilhável no LinkedIn**
-  - Integraçêo direta
+  - Integração direta
   - Open Badges standard
-  - Verificaçêo via QR code
+  - Verificação via QR code
 
 ---
 
@@ -263,20 +263,20 @@
 #### Plataformas No-Code/Low-Code
 - **Make.com / Zapier**
   - Tutoriais ATIA específicos
-  - Templates de automaçêo
+  - Templates de automação
   - Casos de uso reais
   - Pricing comparativo
 
 - **Bubble.io**
   - Como criar apps com IA
-  - Integraçêo com APIs
+  - Integração com APIs
   - Templates starter
   - Showcase de projetos
 
 - **Voiceflow**
-  - Construçêo de chatbots
-  - Fluxos de conversaçêo
-  - Integraçêo multi-canal
+  - Construção de chatbots
+  - Fluxos de conversação
+  - Integração multi-canal
   - Templates prontos
 
 #### LLMs e APIs
@@ -289,12 +289,12 @@
 - **Anthropic Claude**
   - Comparativo com GPT-4
   - Casos de uso ideais
-  - Guia de implementaçêo
+  - Guia de implementação
   - Constitutional AI
 
 - **Google Gemini**
   - Capacidades multimodais
-  - Integraçêo com Google Cloud
+  - Integração com Google Cloud
   - Comparativo de performance
 
 - **Llama (Meta)**
@@ -303,12 +303,12 @@
   - Fine-tuning tutorial
   - Comunidade e suporte
 
-#### Ferramentas de Geraçêo
+#### Ferramentas de Geração
 
 **Imagem:**
 - Midjourney (guia completo)
 - DALL-E 3 (tutoriais)
-- Stable Diffusion (instalaçêo local)
+- Stable Diffusion (instalação local)
 - Leonardo AI (alternativa)
 
 **Vídeo:**
@@ -320,10 +320,10 @@
 **Áudio/Voz:**
 - ElevenLabs (voice cloning)
 - Murf AI (voiceovers)
-- Adobe Podcast AI (ediçêo)
-- Descript (transcriçêo)
+- Adobe Podcast AI (edição)
+- Descript (transcrição)
 
-### 3.2 Produtividade e Gestêo
+### 3.2 Produtividade e Gestão
 
 #### Notion AI Templates
 - **Workspace ATIA pré-configurado**
@@ -333,7 +333,7 @@
   - Templates de projetos
 
 - **Database de projetos**
-  - Kanban de implementaçêo
+  - Kanban de implementação
   - Sprints e milestones
   - Resource tracking
   - ROI calculator integrado
@@ -347,7 +347,7 @@
 #### Planilhas e Calculadoras
 - 💰 **ROI Calculator de IA**
   - Estimativa de economias
-  - Projeçêo de ganhos
+  - Projeção de ganhos
   - Payback period
   - Cenários comparativos
 
@@ -359,8 +359,8 @@
 
 - 💵 **Cost Calculator (APIs)**
   - Estimativa de custos mensais
-  - Comparaçêo de providers
-  - Otimizaçêo de uso
+  - Comparação de providers
+  - Otimização de uso
   - Budget planning
 
 ### 3.3 Recursos de Carreira
@@ -388,8 +388,8 @@
 - **Vagas em IA curadas**
   - Remote-first
   - Filtros por nível
-  - Aplicaçêo direta
-  - Atualizaçêo semanal
+  - Aplicação direta
+  - Atualização semanal
 
 - **Empresas contratando**
   - Perfil de empresas
@@ -399,15 +399,15 @@
 
 - **Salários e tendências**
   - Data de mercado
-  - Por regiêo/país
+  - Por região/país
   - Por senioridade
-  - Evoluçêo temporal
+  - Evolução temporal
 
 ---
 
 ## 👥 4. COMUNIDADE (Dropdown)
 
-### 4.1 Canais de Comunicaçêo
+### 4.1 Canais de Comunicação
 
 #### Discord ATIA ⭐
 **Estrutura de Canais:**
@@ -440,11 +440,11 @@
 - Office hours
 - Workshops ao vivo
 
-#### Fórum de Discussêo
+#### Fórum de Discussão
 - **Q&A por capítulo**
-  - Sistema de votaçêo
+  - Sistema de votação
   - Respostas verificadas
-  - Gamificaçêo (pontos)
+  - Gamificação (pontos)
 
 - **Projetos compartilhados**
   - Código open-source
@@ -479,15 +479,15 @@
 #### Showcase de Projetos
 - **Galeria de projetos dos alunos**
   - Filtros por categoria
-  - Votaçêo da comunidade
+  - Votação da comunidade
   - Featured projects
 
 - **Case studies da comunidade**
-  - Documentaçêo detalhada
+  - Documentação detalhada
   - Métricas de sucesso
   - Código disponível
 
-- **Inspiraçêo e feedback**
+- **Inspiração e feedback**
   - Code reviews
   - Sugestões de melhoria
   - Mentoria peer-to-peer
@@ -505,8 +505,8 @@
   - Transcrições
   - Resources links
 
-- **Certificados de participaçêo**
-  - Emissêo automática
+- **Certificados de participação**
+  - Emissão automática
   - Horas de desenvolvimento
   - Badge no perfil
 
@@ -532,7 +532,7 @@
 - **Conecte-se por interesse**
   - Filtros por área
   - Skills e expertise
-  - Localizaçêo
+  - Localização
 
 - **Encontre parceiros de projeto**
   - Match algorithm
@@ -558,7 +558,7 @@
 │ ████████████████████░░░░░░░░░░░░ 50% Completo             │
 │                                                             │
 │ 🌟 Fundamentos: ✓✓✓✓✓ 5/5 capítulos (100%)               │
-│ ⚡ Aplicaçêo:   ✓✓○○○ 2/5 capítulos (40%)                │
+│ ⚡ Aplicação:   ✓✓○○○ 2/5 capítulos (40%)                │
 │ 👑 Estratégico: ○○○○  0/4 capítulos (0%)                 │
 │                                                             │
 │ ─────────────────────────────────────────────────────────  │
@@ -577,7 +577,7 @@
 │                                                             │
 │ 1. 📖 Completar Cap 8: Marketing Digital com IA            │
 │    ⏱️ Tempo estimado: 1h 15min                             │
-│    🎯 Próximo: Personalizaçêo em Massa                     │
+│    🎯 Próximo: Personalização em Massa                     │
 │                                                             │
 │ 2. 🎬 Assistir: Webinar "GPTs na Prática" (amanhê 19h)    │
 │                                                             │
@@ -593,7 +593,7 @@
 - **Capítulos completados**
   - Visual progress bar
   - Checkmarks por capítulo
-  - Porcentagem de conclusêo
+  - Porcentagem de conclusão
 
 - **Quiz scores**
   - Nota por capítulo
@@ -602,13 +602,13 @@
 
 - **Tempo estimado restante**
   - Baseado no seu ritmo
-  - Projeçêo de conclusêo
+  - Projeção de conclusão
   - Metas ajustáveis
 
 #### 2. Certificados Obtidos
 - **Downloads**
   - PDF de alta qualidade
-  - Versêo digital verificável
+  - Versão digital verificável
   - Blockchain certificate ID
 
 - **Compartilhamento social**
@@ -619,7 +619,7 @@
 #### 3. Projetos em Andamento
 - **Lista de projetos**
   - Status visual (0-100%)
-  - Última atualizaçêo
+  - Última atualização
   - Links para código
 
 - **Status e deadlines**
@@ -641,7 +641,7 @@
 - **Metas semanais**
   - Definíveis pelo usuário
   - Tracking automático
-  - Celebraçêo de conquistas
+  - Celebração de conquistas
 
 #### 5. Analytics e Insights
 - **Tempo de estudo**
@@ -652,7 +652,7 @@
 - **Tópicos de maior interesse**
   - Heatmap de interações
   - Tópicos expandidos
-  - Tempo por seçêo
+  - Tempo por seção
 
 - **Recomendações personalizadas**
   - "Você pode gostar de..."
@@ -661,16 +661,16 @@
 
 ---
 
-## 💡 IMPLEMENTAÇêO: ROADMAP SUGERIDO
+## 💡 IMPLEMENTAÇão: ROADMAP SUGERIDO
 
-### FASE 1: MVP (Implementaçêo Imediata - 1 semana)
+### FASE 1: MVP (Implementação Imediata - 1 semana)
 
 **Prioridade ALTA:**
 - ✅ Menu "Níveis" com dropdown (já existe parcialmente)
 - 📥 Página "Recursos" básica com:
   - Download do PDF completo
   - 10 templates de prompt essenciais
-  - Glossário de IA (versêo 1.0)
+  - Glossário de IA (versão 1.0)
 - 📊 "Meu Progresso" MVP:
   - Tracking com localStorage
   - Progress bars simples
@@ -683,7 +683,7 @@
 
 **Entregáveis:**
 - 3 novas páginas HTML
-- Sistema de navegaçêo expandido
+- Sistema de navegação expandido
 - 10+ arquivos para download
 
 ---
@@ -700,24 +700,24 @@
   - 30 livros recomendados com reviews
   - Embedding de vídeos YouTube
 - 🎓 Sistema de Certificados:
-  - Geraçêo automática de PDF
+  - Geração automática de PDF
   - Badges digitais (Open Badges)
-  - Integraçêo LinkedIn
+  - Integração LinkedIn
 
 **Tecnologias:**
 - Backend leve (Node.js/Express ou Python/Flask)
 - Database simples (SQLite ou Firebase)
-- API para geraçêo de certificados
-- Integraçêo LinkedIn API
+- API para geração de certificados
+- Integração LinkedIn API
 
 **Entregáveis:**
 - 5+ novas páginas
-- Sistema de certificaçêo funcional
+- Sistema de certificação funcional
 - 100+ recursos curados
 
 ---
 
-### FASE 3: Comunidade e Gamificaçêo (3-6 meses)
+### FASE 3: Comunidade e Gamificação (3-6 meses)
 
 **Prioridade BAIXA (mas alto impacto):**
 - 👥 Comunidade:
@@ -725,10 +725,10 @@
   - Fórum (Discourse ou similar)
   - Sistema de eventos/webinars
 - 🚀 Projetos e Desafios:
-  - Plataforma de submissêo
+  - Plataforma de submissão
   - Voting system
   - Showcase público
-- 🎮 Gamificaçêo avançada:
+- 🎮 Gamificação avançada:
   - Sistema de XP e níveis
   - Achievements/Badges
   - Leaderboards
@@ -738,12 +738,12 @@
 - Discord (plataforma externa)
 - Discourse ou Forem (fórum)
 - PostgreSQL (database robusto)
-- Sistema de autenticaçêo (Auth0 ou similar)
+- Sistema de autenticação (Auth0 ou similar)
 - Analytics (Mixpanel ou Plausible)
 
 **Entregáveis:**
 - Comunidade ativa
-- Sistema de gamificaçêo completo
+- Sistema de gamificação completo
 - Plataforma de projetos
 
 ---
@@ -755,11 +755,11 @@
 2. **Hierarquia clara**: Mega menus organizados em 2-3 colunas
 3. **Mobile-first**: Responsivo em todos os breakpoints
 4. **Acessibilidade**: WCAG 2.1 AA compliance
-5. **Performance**: Lazy loading, otimizaçêo de assets
+5. **Performance**: Lazy loading, otimização de assets
 
 ### Paleta de Cores (existente):
 - 🌟 Fundamentos: `#10B981` (green)
-- ⚡ Aplicaçêo: `#3B82F6` (blue)
+- ⚡ Aplicação: `#3B82F6` (blue)
 - 👑 Estratégico: `#8B5CF6` (purple)
 - Neutros: Grays do Tailwind
 
@@ -778,17 +778,17 @@
 
 **Engajamento:**
 - Tempo médio no site
-- Taxa de conclusêo de capítulos
+- Taxa de conclusão de capítulos
 - Downloads de recursos
-- Participaçêo em comunidade
+- Participação em comunidade
 
-**Conversêo:**
+**Conversão:**
 - Taxa de registro → primeiro capítulo
-- Taxa de completaçêo por nível
+- Taxa de completação por nível
 - Certificados emitidos
 - Projetos submetidos
 
-**Retençêo:**
+**Retenção:**
 - Usuários ativos diários/semanais/mensais (DAU/WAU/MAU)
 - Churn rate
 - Streak médio de estudo
@@ -806,17 +806,17 @@
 
 ### Decisões Necessárias:
 1. **Priorizar FASE 1, 2 ou 3?**
-   - Recomendaçêo: Começar com Fase 1 (MVP)
+   - Recomendação: Começar com Fase 1 (MVP)
 
 2. **Backend necessário?**
-   - Fase 1: Nêo (apenas frontend + localStorage)
+   - Fase 1: Não (apenas frontend + localStorage)
    - Fase 2: Sim (leve, para certificados)
    - Fase 3: Sim (robusto, para comunidade)
 
 3. **Modelo de negócio?**
    - Gratuito com recursos premium?
    - Totalmente gratuito?
-   - Certificaçêo paga?
+   - Certificação paga?
 
 ### Ações Imediatas (quando retomar):
 1. Revisar e validar esta proposta
@@ -834,12 +834,12 @@
 - **SEO**: Todas as páginas devem ter meta tags adequadas
 - **Analytics**: Implementar tracking (Google Analytics ou Plausible)
 - **Performance**: Lighthouse score > 90
-- **Segurança**: HTTPS, sanitizaçêo de inputs, proteçêo CSRF
+- **Segurança**: HTTPS, sanitização de inputs, proteção CSRF
 
 ### Considerações de Conteúdo:
 - **Qualidade**: Curadoria rigorosa de recursos
-- **Atualizaçêo**: Processo para manter conteúdo atual
-- **Localizaçêo**: PT-BR primeiro, EN considerado para futuro
+- **Atualização**: Processo para manter conteúdo atual
+- **Localização**: PT-BR primeiro, EN considerado para futuro
 - **Acessibilidade**: Alt texts, ARIA labels, keyboard navigation
 
 ### Integrações Potenciais:
@@ -847,10 +847,10 @@
 - GitHub API (showcase de código)
 - Calendar APIs (eventos, webinars)
 - Email marketing (Mailchimp, SendGrid)
-- Payment gateway (se certificaçêo paga)
+- Payment gateway (se certificação paga)
 
 ---
 
 **FIM DO DOCUMENTO**
 
-Para discussêo e aprovaçêo: [Deixar espaço para notas/comentários]
+Para discussão e aprovação: [Deixar espaço para notas/comentários]

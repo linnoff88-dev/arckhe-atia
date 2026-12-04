@@ -9,7 +9,7 @@
       {
         "nome": "Código Fonte TV",
         "url": "https://www.youtube.com/@codigofontetv",
-        "foco": "IA, tecnologia, programaçêo",
+        "foco": "IA, tecnologia, programação",
         "idioma": "pt-BR"
       },
       {
@@ -27,7 +27,7 @@
       {
         "nome": "Asimov Academy",
         "url": "https://hub.asimov.academy",
-        "foco": "História da IA, educaçêo técnica",
+        "foco": "História da IA, educação técnica",
         "idioma": "pt-BR"
       },
       {
@@ -65,31 +65,31 @@
   "capitulos": {
     "capitulo1": {
       "id": "cap1-tsunami-ia",
-      "titulo": "O Tsunami da IA - Compreendendo a Revoluçêo Digital",
+      "titulo": "O Tsunami da IA - Compreendendo a Revolução Digital",
       "videos": [
         {
           "titulo": "História da Inteligência Artificial - De Alan Turing aos Dias Atuais",
-          "descricao": "Explicaçêo visual da evoluçêo da IA desde os pioneiros até as inovações atuais",
+          "descricao": "Explicação visual da evolução da IA desde os pioneiros até as inovações atuais",
           "canal": "Asimov Academy",
           "duracao_estimada": "10-15 min",
-          "temas": ["história", "evoluçêo", "timeline"],
+          "temas": ["história", "evolução", "timeline"],
           "idioma": "pt-BR",
           "url_youtube": "[BUSCAR: história inteligência artificial Alan Turing português]",
-          "nota_busca": "Buscar vídeos sobre história da IA mencionando Alan Turing, evoluçêo e estado atual"
+          "nota_busca": "Buscar vídeos sobre história da IA mencionando Alan Turing, evolução e estado atual"
         },
         {
-          "titulo": "A Revoluçêo da IA Generativa em 2024-2025",
+          "titulo": "A Revolução da IA Generativa em 2024-2025",
           "descricao": "Panorama das mudanças recentes e impacto da IA generativa",
           "canal": "Código Fonte TV ou Filipe Deschamps",
           "duracao_estimada": "15-20 min",
           "temas": ["IA generativa", "2024", "2025", "tendências"],
           "idioma": "pt-BR",
-          "url_youtube": "[BUSCAR: IA generativa 2024 2025 revoluçêo português]",
+          "url_youtube": "[BUSCAR: IA generativa 2024 2025 revolução português]",
           "nota_busca": "Buscar vídeos recentes sobre IA generativa e suas mudanças"
         },
         {
           "titulo": "Entendendo Crescimento Exponencial vs Linear",
-          "descricao": "Demonstraçêo visual de como tecnologias exponenciais diferem das lineares",
+          "descricao": "Demonstração visual de como tecnologias exponenciais diferem das lineares",
           "canal": "Khan Academy ou similar",
           "duracao_estimada": "8-10 min",
           "temas": ["matemática", "exponencial", "crescimento"],
@@ -115,7 +115,7 @@
           "titulo": "Timeline Interativa da IA",
           "url": "https://www.ibm.com/think/topics/history-of-artificial-intelligence",
           "tipo": "interativo",
-          "descricao": "Linha do tempo visual da evoluçêo da IA pela IBM"
+          "descricao": "Linha do tempo visual da evolução da IA pela IBM"
         }
       ],
       "downloads": [
@@ -130,7 +130,7 @@
 
     "capitulo2": {
       "id": "cap2-mercado-trabalho",
-      "titulo": "Transformaçêo Digital e o Novo Mercado de Trabalho",
+      "titulo": "Transformação Digital e o Novo Mercado de Trabalho",
       "videos": [
         {
           "titulo": "As Profissões do Futuro com IA",
@@ -140,27 +140,27 @@
           "temas": ["profissões", "mercado", "futuro"],
           "idioma": "pt-BR",
           "url_youtube": "[BUSCAR: profissões futuro IA mercado trabalho]",
-          "nota_busca": "Buscar vídeos sobre novas profissões e transformaçêo do mercado"
+          "nota_busca": "Buscar vídeos sobre novas profissões e transformação do mercado"
         },
         {
           "titulo": "Impacto da IA no Mercado de Trabalho Brasileiro",
           "descricao": "Análise específica do contexto brasileiro",
           "canal": "Exame, InfoMoney ou similar",
           "duracao_estimada": "10-15 min",
-          "temas": ["Brasil", "emprego", "automaçêo"],
+          "temas": ["Brasil", "emprego", "automação"],
           "idioma": "pt-BR",
           "url_youtube": "[BUSCAR: IA impacto mercado trabalho Brasil]",
           "nota_busca": "Buscar análises sobre IA e emprego no contexto brasileiro"
         },
         {
-          "titulo": "Automaçêo: Quais Empregos Serêo Substituídos?",
-          "descricao": "Discussêo sobre automaçêo e requalificaçêo profissional",
+          "titulo": "Automação: Quais Empregos Serão Substituídos?",
+          "descricao": "Discussão sobre automação e requalificação profissional",
           "canal": "TEDx Talks (português) ou canais tech BR",
           "duracao_estimada": "15-20 min",
-          "temas": ["automaçêo", "substituiçêo", "requalificaçêo"],
+          "temas": ["automação", "substituição", "requalificação"],
           "idioma": "pt-BR ou en com legendas",
-          "url_youtube": "[BUSCAR: automaçêo empregos substituiçêo IA]",
-          "nota_busca": "Buscar palestras ou análises sobre automaçêo e empregos"
+          "url_youtube": "[BUSCAR: automação empregos substituição IA]",
+          "nota_busca": "Buscar palestras ou análises sobre automação e empregos"
         }
       ],
       "links_uteis": [
@@ -174,7 +174,7 @@
           "titulo": "Profissões do Futuro - Exame",
           "url": "https://exame.com/carreira/futuro-do-trabalho-veja-as-10-profissoes-que-estao-decolando-com-a-inteligencia-artificial/",
           "tipo": "artigo",
-          "descricao": "10 profissões que estêo crescendo com IA"
+          "descricao": "10 profissões que estão crescendo com IA"
         },
         {
           "titulo": "IA no Mercado de Trabalho - Gupy",
@@ -219,7 +219,7 @@
         },
         {
           "titulo": "Diferença entre Prompt Engineering e Context Engineering",
-          "descricao": "Explicaçêo das duas abordagens e quando usar cada uma",
+          "descricao": "Explicação das duas abordagens e quando usar cada uma",
           "canal": "Canais técnicos especializados",
           "duracao_estimada": "10-15 min",
           "temas": ["contexto", "diferenças", "aplicações"],
@@ -291,7 +291,7 @@
 
     "capitulo5": {
       "id": "cap5-automacao-processos",
-      "titulo": "Automaçêo de Processos Empresariais com IA",
+      "titulo": "Automação de Processos Empresariais com IA",
       "videos": [],
       "links_uteis": [],
       "downloads": [],
@@ -318,7 +318,7 @@
 
     "capitulo8": {
       "id": "cap8-marketing-digital",
-      "titulo": "Criaçêo de Conteúdo e Marketing Digital com IA",
+      "titulo": "Criação de Conteúdo e Marketing Digital com IA",
       "videos": [],
       "links_uteis": [],
       "downloads": [],
@@ -327,7 +327,7 @@
 
     "capitulo9": {
       "id": "cap9-vendas-automatizadas",
-      "titulo": "Prospecçêo e Vendas Automatizadas",
+      "titulo": "Prospecção e Vendas Automatizadas",
       "videos": [],
       "links_uteis": [],
       "downloads": [],
@@ -336,7 +336,7 @@
 
     "capitulo10": {
       "id": "cap10-educacao-ia",
-      "titulo": "Educaçêo e Desenvolvimento de Habilidades na Era IA",
+      "titulo": "Educação e Desenvolvimento de Habilidades na Era IA",
       "videos": [],
       "links_uteis": [],
       "downloads": [],
@@ -354,7 +354,7 @@
 
     "capitulo12": {
       "id": "cap12-implementacao-estrategica",
-      "titulo": "Implementaçêo Estratégica de IA nas Organizações",
+      "titulo": "Implementação Estratégica de IA nas Organizações",
       "videos": [],
       "links_uteis": [],
       "downloads": [],
@@ -372,7 +372,7 @@
 
     "capitulo14": {
       "id": "cap14-guia-pratico",
-      "titulo": "Guia Prático de Implementaçêo",
+      "titulo": "Guia Prático de Implementação",
       "videos": [],
       "links_uteis": [],
       "downloads": [],
@@ -381,14 +381,14 @@
   },
 
   "instrucoes_busca": {
-    "youtube": "Para preencher as URLs dos vídeos, busque no YouTube usando os termos sugeridos em 'nota_busca' de cada vídeo. Priorize vídeos em português (pt-BR) com boa qualidade de produçêo, views relevantes e publicados em 2023-2025.",
+    "youtube": "Para preencher as URLs dos vídeos, busque no YouTube usando os termos sugeridos em 'nota_busca' de cada vídeo. Priorize vídeos em português (pt-BR) com boa qualidade de produção, views relevantes e publicados em 2023-2025.",
     "criterios_qualidade": [
       "Vídeos de 2023-2025 (preferencial)",
       "Idioma português brasileiro",
-      "Duraçêo: 8-20 minutos ideal",
-      "Qualidade de produçêo profissional",
+      "Duração: 8-20 minutos ideal",
+      "Qualidade de produção profissional",
       "Canais verificados ou reconhecidos",
-      "Conteúdo educacional, nêo promocional"
+      "Conteúdo educacional, não promocional"
     ],
     "formato_url": "https://youtube.com/watch?v=[VIDEO_ID]"
   }

@@ -1,13 +1,35 @@
-<!DOCTYPE html>
-
-<html class="dark" lang="es">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Módulo 2.1 - GPT personalizados y agentes de IA | ATIA</title>
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-    tailwind.config = {
+<!DOCTYPE html> <html class="dark" lang="es"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <meta charset="utf-8"> <meta content="width=device-width,initial-scale=1" name="viewport"> <title>Módulo 2.1 - GPT personalizados y agentes de IA | ATIA</title> <script src="https://cdn.tailwindcss.com"></script> <script> tailwind.config = {
       darkMode: 'class',
       theme: {
         extend: {
@@ -17,662 +39,7 @@
           }
         }
       }
-    }
-  </script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<style>
-    body { font-family: 'Inter', sans-serif; }
-    .dark body { background-color: #111827; }
-    .topic-explanation { display: none; }
-    .topic-explanation.active { display: block; }
-    html:not(.dark) body { background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #f1f5f9 100%); }
-    html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
-    html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
-    html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
-    html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
-    html:not(.dark) .text-neutral-100 { color: #111827; }
-    html:not(.dark) .text-neutral-300 { color: #4b5563; }
-    html:not(.dark) .text-neutral-400 { color: #6b7280; }
-    html:not(.dark) .text-neutral-500 { color: #9ca3af; }
-    html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
-    html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-  </style>
-<link href="https://inematds.github.io/ATIA/curso/trilha2/modulo-2-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ATIA/en/curso/trilha2/modulo-2-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ATIA/es/curso/trilha2/modulo-2-1.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
-<!-- NAVIGATION -->
-<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="flex justify-between items-center h-14">
-<div class="flex items-center space-x-4">
-<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">🎓</span>
-<span class="font-bold text-lg hidden sm:inline">ATIA</span>
-</a>
-<span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-atia" target="_blank">ARCKHÉ AI.CLUB</a>
-</div>
-<div class="flex items-center space-x-1 sm:space-x-2">
-<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
-<span class="sm:hidden">T1</span>
-<span class="hidden sm:inline">Fundamentos</span>
-</a>
-<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html">
-<span class="sm:hidden">T2</span>
-<span class="hidden sm:inline">Aplicación</span>
-</a>
-<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
-<span class="sm:hidden">T3</span>
-<span class="hidden sm:inline">Estratégico</span>
-</a>
-<button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
-<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
-<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
-</button>
-</div>
-</div>
-</div>
-</nav>
-<!-- BREADCRUMB -->
-<nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-<div class="flex items-center space-x-2 text-sm text-neutral-400">
-<a class="hover:text-blue-400" href="../../index.html">Inicio</a>
-<span>/</span>
-<a class="hover:text-blue-400" href="index.html">Ruta 2</a>
-<span>/</span>
-<span class="text-blue-400">Módulo 2.1</span>
-</div>
-</nav>
-<!-- HEADER -->
-<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">
-        MÓDULO 2.1
-      </span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🤖 Asistentes personalizados y agentes autónomos de IA</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Aprende a crear asistentes de IA a medida y agentes autónomos que planifican, ejecutan y usan herramientas mediante MCP. El mercado de agentes de IA creció de US$ 7,8 bi (2025) a una proyección de US$ 52,6 bi (2030).</p>
-<div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-blue-400">6</div>
-<div class="text-xs text-neutral-400">Temas</div>
-</div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-blue-400">35</div>
-<div class="text-xs text-neutral-400">Minutos</div>
-</div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-blue-400">Interm.</div>
-<div class="text-xs text-neutral-400">Nivel</div>
-</div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-blue-400">Práctico</div>
-<div class="text-xs text-neutral-400">Tipo</div>
-</div>
-</div>
-</div>
-</header>
-<!-- CONTEUDO -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-<!-- TOPICO 1 -->
-<section class="mb-16" id="topico-1">
-<div class="flex items-center space-x-4 mb-6">
-<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">🧠 Asistentes de IA personalizados</h2>
-</div>
-<p class="text-neutral-300 mb-6 leading-relaxed">
-        Un asistente de IA personalizado es una versión adaptada de un modelo de lenguaje (LLM) configurada para atender las necesidades específicas de un negocio, profesión o tarea. Puede ser un GPT personalizado de OpenAI, un proyecto en Claude (Anthropic), un Gem en Gemini (Google) o una solución self-hosted con modelos open-source como LLaMA o DeepSeek. A diferencia de usar la IA genérica, un <strong class="text-blue-400">el asistente personalizado ya viene con instrucciones, conocimientos y personalidad definidos</strong>. Piensa en él como un empleado digital especializado en tu negocio.
-      </p>
-<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">🎯</span> Concepto principal
-        </h3>
-<p class="text-neutral-300 mb-4">Los GPT personalizados funcionan con tres capas de personalización que los hacen únicos y potentes:</p>
-<ul class="space-y-2 text-neutral-300">
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>System Prompt:</strong> Instrucciones detalladas que definen el comportamiento, el tono de voz, los límites y el formato de las respuestas</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>Base de conocimiento:</strong> Documentos, manuales y datos propios que el GPT consulta para responder con precisión</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>Actions:</strong> Capacidad de ejecutar acciones externas, como consultar APIs, enviar correos electrónicos o acceder a bases de datos</span>
-</li>
-</ul>
-</div>
-<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">📊</span> Datos de mercado
-        </h3>
-<ul class="space-y-2 text-neutral-300">
-<li><strong>3 millones+</strong> de GPT personalizados ya se crearon en GPT Store desde su lanzamiento</li>
-<li><strong>67%</strong> de las empresas Fortune 500 ya utilizan alguna forma de GPT personalizado internamente</li>
-<li><strong>40%</strong> de reducción en costos de atención al cliente reportada por empresas que adoptaron GPT especializados</li>
-</ul>
-</div>
-<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">💡</span> Consejo práctico
-        </h3>
-<p class="text-neutral-300">Empieza creando un GPT personalizado para una tarea que realizas repetidamente. Por ejemplo, si respondes con frecuencia los correos electrónicos de clientes, crea un GPT con el tono de tu empresa, las preguntas frecuentes completas y plantillas de respuesta. En una semana, habrás ahorrado horas de trabajo manual.</p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">✓ Qué HACER</h4>
-<ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Definir un propósito claro y específico para el GPT</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Alimentar con documentos de calidad y actualizados</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Probar exhaustivamente antes de publicar</span>
-</li>
-</ul>
-</div>
-<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Qué NO hacer</h4>
-<ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span>Crear un GPT genérico que intenta hacerlo todo</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span>Ignorar las barreras de protección y los límites de seguridad</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span>Publicar sin definir políticas de privacidad</span>
-</li>
-</ul>
-</div>
-</div>
-</section>
-<!-- TOPICO 2 -->
-<section class="mb-16" id="topico-2">
-<div class="flex items-center space-x-4 mb-6">
-<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">⚙️ Configurando tu GPT</h2>
-</div>
-<p class="text-neutral-300 mb-6 leading-relaxed">
-        La configuración de un GPT personalizado es lo que distingue a un asistente mediocre de uno extraordinario. El proceso consta de tres etapas fundamentales: <strong class="text-blue-400">definir instrucciones precisas</strong>, cargar una base de conocimientos relevante y configurar acciones que GPT pueda ejecutar. Cada decisión de configuración impacta directamente la calidad de las respuestas y la experiencia del usuario final.
-      </p>
-<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">🔧</span> Anatomía de un System Prompt eficaz
-        </h3>
-<p class="text-neutral-300 mb-4">Un system prompt bien construido sigue una estructura lógica que guía el comportamiento de GPT en todas las situaciones:</p>
-<ul class="space-y-2 text-neutral-300">
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>Identidad:</strong> Quién es el GPT, su especialidad y contexto de actuación</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>Reglas:</strong> Qué debe y qué no debe hacer, límites claros de actuación</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>Formato:</strong> Cómo estructurar las respuestas, usar listas, definir el tamaño ideal y el lenguaje</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>Ejemplos:</strong> Ejemplos de respuestas ideales para que el GPT las siga como referencia</span>
-</li>
-</ul>
-</div>
-<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">📂</span> Base de conocimiento (RAG)
-        </h3>
-<ul class="space-y-2 text-neutral-300">
-<li><strong>RAG</strong> (Retrieval-Augmented Generation) permite que GPT consulte documentos específicos antes de responder</li>
-<li><strong>Formatos aceptados:</strong> PDF, DOCX, TXT, CSV, JSON - hasta 20 archivos por GPT</li>
-<li><strong>Tamaño máximo:</strong> 512MB por archivo, lo ideal es mantener los documentos enfocados y bien organizados</li>
-<li><strong>Actualización:</strong> Los documentos se pueden reemplazar en cualquier momento sin reconfigurar el GPT</li>
-</ul>
-</div>
-<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">💡</span> Consejo práctico
-        </h3>
-<p class="text-neutral-300">Usa la técnica de "Conversation Starters" para guiar a los usuarios. Agrega 4 preguntas iniciales que muestren las capacidades de tu GPT. Por ejemplo: "Analiza este contrato", "Genera un informe mensual", "Responde esta duda del cliente". Esto reduce la curva de aprendizaje y aumenta la adopción.</p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">✓ Qué HACER</h4>
-<ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Escribir instrucciones claras y sin ambigüedades</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Organiza los documentos por tema antes de cargarlos</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Iterar el system prompt a partir de pruebas reales</span>
-</li>
-</ul>
-</div>
-<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Qué NO hacer</h4>
-<ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span>Escribir instrucciones vagas como "sé útil"</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span>Subir documentos desactualizados o irrelevantes</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span>Ignorar escenarios de error y casos extremos</span>
-</li>
-</ul>
-</div>
-</div>
-</section>
-<!-- TOPICO 3 -->
-<section class="mb-16" id="topico-3">
-<div class="flex items-center space-x-4 mb-6">
-<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">🤝 Agentes de IA</h2>
-</div>
-<p class="text-neutral-300 mb-6 leading-relaxed">
-        Los agentes de IA son el gran avance de 2025-2026. Mientras un chatbot responde preguntas, un <strong class="text-blue-400">el agente planifica, decide y ejecuta tareas de forma autónoma</strong>. Divide problemas complejos en etapas, usa herramientas externas mediante MCP, evalúa resultados y ajusta su estrategia. En 2026, el mercado de agentes vale US$ 7,84 bilhões, con una proyección de US$ 52,6 bilhões hasta 2030. La innovación más importante fue el "modo de agente": la IA no solo genera código o texto, también ejecuta, lee errores, depura e itera de forma autónoma.
-      </p>
-<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">🔄</span> Cómo funcionan los agentes
-        </h3>
-<p class="text-neutral-300 mb-4">El ciclo de operación de un agente de IA sigue un bucle continuo de percepción, razonamiento y acción:</p>
-<ul class="space-y-2 text-neutral-300">
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>Percepción:</strong> El agente recibe una tarea y analiza el contexto disponible</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>Planificación:</strong> Divide la tarea en subtareas y define el orden de ejecución</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>Acción:</strong> Ejecuta cada subtarea usando las herramientas disponibles (APIs, búsqueda, cálculo)</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>Reflexión:</strong> Evalúa el resultado y decide si es necesario ajustar la estrategia</span>
-</li>
-</ul>
-</div>
-<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">📊</span> Frameworks de agentes
-        </h3>
-<ul class="space-y-2 text-neutral-300">
-<li><strong>Claude Code / Cursor / Copilot:</strong> Agentes de código que ejecutan, depuran e iteran de forma autónoma: el paradigma del «vibe coding»</li>
-<li><strong>OpenAI Agents SDK:</strong> Framework oficial para crear agentes con herramientas, handoffs y guardrails, con soporte nativo para MCP</li>
-<li><strong>LangChain/LangGraph:</strong> Framework flexible para crear agentes con acceso a herramientas personalizadas y grafos de ejecución</li>
-<li><strong>CrewAI:</strong> Orquesta varios agentes con distintos roles que colaboran en tareas complejas</li>
-<li><strong>Anthropic Agent SDK:</strong> Para crear agentes con Claude, con soporte nativo para MCP y computer use</li>
-</ul>
-</div>
-<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">💡</span> Consejo práctico
-        </h3>
-<p class="text-neutral-300">Empieza con agentes simples para una sola tarea antes de intentar orquestar varios agentes. Un agente que investiga los precios de la competencia y genera un informe ya aporta muchísimo valor. La complejidad de los sistemas multiagente solo tiene sentido cuando dominas los fundamentos.</p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">✓ Qué HACER</h4>
-<ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Definir límites claros de autonomía para el agente</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Implementar registros para auditar las decisiones del agente</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Incluir puntos de verificación humana en tareas críticas</span>
-</li>
-</ul>
-</div>
-<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Qué NO hacer</h4>
-<ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span>Dar autonomía total sin supervisión en tareas financieras</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span>Ignorar los costos de API en ciclos de ejecución largos</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span>Confiar ciegamente en los resultados sin validarlos</span>
-</li>
-</ul>
-</div>
-</div>
-</section>
-<!-- TOPICO 4 -->
-<section class="mb-16" id="topico-4">
-<div class="flex items-center space-x-4 mb-6">
-<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">🔗 Integraciones y APIs</h2>
-</div>
-<p class="text-neutral-300 mb-6 leading-relaxed">
-        La verdadera magia de los asistentes de IA ocurre cuando se conectan con el mundo real. En 2025-2026, el <strong class="text-blue-400">Model Context Protocol (MCP)</strong> revolucionó la forma en que funcionan estas conexiones: en lugar de integraciones personalizadas para cada herramienta, MCP creó un estándar universal — como un "USB-C" para agentes de IA. Con 97 millones de descargas mensuales y más de 10.000 servidores públicos, MCP es el nuevo estándar de la industria.
-      </p>
-<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">🌐</span> Formas de integrar agentes (2026)
-        </h3>
-<p class="text-neutral-300 mb-4">Existen distintos niveles de integración, desde el más simple hasta el más avanzado:</p>
-<ul class="space-y-2 text-neutral-300">
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>MCP (Model Context Protocol):</strong> Estándar universal para conectar agentes con herramientas. Compatible con Claude, ChatGPT, Gemini, Cursor y n8n</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>No-code (n8n/Zapier/Make):</strong> Conecta agentes con miles de aplicaciones sin programar</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>GPT Actions / Gems:</strong> Configura acciones directamente en los creadores de OpenAI o Google</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>A2A (Agent-to-Agent):</strong> Protocolo de Google para que los agentes se comuniquen entre sí</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>APIs directas (SDKs):</strong> Control total mediante código con Anthropic SDK, OpenAI SDK o APIs REST</span>
-</li>
-</ul>
-</div>
-<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">🔌</span> Integraciones más comunes
-        </h3>
-<ul class="space-y-2 text-neutral-300">
-<li><strong>Google Workspace:</strong> Leer correos electrónicos, crear documentos, agendar reuniones, actualizar hojas de cálculo</li>
-<li><strong>CRM (HubSpot/Salesforce):</strong> Consultar datos de clientes, crear acuerdos y actualizar contactos</li>
-<li><strong>Slack/Teams:</strong> Enviar notificaciones, responder mensajes, crear canales</li>
-<li><strong>Bases de datos:</strong> Consultar y actualizar registros en tiempo real mediante la API REST</li>
-</ul>
-</div>
-<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">💡</span> Consejo práctico
-        </h3>
-<p class="text-neutral-300">Si no sabes programar, empieza con Zapier o Make. Crea un flujo sencillo: cuando alguien complete un formulario en tu sitio web, GPT analiza las respuestas y envía automáticamente un correo electrónico personalizado. Esta automatización básica ya demuestra el poder de las integraciones y se puede crear en menos de una hora.</p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">✓ Qué HACER</h4>
-<ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Usar autenticación segura (OAuth 2.0) para APIs</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Implementar un manejo robusto de errores</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Documentar todas las integraciones y sus propósitos</span>
-</li>
-</ul>
-</div>
-<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Qué NO hacer</h4>
-<ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span>Exponer claves de API en el código o las instrucciones del GPT</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span>Crear integraciones sin límites de tasa para evitar costos excesivos</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span>Conectar con sistemas críticos sin hacer pruebas exhaustivas primero</span>
-</li>
-</ul>
-</div>
-</div>
-</section>
-<!-- TOPICO 5 -->
-<section class="mb-16" id="topico-5">
-<div class="flex items-center space-x-4 mb-6">
-<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">💡 Casos de uso</h2>
-</div>
-<p class="text-neutral-300 mb-6 leading-relaxed">
-        La teoría cobra vida cuando observamos cómo empresas reales están usando GPT personalizados y agentes de IA para resolver problemas concretos. Desde startups hasta grandes corporaciones, los <strong class="text-blue-400">los casos de uso más exitosos comparten una característica: resuelven un problema específico de forma medible</strong>. No se trata de implementar IA por implementarla, sino de identificar cuellos de botella operativos donde la automatización inteligente genera un ROI comprobado.
-      </p>
-<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">🏢</span> Casos reales de éxito
-        </h3>
-<div class="space-y-6">
-<div class="flex items-start space-x-4">
-<div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center">
-<span class="text-blue-400 font-bold">1</span>
-</div>
-<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-<h4 class="font-semibold text-white mb-2">Atención al cliente</h4>
-<p class="text-sm text-neutral-400 mb-3">E-commerce con 50K clientes/mes</p>
-<p class="text-neutral-300 text-sm">GPT entrenado con las preguntas frecuentes completas, las políticas de cambio y el historial de pedidos. Resuelve el 78% de las consultas sin intervención humana, y reduce el tiempo promedio de respuesta de 4 horas a 30 segundos.</p>
-</div>
-</div>
-<div class="flex items-start space-x-4">
-<div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center">
-<span class="text-blue-400 font-bold">2</span>
-</div>
-<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-<h4 class="font-semibold text-white mb-2">Análisis de contratos</h4>
-<p class="text-sm text-neutral-400 mb-3">Bufete de abogados</p>
-<p class="text-neutral-300 text-sm">Agente de IA que analiza contratos, identifica cláusulas de riesgo, compara con la legislación vigente y genera un informe de recomendaciones. El tiempo de análisis se reduce de 3 días a 15 minutos.</p>
-</div>
-</div>
-<div class="flex items-start space-x-4">
-<div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center">
-<span class="text-blue-400 font-bold">3</span>
-</div>
-<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-<h4 class="font-semibold text-white mb-2">Incorporación de empleados</h4>
-<p class="text-sm text-neutral-400 mb-3">Empresa de tecnología con 500+ colaboradores</p>
-<p class="text-neutral-300 text-sm">GPT que guía a los nuevos empleados durante el proceso de integración, responde preguntas sobre beneficios, políticas y herramientas, y agenda capacitaciones automáticamente. Reducción del 60% en el tiempo del área de RR. HH.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">💡</span> Consejo práctico
-        </h3>
-<p class="text-neutral-300">Para identificar el mejor caso de uso en tu empresa, hazte esta pregunta: "¿Qué tarea repetitiva consume más tiempo de mi equipo y sigue reglas predecibles?" Si la respuesta implica consultar información, seguir scripts o completar plantillas, es una opción perfecta para un GPT personalizado.</p>
-</div>
-</section>
-<!-- TOPICO 6 -->
-<section class="mb-16" id="topico-6">
-<div class="flex items-center space-x-4 mb-6">
-<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">🚀 Publicación y monetización</h2>
-</div>
-<p class="text-neutral-300 mb-6 leading-relaxed">
-        Crear un GPT excepcional es solo la mitad del camino. La otra mitad es llevarlo al mercado de forma estratégica. La <strong class="text-blue-400">La GPT Store de OpenAI y marketplaces similares crearon un ecosistema completamente nuevo</strong> para emprendedores digitales. Los profesionales que dominan la publicación y monetización de GPT están construyendo negocios rentables con costos operativos mínimos y una escalabilidad prácticamente ilimitada.
-      </p>
-<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">💰</span> Modelos de monetización
-        </h3>
-<ul class="space-y-2 text-neutral-300">
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>GPT Store:</strong> Publica gratis y gana según el número de usuarios activos</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>SaaS con IA:</strong> Construye un producto completo usando la API y cobra una suscripción mensual</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>Consultoría:</strong> Ofrece servicios de creación de GPT personalizados para empresas</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-blue-400 mt-1">•</span>
-<span><strong>White-label:</strong> Crea GPTs que las empresas puedan personalizar con su propia marca</span>
-</li>
-</ul>
-</div>
-<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-<span class="mr-2">📊</span> Métricas de éxito
-        </h3>
-<ul class="space-y-2 text-neutral-300">
-<li><strong>DAU (usuarios activos diarios):</strong> Cantidad de usuarios únicos que usan tu GPT diariamente</li>
-<li><strong>Retención D7/D30:</strong> Porcentaje de usuarios que regresan después de 7 y 30 días</li>
-<li><strong>Sesiones por usuario:</strong> Número medio de conversaciones por usuario, indica el nivel de interacción</li>
-<li><strong>NPS (Net Promoter Score):</strong> Satisfacción de los usuarios y propensión a recomendar</li>
-</ul>
-</div>
-<div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-<span class="mr-2">💡</span> Consejo práctico
-        </h3>
-<p class="text-neutral-300">Antes de publicar, valida tu GPT con al menos 20 usuarios reales. Recopila comentarios estructurados sobre la claridad de las respuestas, su utilidad y los puntos de frustración. Haz al menos 3 iteraciones antes del lanzamiento oficial. Los GPT que pasan por una validación tienen una retención 4 veces mayor que los que se lanzan sin pruebas.</p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">✓ Qué HACER</h4>
-<ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Crear una página de destino clara con una propuesta de valor</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Recopilar comentarios continuamente e iterar rápidamente</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-emerald-400">✓</span>
-<span>Monitorea las métricas de uso y satisfacción semanalmente</span>
-</li>
-</ul>
-</div>
-<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Qué NO hacer</h4>
-<ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span>Lanzar sin una estrategia de distribución definida</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span>Prometer funcionalidades que GPT no ofrece</span>
-</li>
-<li class="flex items-start space-x-2">
-<span class="text-red-400">✗</span>
-<span>Abandonar GPT después del lanzamiento sin darle mantenimiento</span>
-</li>
-</ul>
-</div>
-</div>
-</section>
-<!-- RESUMO -->
-<section class="mb-12">
-<div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center">
-<span class="mr-3">📋</span> Resumen del módulo
-        </h2>
-<div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
-<div>
-<strong class="text-white">Asistentes personalizados</strong>
-<span class="text-neutral-400"> - Versiones personalizadas de LLM (GPTs, Claude Projects, Gems) con instrucciones y conocimientos</span>
-</div>
-</div>
-<div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
-<div>
-<strong class="text-white">Configuración</strong>
-<span class="text-neutral-400"> - System prompt, RAG y actions son los tres pilares de un GPT eficaz</span>
-</div>
-</div>
-<div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
-<div>
-<strong class="text-white">Agentes de IA</strong>
-<span class="text-neutral-400"> - Sistemas autónomos con modo de agente, MCP y orquestación multiagente</span>
-</div>
-</div>
-<div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
-<div>
-<strong class="text-white">Integraciones</strong>
-<span class="text-neutral-400"> - MCP, A2A y APIs conectan agentes con el mundo real</span>
-</div>
-</div>
-<div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
-<div>
-<strong class="text-white">Casos de uso</strong>
-<span class="text-neutral-400"> - La atención, el análisis y la automatización son las aplicaciones de mayor impacto</span>
-</div>
-</div>
-<div class="flex items-start space-x-3">
-<span class="text-blue-400 mt-1">✓</span>
-<div>
-<strong class="text-white">Monetización</strong>
-<span class="text-neutral-400"> - GPT Store, SaaS y consultoría son modelos de negocio viables</span>
-</div>
-</div>
-</div>
-<div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-blue-400 mb-2">Siguiente módulo:</h3>
-<p class="text-neutral-300">2.2 - Las nuevas profesiones de la era de la IA</p>
-</div>
-<div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-            ← Volver a la ruta
-          </a>
-<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-2.html">
-            Siguiente módulo →
-          </a>
-</div>
-</div>
-</section>
-</main>
-<!-- FOOTER -->
-<footer class="border-t border-dark-600 py-8 mt-16">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ATIA - Curso de IA y Oportunidades Digitales - 2026</p>
-</div>
-</footer>
-<!-- SCRIPTS -->
-<script>
-    function toggleTopic(button) {
+    } </script> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Atkinson+Hyperlegible&amp;display=swap" rel="stylesheet"> <style>body{font-family:Inter,sans-serif}.dark body{background-color:#111827}.topic-explanation{display:none}.topic-explanation.active{display:block}html:not(.dark) body{background:linear-gradient(135deg,#f8fafc 0,#e2e8f0 50%,#f1f5f9 100%)}html:not(.dark) .bg-dark-900{background-color:#fff}html:not(.dark) .bg-dark-800{background-color:#f9fafb}html:not(.dark) .bg-dark-700{background-color:#f3f4f6}html:not(.dark) .bg-dark-600{background-color:#e5e7eb}html:not(.dark) .text-neutral-100{color:#111827}html:not(.dark) .text-neutral-300{color:#4b5563}html:not(.dark) .text-neutral-400{color:#6b7280}html:not(.dark) .text-neutral-500{color:#9ca3af}html:not(.dark) .border-dark-600{border-color:#d1d5db}html:not(.dark) .border-dark-700{border-color:#e5e7eb}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> <link href="https://inematds.github.io/ATIA/curso/trilha2/modulo-2-1.html" hreflang="pt-BR" rel="alternate"><link href="https://inematds.github.io/ATIA/en/curso/trilha2/modulo-2-1.html" hreflang="en" rel="alternate"><link href="https://inematds.github.io/ATIA/es/curso/trilha2/modulo-2-1.html" hreflang="es" rel="alternate"></head> <body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(108,103,189,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#6C67BD">ES</a></div> <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"> <div class="flex justify-between items-center h-14"> <div class="flex items-center space-x-4"> <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"> <span class="text-2xl">🎓</span> <span class="font-bold text-lg hidden sm:inline">ATIA</span> </a> <span class="text-neutral-600">|</span> <a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-atia" target="_blank">ARCKHÉ AI.CLUB</a> </div> <div class="flex items-center space-x-1 sm:space-x-2"> <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"> <span class="sm:hidden">T1</span> <span class="hidden sm:inline">Fundamentos</span> </a> <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html"> <span class="sm:hidden">T2</span> <span class="hidden sm:inline">Aplicación</span> </a> <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"> <span class="sm:hidden">T3</span> <span class="hidden sm:inline">Estratégico</span> </a> <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle"> <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg> <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg> </button> </div> </div> </div> </nav> <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4"> <div class="flex items-center space-x-2 text-sm text-neutral-400"> <a class="hover:text-blue-400" href="../../index.html">Inicio</a> <span>/</span> <a class="hover:text-blue-400" href="index.html">Ruta 2</a> <span>/</span> <span class="text-blue-400">Módulo 2.1</span> </div> </nav> <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600"> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"> <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4"> MÓDULO 2.1 </span> <h1 class="text-3xl sm:text-4xl font-bold mb-4">🤖 Asistentes personalizados y agentes autónomos de IA</h1> <p class="text-lg text-neutral-400 max-w-3xl">Aprende a crear asistentes de IA a medida y agentes autónomos que planifican, ejecutan y usan herramientas mediante MCP. El mercado de agentes de IA creció de US$ 7,8 bi (2025) a una proyección de US$ 52,6 bi (2030).</p> <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl"> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"> <div class="text-xl font-bold text-blue-400">6</div> <div class="text-xs text-neutral-400">Temas</div> </div> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"> <div class="text-xl font-bold text-blue-400">35</div> <div class="text-xs text-neutral-400">Minutos</div> </div> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"> <div class="text-xl font-bold text-blue-400">Interm.</div> <div class="text-xs text-neutral-400">Nivel</div> </div> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"> <div class="text-xl font-bold text-blue-400">Práctico</div> <div class="text-xs text-neutral-400">Tipo</div> </div> </div> </div> </header> <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12"> <section class="mb-16" id="topico-1"> <div class="flex items-center space-x-4 mb-6"> <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span> <h2 class="text-2xl font-bold">🧠 Asistentes de IA personalizados</h2> </div> <p class="text-neutral-300 mb-6 leading-relaxed"> Un asistente de IA personalizado es una versión adaptada de un modelo de lenguaje (LLM) configurada para atender las necesidades específicas de un negocio, profesión o tarea. Puede ser un GPT personalizado de OpenAI, un proyecto en Claude (Anthropic), un Gem en Gemini (Google) o una solución self-hosted con modelos open-source como LLaMA o DeepSeek. A diferencia de usar la IA genérica, un <strong class="text-blue-400">el asistente personalizado ya viene con instrucciones, conocimientos y personalidad definidos</strong>. Piensa en él como un empleado digital especializado en tu negocio. </p> <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6"> <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"> <span class="mr-2">🎯</span> Concepto principal </h3> <p class="text-neutral-300 mb-4">Los GPT personalizados funcionan con tres capas de personalización que los hacen únicos y potentes:</p> <ul class="space-y-2 text-neutral-300"> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>System Prompt:</strong> Instrucciones detalladas que definen el comportamiento, el tono de voz, los límites y el formato de las respuestas</span> </li> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>Base de conocimiento:</strong> Documentos, manuales y datos propios que el GPT consulta para responder con precisión</span> </li> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>Actions:</strong> Capacidad de ejecutar acciones externas, como consultar APIs, enviar correos electrónicos o acceder a bases de datos</span> </li> </ul> </div> <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6"> <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"> <span class="mr-2">📊</span> Datos de mercado </h3> <ul class="space-y-2 text-neutral-300"> <li><strong>3 millones+</strong> de GPT personalizados ya se crearon en GPT Store desde su lanzamiento</li> <li><strong>67%</strong> de las empresas Fortune 500 ya utilizan alguna forma de GPT personalizado internamente</li> <li><strong>40%</strong> de reducción en costos de atención al cliente reportada por empresas que adoptaron GPT especializados</li> </ul> </div> <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6"> <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"> <span class="mr-2">💡</span> Consejo práctico </h3> <p class="text-neutral-300">Empieza creando un GPT personalizado para una tarea que realizas repetidamente. Por ejemplo, si respondes con frecuencia los correos electrónicos de clientes, crea un GPT con el tono de tu empresa, las preguntas frecuentes completas y plantillas de respuesta. En una semana, habrás ahorrado horas de trabajo manual.</p> </div> <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6"> <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"> <h4 class="font-bold text-emerald-400 mb-4">✓ Qué HACER</h4> <ul class="space-y-3 text-neutral-300"> <li class="flex items-start space-x-2"> <span class="text-emerald-400">✓</span> <span>Definir un propósito claro y específico para el GPT</span> </li> <li class="flex items-start space-x-2"> <span class="text-emerald-400">✓</span> <span>Alimentar con documentos de calidad y actualizados</span> </li> <li class="flex items-start space-x-2"> <span class="text-emerald-400">✓</span> <span>Probar exhaustivamente antes de publicar</span> </li> </ul> </div> <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"> <h4 class="font-bold text-red-400 mb-4">✗ Qué NO hacer</h4> <ul class="space-y-3 text-neutral-300"> <li class="flex items-start space-x-2"> <span class="text-red-400">✗</span> <span>Crear un GPT genérico que intenta hacerlo todo</span> </li> <li class="flex items-start space-x-2"> <span class="text-red-400">✗</span> <span>Ignorar las barreras de protección y los límites de seguridad</span> </li> <li class="flex items-start space-x-2"> <span class="text-red-400">✗</span> <span>Publicar sin definir políticas de privacidad</span> </li> </ul> </div> </div> </section> <section class="mb-16" id="topico-2"> <div class="flex items-center space-x-4 mb-6"> <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span> <h2 class="text-2xl font-bold">⚙️ Configurando tu GPT</h2> </div> <p class="text-neutral-300 mb-6 leading-relaxed"> La configuración de un GPT personalizado es lo que distingue a un asistente mediocre de uno extraordinario. El proceso consta de tres etapas fundamentales: <strong class="text-blue-400">definir instrucciones precisas</strong>, cargar una base de conocimientos relevante y configurar acciones que GPT pueda ejecutar. Cada decisión de configuración impacta directamente la calidad de las respuestas y la experiencia del usuario final. </p> <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6"> <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"> <span class="mr-2">🔧</span> Anatomía de un System Prompt eficaz </h3> <p class="text-neutral-300 mb-4">Un system prompt bien construido sigue una estructura lógica que guía el comportamiento de GPT en todas las situaciones:</p> <ul class="space-y-2 text-neutral-300"> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>Identidad:</strong> Quién es el GPT, su especialidad y contexto de actuación</span> </li> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>Reglas:</strong> Qué debe y qué no debe hacer, límites claros de actuación</span> </li> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>Formato:</strong> Cómo estructurar las respuestas, usar listas, definir el tamaño ideal y el lenguaje</span> </li> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>Ejemplos:</strong> Ejemplos de respuestas ideales para que el GPT las siga como referencia</span> </li> </ul> </div> <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6"> <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"> <span class="mr-2">📂</span> Base de conocimiento (RAG) </h3> <ul class="space-y-2 text-neutral-300"> <li><strong>RAG</strong> (Retrieval-Augmented Generation) permite que GPT consulte documentos específicos antes de responder</li> <li><strong>Formatos aceptados:</strong> PDF, DOCX, TXT, CSV, JSON - hasta 20 archivos por GPT</li> <li><strong>Tamaño máximo:</strong> 512MB por archivo, lo ideal es mantener los documentos enfocados y bien organizados</li> <li><strong>Actualización:</strong> Los documentos se pueden reemplazar en cualquier momento sin reconfigurar el GPT</li> </ul> </div> <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6"> <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"> <span class="mr-2">💡</span> Consejo práctico </h3> <p class="text-neutral-300">Usa la técnica de "Conversation Starters" para guiar a los usuarios. Agrega 4 preguntas iniciales que muestren las capacidades de tu GPT. Por ejemplo: "Analiza este contrato", "Genera un informe mensual", "Responde esta duda del cliente". Esto reduce la curva de aprendizaje y aumenta la adopción.</p> </div> <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6"> <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"> <h4 class="font-bold text-emerald-400 mb-4">✓ Qué HACER</h4> <ul class="space-y-3 text-neutral-300"> <li class="flex items-start space-x-2"> <span class="text-emerald-400">✓</span> <span>Escribir instrucciones claras y sin ambigüedades</span> </li> <li class="flex items-start space-x-2"> <span class="text-emerald-400">✓</span> <span>Organiza los documentos por tema antes de cargarlos</span> </li> <li class="flex items-start space-x-2"> <span class="text-emerald-400">✓</span> <span>Iterar el system prompt a partir de pruebas reales</span> </li> </ul> </div> <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"> <h4 class="font-bold text-red-400 mb-4">✗ Qué NO hacer</h4> <ul class="space-y-3 text-neutral-300"> <li class="flex items-start space-x-2"> <span class="text-red-400">✗</span> <span>Escribir instrucciones vagas como "sé útil"</span> </li> <li class="flex items-start space-x-2"> <span class="text-red-400">✗</span> <span>Subir documentos desactualizados o irrelevantes</span> </li> <li class="flex items-start space-x-2"> <span class="text-red-400">✗</span> <span>Ignorar escenarios de error y casos extremos</span> </li> </ul> </div> </div> </section> <section class="mb-16" id="topico-3"> <div class="flex items-center space-x-4 mb-6"> <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span> <h2 class="text-2xl font-bold">🤝 Agentes de IA</h2> </div> <p class="text-neutral-300 mb-6 leading-relaxed"> Los agentes de IA son el gran avance de 2025-2026. Mientras un chatbot responde preguntas, un <strong class="text-blue-400">el agente planifica, decide y ejecuta tareas de forma autónoma</strong>. Divide problemas complejos en etapas, usa herramientas externas mediante MCP, evalúa resultados y ajusta su estrategia. En 2026, el mercado de agentes vale US$ 7,84 bilhões, con una proyección de US$ 52,6 bilhões hasta 2030. La innovación más importante fue el "modo de agente": la IA no solo genera código o texto, también ejecuta, lee errores, depura e itera de forma autónoma. </p> <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6"> <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"> <span class="mr-2">🔄</span> Cómo funcionan los agentes </h3> <p class="text-neutral-300 mb-4">El ciclo de operación de un agente de IA sigue un bucle continuo de percepción, razonamiento y acción:</p> <ul class="space-y-2 text-neutral-300"> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>Percepción:</strong> El agente recibe una tarea y analiza el contexto disponible</span> </li> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>Planificación:</strong> Divide la tarea en subtareas y define el orden de ejecución</span> </li> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>Acción:</strong> Ejecuta cada subtarea usando las herramientas disponibles (APIs, búsqueda, cálculo)</span> </li> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>Reflexión:</strong> Evalúa el resultado y decide si es necesario ajustar la estrategia</span> </li> </ul> </div> <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6"> <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"> <span class="mr-2">📊</span> Frameworks de agentes </h3> <ul class="space-y-2 text-neutral-300"> <li><strong>Claude Code / Cursor / Copilot:</strong> Agentes de código que ejecutan, depuran e iteran de forma autónoma: el paradigma del «vibe coding»</li> <li><strong>OpenAI Agents SDK:</strong> Framework oficial para crear agentes con herramientas, handoffs y guardrails, con soporte nativo para MCP</li> <li><strong>LangChain/LangGraph:</strong> Framework flexible para crear agentes con acceso a herramientas personalizadas y grafos de ejecución</li> <li><strong>CrewAI:</strong> Orquesta varios agentes con distintos roles que colaboran en tareas complejas</li> <li><strong>Anthropic Agent SDK:</strong> Para crear agentes con Claude, con soporte nativo para MCP y computer use</li> </ul> </div> <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6"> <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"> <span class="mr-2">💡</span> Consejo práctico </h3> <p class="text-neutral-300">Empieza con agentes simples para una sola tarea antes de intentar orquestar varios agentes. Un agente que investiga los precios de la competencia y genera un informe ya aporta muchísimo valor. La complejidad de los sistemas multiagente solo tiene sentido cuando dominas los fundamentos.</p> </div> <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6"> <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"> <h4 class="font-bold text-emerald-400 mb-4">✓ Qué HACER</h4> <ul class="space-y-3 text-neutral-300"> <li class="flex items-start space-x-2"> <span class="text-emerald-400">✓</span> <span>Definir límites claros de autonomía para el agente</span> </li> <li class="flex items-start space-x-2"> <span class="text-emerald-400">✓</span> <span>Implementar registros para auditar las decisiones del agente</span> </li> <li class="flex items-start space-x-2"> <span class="text-emerald-400">✓</span> <span>Incluir puntos de verificación humana en tareas críticas</span> </li> </ul> </div> <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"> <h4 class="font-bold text-red-400 mb-4">✗ Qué NO hacer</h4> <ul class="space-y-3 text-neutral-300"> <li class="flex items-start space-x-2"> <span class="text-red-400">✗</span> <span>Dar autonomía total sin supervisión en tareas financieras</span> </li> <li class="flex items-start space-x-2"> <span class="text-red-400">✗</span> <span>Ignorar los costos de API en ciclos de ejecución largos</span> </li> <li class="flex items-start space-x-2"> <span class="text-red-400">✗</span> <span>Confiar ciegamente en los resultados sin validarlos</span> </li> </ul> </div> </div> </section> <section class="mb-16" id="topico-4"> <div class="flex items-center space-x-4 mb-6"> <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span> <h2 class="text-2xl font-bold">🔗 Integraciones y APIs</h2> </div> <p class="text-neutral-300 mb-6 leading-relaxed"> La verdadera magia de los asistentes de IA ocurre cuando se conectan con el mundo real. En 2025-2026, el <strong class="text-blue-400">Model Context Protocol (MCP)</strong> revolucionó la forma en que funcionan estas conexiones: en lugar de integraciones personalizadas para cada herramienta, MCP creó un estándar universal — como un "USB-C" para agentes de IA. Con 97 millones de descargas mensuales y más de 10.000 servidores públicos, MCP es el nuevo estándar de la industria. </p> <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6"> <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"> <span class="mr-2">🌐</span> Formas de integrar agentes (2026) </h3> <p class="text-neutral-300 mb-4">Existen distintos niveles de integración, desde el más simple hasta el más avanzado:</p> <ul class="space-y-2 text-neutral-300"> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>MCP (Model Context Protocol):</strong> Estándar universal para conectar agentes con herramientas. Compatible con Claude, ChatGPT, Gemini, Cursor y n8n</span> </li> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>No-code (n8n/Zapier/Make):</strong> Conecta agentes con miles de aplicaciones sin programar</span> </li> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>GPT Actions / Gems:</strong> Configura acciones directamente en los creadores de OpenAI o Google</span> </li> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>A2A (Agent-to-Agent):</strong> Protocolo de Google para que los agentes se comuniquen entre sí</span> </li> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>APIs directas (SDKs):</strong> Control total mediante código con Anthropic SDK, OpenAI SDK o APIs REST</span> </li> </ul> </div> <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6"> <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"> <span class="mr-2">🔌</span> Integraciones más comunes </h3> <ul class="space-y-2 text-neutral-300"> <li><strong>Google Workspace:</strong> Leer correos electrónicos, crear documentos, agendar reuniones, actualizar hojas de cálculo</li> <li><strong>CRM (HubSpot/Salesforce):</strong> Consultar datos de clientes, crear acuerdos y actualizar contactos</li> <li><strong>Slack/Teams:</strong> Enviar notificaciones, responder mensajes, crear canales</li> <li><strong>Bases de datos:</strong> Consultar y actualizar registros en tiempo real mediante la API REST</li> </ul> </div> <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6"> <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"> <span class="mr-2">💡</span> Consejo práctico </h3> <p class="text-neutral-300">Si no sabes programar, empieza con Zapier o Make. Crea un flujo sencillo: cuando alguien complete un formulario en tu sitio web, GPT analiza las respuestas y envía automáticamente un correo electrónico personalizado. Esta automatización básica ya demuestra el poder de las integraciones y se puede crear en menos de una hora.</p> </div> <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6"> <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"> <h4 class="font-bold text-emerald-400 mb-4">✓ Qué HACER</h4> <ul class="space-y-3 text-neutral-300"> <li class="flex items-start space-x-2"> <span class="text-emerald-400">✓</span> <span>Usar autenticación segura (OAuth 2.0) para APIs</span> </li> <li class="flex items-start space-x-2"> <span class="text-emerald-400">✓</span> <span>Implementar un manejo robusto de errores</span> </li> <li class="flex items-start space-x-2"> <span class="text-emerald-400">✓</span> <span>Documentar todas las integraciones y sus propósitos</span> </li> </ul> </div> <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"> <h4 class="font-bold text-red-400 mb-4">✗ Qué NO hacer</h4> <ul class="space-y-3 text-neutral-300"> <li class="flex items-start space-x-2"> <span class="text-red-400">✗</span> <span>Exponer claves de API en el código o las instrucciones del GPT</span> </li> <li class="flex items-start space-x-2"> <span class="text-red-400">✗</span> <span>Crear integraciones sin límites de tasa para evitar costos excesivos</span> </li> <li class="flex items-start space-x-2"> <span class="text-red-400">✗</span> <span>Conectar con sistemas críticos sin hacer pruebas exhaustivas primero</span> </li> </ul> </div> </div> </section> <section class="mb-16" id="topico-5"> <div class="flex items-center space-x-4 mb-6"> <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span> <h2 class="text-2xl font-bold">💡 Casos de uso</h2> </div> <p class="text-neutral-300 mb-6 leading-relaxed"> La teoría cobra vida cuando observamos cómo empresas reales están usando GPT personalizados y agentes de IA para resolver problemas concretos. Desde startups hasta grandes corporaciones, los <strong class="text-blue-400">los casos de uso más exitosos comparten una característica: resuelven un problema específico de forma medible</strong>. No se trata de implementar IA por implementarla, sino de identificar cuellos de botella operativos donde la automatización inteligente genera un ROI comprobado. </p> <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6"> <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"> <span class="mr-2">🏢</span> Casos reales de éxito </h3> <div class="space-y-6"> <div class="flex items-start space-x-4"> <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"> <span class="text-blue-400 font-bold">1</span> </div> <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"> <h4 class="font-semibold text-white mb-2">Atención al cliente</h4> <p class="text-sm text-neutral-400 mb-3">E-commerce con 50K clientes/mes</p> <p class="text-neutral-300 text-sm">GPT entrenado con las preguntas frecuentes completas, las políticas de cambio y el historial de pedidos. Resuelve el 78% de las consultas sin intervención humana, y reduce el tiempo promedio de respuesta de 4 horas a 30 segundos.</p> </div> </div> <div class="flex items-start space-x-4"> <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"> <span class="text-blue-400 font-bold">2</span> </div> <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"> <h4 class="font-semibold text-white mb-2">Análisis de contratos</h4> <p class="text-sm text-neutral-400 mb-3">Bufete de abogados</p> <p class="text-neutral-300 text-sm">Agente de IA que analiza contratos, identifica cláusulas de riesgo, compara con la legislación vigente y genera un informe de recomendaciones. El tiempo de análisis se reduce de 3 días a 15 minutos.</p> </div> </div> <div class="flex items-start space-x-4"> <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"> <span class="text-blue-400 font-bold">3</span> </div> <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"> <h4 class="font-semibold text-white mb-2">Incorporación de empleados</h4> <p class="text-sm text-neutral-400 mb-3">Empresa de tecnología con 500+ colaboradores</p> <p class="text-neutral-300 text-sm">GPT que guía a los nuevos empleados durante el proceso de integración, responde preguntas sobre beneficios, políticas y herramientas, y agenda capacitaciones automáticamente. Reducción del 60% en el tiempo del área de RR. HH.</p> </div> </div> </div> </div> <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6"> <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"> <span class="mr-2">💡</span> Consejo práctico </h3> <p class="text-neutral-300">Para identificar el mejor caso de uso en tu empresa, hazte esta pregunta: "¿Qué tarea repetitiva consume más tiempo de mi equipo y sigue reglas predecibles?" Si la respuesta implica consultar información, seguir scripts o completar plantillas, es una opción perfecta para un GPT personalizado.</p> </div> </section> <section class="mb-16" id="topico-6"> <div class="flex items-center space-x-4 mb-6"> <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span> <h2 class="text-2xl font-bold">🚀 Publicación y monetización</h2> </div> <p class="text-neutral-300 mb-6 leading-relaxed"> Crear un GPT excepcional es solo la mitad del camino. La otra mitad es llevarlo al mercado de forma estratégica. La <strong class="text-blue-400">La GPT Store de OpenAI y marketplaces similares crearon un ecosistema completamente nuevo</strong> para emprendedores digitales. Los profesionales que dominan la publicación y monetización de GPT están construyendo negocios rentables con costos operativos mínimos y una escalabilidad prácticamente ilimitada. </p> <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6"> <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"> <span class="mr-2">💰</span> Modelos de monetización </h3> <ul class="space-y-2 text-neutral-300"> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>GPT Store:</strong> Publica gratis y gana según el número de usuarios activos</span> </li> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>SaaS con IA:</strong> Construye un producto completo usando la API y cobra una suscripción mensual</span> </li> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>Consultoría:</strong> Ofrece servicios de creación de GPT personalizados para empresas</span> </li> <li class="flex items-start space-x-2"> <span class="text-blue-400 mt-1">•</span> <span><strong>White-label:</strong> Crea GPTs que las empresas puedan personalizar con su propia marca</span> </li> </ul> </div> <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6"> <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"> <span class="mr-2">📊</span> Métricas de éxito </h3> <ul class="space-y-2 text-neutral-300"> <li><strong>DAU (usuarios activos diarios):</strong> Cantidad de usuarios únicos que usan tu GPT diariamente</li> <li><strong>Retención D7/D30:</strong> Porcentaje de usuarios que regresan después de 7 y 30 días</li> <li><strong>Sesiones por usuario:</strong> Número medio de conversaciones por usuario, indica el nivel de interacción</li> <li><strong>NPS (Net Promoter Score):</strong> Satisfacción de los usuarios y propensión a recomendar</li> </ul> </div> <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6"> <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"> <span class="mr-2">💡</span> Consejo práctico </h3> <p class="text-neutral-300">Antes de publicar, valida tu GPT con al menos 20 usuarios reales. Recopila comentarios estructurados sobre la claridad de las respuestas, su utilidad y los puntos de frustración. Haz al menos 3 iteraciones antes del lanzamiento oficial. Los GPT que pasan por una validación tienen una retención 4 veces mayor que los que se lanzan sin pruebas.</p> </div> <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6"> <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"> <h4 class="font-bold text-emerald-400 mb-4">✓ Qué HACER</h4> <ul class="space-y-3 text-neutral-300"> <li class="flex items-start space-x-2"> <span class="text-emerald-400">✓</span> <span>Crear una página de destino clara con una propuesta de valor</span> </li> <li class="flex items-start space-x-2"> <span class="text-emerald-400">✓</span> <span>Recopilar comentarios continuamente e iterar rápidamente</span> </li> <li class="flex items-start space-x-2"> <span class="text-emerald-400">✓</span> <span>Monitorea las métricas de uso y satisfacción semanalmente</span> </li> </ul> </div> <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"> <h4 class="font-bold text-red-400 mb-4">✗ Qué NO hacer</h4> <ul class="space-y-3 text-neutral-300"> <li class="flex items-start space-x-2"> <span class="text-red-400">✗</span> <span>Lanzar sin una estrategia de distribución definida</span> </li> <li class="flex items-start space-x-2"> <span class="text-red-400">✗</span> <span>Prometer funcionalidades que GPT no ofrece</span> </li> <li class="flex items-start space-x-2"> <span class="text-red-400">✗</span> <span>Abandonar GPT después del lanzamiento sin darle mantenimiento</span> </li> </ul> </div> </div> </section> <section class="mb-12"> <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8"> <h2 class="text-2xl font-bold mb-6 flex items-center"> <span class="mr-3">📋</span> Resumen del módulo </h2> <div class="space-y-4 mb-8"> <div class="flex items-start space-x-3"> <span class="text-blue-400 mt-1">✓</span> <div> <strong class="text-white">Asistentes personalizados</strong> <span class="text-neutral-400"> - Versiones personalizadas de LLM (GPTs, Claude Projects, Gems) con instrucciones y conocimientos</span> </div> </div> <div class="flex items-start space-x-3"> <span class="text-blue-400 mt-1">✓</span> <div> <strong class="text-white">Configuración</strong> <span class="text-neutral-400"> - System prompt, RAG y actions son los tres pilares de un GPT eficaz</span> </div> </div> <div class="flex items-start space-x-3"> <span class="text-blue-400 mt-1">✓</span> <div> <strong class="text-white">Agentes de IA</strong> <span class="text-neutral-400"> - Sistemas autónomos con modo de agente, MCP y orquestación multiagente</span> </div> </div> <div class="flex items-start space-x-3"> <span class="text-blue-400 mt-1">✓</span> <div> <strong class="text-white">Integraciones</strong> <span class="text-neutral-400"> - MCP, A2A y APIs conectan agentes con el mundo real</span> </div> </div> <div class="flex items-start space-x-3"> <span class="text-blue-400 mt-1">✓</span> <div> <strong class="text-white">Casos de uso</strong> <span class="text-neutral-400"> - La atención, el análisis y la automatización son las aplicaciones de mayor impacto</span> </div> </div> <div class="flex items-start space-x-3"> <span class="text-blue-400 mt-1">✓</span> <div> <strong class="text-white">Monetización</strong> <span class="text-neutral-400"> - GPT Store, SaaS y consultoría son modelos de negocio viables</span> </div> </div> </div> <div class="bg-dark-800/50 rounded-lg p-4 mb-8"> <h3 class="font-semibold text-blue-400 mb-2">Siguiente módulo:</h3> <p class="text-neutral-300">2.2 - Las nuevas profesiones de la era de la IA</p> </div> <div class="flex flex-col sm:flex-row gap-4"> <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html"> ← Volver a la ruta </a> <a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-2.html"> Siguiente módulo → </a> </div> </div> </section> </main> <footer class="border-t border-dark-600 py-8 mt-16"> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"> <p>ATIA - Curso de IA y Oportunidades Digitales - 2026</p> </div> </footer> <script> function toggleTopic(button) {
       const topicItem = button.closest('.topic-item');
       const explanation = topicItem.querySelector('.topic-explanation');
       const moduleCard = button.closest('.bg-dark-800');
@@ -699,7 +66,45 @@
       themeToggleLightIcon.classList.toggle('hidden');
       html.classList.toggle('dark');
       localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+    }); </script> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
     });
-  </script>
-</body>
-</html>
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html>

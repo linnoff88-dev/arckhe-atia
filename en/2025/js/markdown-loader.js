@@ -114,7 +114,7 @@ function processarTopicosExpandiveis(html) {
     return html;
 }
 
-// Funçêo para expandir/colapsar tópicos (será chamada globalmente)
+// Função para expandir/colapsar tópicos (será chamada globalmente)
 window.toggleTopico = function(id) {
     const conteudo = document.getElementById(id);
     const container = conteudo.parentElement;

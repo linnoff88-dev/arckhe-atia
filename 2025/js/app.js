@@ -116,7 +116,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const explanation = topicItem.querySelector('.topic-explanation');
 
             if (explanation) {
-                // Toggle (mostra/esconde) a explicaçêo
+                // Toggle (mostra/esconde) a explicação
                 explanation.classList.toggle('hidden');
 
                 // COMPORTAMENTO ACCORDION: Fecha outras explicações abertas no mesmo card

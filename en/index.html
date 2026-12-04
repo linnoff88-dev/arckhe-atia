@@ -1,15 +1,35 @@
-<!DOCTYPE html>
-
-<html class="dark" lang="en">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>ATIA - Digital Opportunities with AI</title>
-<meta content="ATIA - Complete, free course on AI and Digital Opportunities. Learn Prompt Engineering, Automation, and the Professions of the Future." name="description"/>
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-    tailwind.config = {
+<!DOCTYPE html> <html class="dark" lang="en"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="utf-8"> <meta content="width=device-width,initial-scale=1" name="viewport"> <title>ATIA - Digital Opportunities with AI</title> <meta content="ATIA - Complete, free course on AI and Digital Opportunities. Learn Prompt Engineering, Automation, and the Professions of the Future." name="description"> <script src="https://cdn.tailwindcss.com"></script> <script> tailwind.config = {
       darkMode: 'class',
       theme: {
         extend: {
@@ -19,296 +39,7 @@
           }
         }
       }
-    }
-  </script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<style>
-    body { font-family: 'Inter', sans-serif; }
-    .dark body { background-color: #111827; }
-    html:not(.dark) body {
-      background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #f1f5f9 100%);
-    }
-    html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
-    html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
-    html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
-    html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
-    html:not(.dark) .text-neutral-100 { color: #111827; }
-    html:not(.dark) .text-neutral-300 { color: #4b5563; }
-    html:not(.dark) .text-neutral-400 { color: #6b7280; }
-    html:not(.dark) .text-neutral-500 { color: #9ca3af; }
-    html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
-    html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
-<link href="https://linnoff88-dev.github.io/arckhe-atia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-atia/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-atia/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
-<!-- NAVIGATION -->
-<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="flex justify-between items-center h-14">
-<div class="flex items-center space-x-4">
-<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="index.html">
-<span class="text-2xl">ðŸŽ“</span>
-<span class="font-bold text-lg hidden sm:inline">ATIA</span>
-</a>
-<span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
-</div>
-<div class="flex items-center space-x-1 sm:space-x-2">
-<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="curso/trilha1/index.html">
-<span class="sm:hidden">T1</span>
-<span class="hidden sm:inline">Fundamentals</span>
-</a>
-<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="curso/trilha2/index.html">
-<span class="sm:hidden">T2</span>
-<span class="hidden sm:inline">Application</span>
-</a>
-<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="curso/trilha3/index.html">
-<span class="sm:hidden">T3</span>
-<span class="hidden sm:inline">Strategic</span>
-</a>
-<button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
-<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20">
-<path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
-</svg>
-<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20">
-<path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path>
-</svg>
-</button>
-</div>
-</div>
-</div>
-</nav>
-<!-- HERO -->
-<header class="bg-gradient-to-br from-yellow-900/20 via-dark-800 to-dark-800 py-16 sm:py-24 border-b border-dark-600">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-<span class="inline-block px-4 py-1.5 bg-primary/20 text-primary text-sm font-semibold rounded-full mb-6">FREE COURSE</span>
-<h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6">
-        ðŸŽ“ Digital Opportunities<br/>with <span class="text-primary">Artificial Intelligence</span>
-</h1>
-<p class="text-lg sm:text-xl text-neutral-400 max-w-3xl mx-auto mb-10">
-        From the Technology Tsunami to New Professions: master applied AI, prompt engineering, automation, and the careers of the future.
-      </p>
-<div class="flex flex-col sm:flex-row gap-4 justify-center">
-<a class="px-8 py-4 bg-primary text-dark-900 rounded-xl font-bold text-lg hover:bg-yellow-300 transition-colors" href="curso/trilha1/index.html">
-          Get Started â†’
-        </a>
-<a class="px-8 py-4 bg-dark-700 text-neutral-300 rounded-xl font-bold text-lg hover:bg-dark-600 transition-colors" href="#trilhas">
-          View Learning Paths
-        </a>
-</div>
-<!-- Stats -->
-<div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-12 max-w-3xl mx-auto">
-<div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600">
-<div class="text-2xl font-bold text-primary">3</div>
-<div class="text-sm text-neutral-400">Tracks</div>
-</div>
-<div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600">
-<div class="text-2xl font-bold text-primary">14</div>
-<div class="text-sm text-neutral-400">Modules</div>
-</div>
-<div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600">
-<div class="text-2xl font-bold text-primary">~15h</div>
-<div class="text-sm text-neutral-400">Duration</div>
-</div>
-<div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600">
-<div class="text-2xl font-bold text-primary">100%</div>
-<div class="text-sm text-neutral-400">Free</div>
-</div>
-</div>
-</div>
-</header>
-<!-- TRILHAS -->
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16" id="trilhas">
-<h2 class="text-3xl font-bold text-center mb-4">Learning Tracks</h2>
-<p class="text-neutral-400 text-center mb-12 max-w-2xl mx-auto">Work through three progressive levels, from fundamentals to advanced AI strategy.</p>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-<!-- Trilha 1 -->
-<a class="bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 transition-colors group" href="curso/trilha1/index.html">
-<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-t-xl p-6">
-<span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-3">TRACK 1</span>
-<h3 class="text-2xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">ðŸŒ± Fundamentals</h3>
-<p class="text-neutral-400 text-sm">Understand the AI revolution, the new job market, and master prompt engineering.</p>
-</div>
-<div class="p-6">
-<div class="grid grid-cols-3 gap-3 mb-4">
-<div class="text-center">
-<div class="text-lg font-bold text-emerald-400">5</div>
-<div class="text-xs text-neutral-500">Modules</div>
-</div>
-<div class="text-center">
-<div class="text-lg font-bold text-emerald-400">~6h</div>
-<div class="text-xs text-neutral-500">Duration</div>
-</div>
-<div class="text-center">
-<div class="text-lg font-bold text-emerald-400">Basic</div>
-<div class="text-xs text-neutral-500">Level</div>
-</div>
-</div>
-<ul class="space-y-2 text-sm text-neutral-400">
-<li>1.1 The AI Tsunami</li>
-<li>1.2 The Job Market</li>
-<li>1.3 Prompt Engineering</li>
-<li>1.4 Context Engineering</li>
-<li>1.5 Process Automation</li>
-</ul>
-</div>
-</a>
-<!-- Trilha 2 -->
-<a class="bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 transition-colors group" href="curso/trilha2/index.html">
-<div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-t-xl p-6">
-<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-3">TRACK 2</span>
-<h3 class="text-2xl font-bold mb-2 group-hover:text-blue-400 transition-colors">âš¡ Application</h3>
-<p class="text-neutral-400 text-sm">Apply AI in practice: custom GPTs, new professions, marketing, and sales.</p>
-</div>
-<div class="p-6">
-<div class="grid grid-cols-3 gap-3 mb-4">
-<div class="text-center">
-<div class="text-lg font-bold text-blue-400">5</div>
-<div class="text-xs text-neutral-500">Modules</div>
-</div>
-<div class="text-center">
-<div class="text-lg font-bold text-blue-400">~7h</div>
-<div class="text-xs text-neutral-500">Duration</div>
-</div>
-<div class="text-center">
-<div class="text-lg font-bold text-blue-400">Interm.</div>
-<div class="text-xs text-neutral-500">Level</div>
-</div>
-</div>
-<ul class="space-y-2 text-sm text-neutral-400">
-<li>2.1 GPTs and AI Agents</li>
-<li>2.2 New AI Professions</li>
-<li>2.3 Digital Marketing with AI</li>
-<li>2.4 Automated Sales</li>
-<li>2.5 Education in the AI Era</li>
-</ul>
-</div>
-</a>
-<!-- Trilha 3 -->
-<a class="bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 transition-colors group" href="curso/trilha3/index.html">
-<div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-t-xl p-6">
-<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-3">TRACK 3</span>
-<h3 class="text-2xl font-bold mb-2 group-hover:text-purple-400 transition-colors">ðŸ‘‘ Strategic</h3>
-<p class="text-neutral-400 text-sm">Master ethics, governance, strategic implementation, and the future of work with AI.</p>
-</div>
-<div class="p-6">
-<div class="grid grid-cols-3 gap-3 mb-4">
-<div class="text-center">
-<div class="text-lg font-bold text-purple-400">4</div>
-<div class="text-xs text-neutral-500">Modules</div>
-</div>
-<div class="text-center">
-<div class="text-lg font-bold text-purple-400">~4h</div>
-<div class="text-xs text-neutral-500">Duration</div>
-</div>
-<div class="text-center">
-<div class="text-lg font-bold text-purple-400">Advanced</div>
-<div class="text-xs text-neutral-500">Level</div>
-</div>
-</div>
-<ul class="space-y-2 text-sm text-neutral-400">
-<li>3.1 Ethics and Governance</li>
-<li>3.2 Strategic Implementation</li>
-<li>3.3 Future of Work</li>
-<li>3.4 Practical Guide</li>
-</ul>
-</div>
-</a>
-</div>
-</main>
-<!-- PARA QUEM -->
-<section class="border-t border-dark-600 py-16">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<h2 class="text-3xl font-bold text-center mb-12">Who is this course for?</h2>
-<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-<div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<div class="text-3xl mb-3">ðŸ’¼</div>
-<h3 class="font-bold mb-2">Career changers</h3>
-<p class="text-sm text-neutral-400">You want to reposition yourself in the market and master the tools of the new era.</p>
-</div>
-<div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<div class="text-3xl mb-3">ðŸ¢</div>
-<h3 class="font-bold mb-2">Business owners and managers</h3>
-<p class="text-sm text-neutral-400">Youâ€™re looking for automation, efficiency, and a competitive edge with AI.</p>
-</div>
-<div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<div class="text-3xl mb-3">ðŸŽ“</div>
-<h3 class="font-bold mb-2">Students</h3>
-<p class="text-sm text-neutral-400">You want to prepare for new professions and digital opportunities.</p>
-</div>
-<div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<div class="text-3xl mb-3">ðŸ’»</div>
-<h3 class="font-bold mb-2">Developers</h3>
-<p class="text-sm text-neutral-400">You want to integrate AI into projects and understand the full ecosystem.</p>
-</div>
-<div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<div class="text-3xl mb-3">ðŸ“ˆ</div>
-<h3 class="font-bold mb-2">Marketing and sales</h3>
-<p class="text-sm text-neutral-400">You want to scale results with automation and applied AI.</p>
-</div>
-<div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<div class="text-3xl mb-3">ðŸŒŸ</div>
-<h3 class="font-bold mb-2">Anyone who's curious</h3>
-<p class="text-sm text-neutral-400">You want to thrive in the age of AI, regardless of your field.</p>
-</div>
-</div>
-</div>
-</section>
-<!-- CTA -->
-<section class="border-t border-dark-600 py-16">
-<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-<h2 class="text-3xl font-bold mb-4">Ready to get started?</h2>
-<p class="text-neutral-400 mb-8">The revolution has already begun. The question is: are you ready to ride the wave?</p>
-<a class="inline-block px-10 py-4 bg-primary text-dark-900 rounded-xl font-bold text-lg hover:bg-yellow-300 transition-colors" href="curso/trilha1/index.html">
-        Start with Track 1 â†’
-      </a>
-</div>
-</section>
-<!-- FOOTER -->
-<footer class="border-t border-dark-600 py-8">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ATIA - Digital Opportunities with AI - 2026</p>
-<p class="mt-2">
-<a class="hover:text-neutral-300" href="2025/index.html">2025 Version</a>
-<span class="mx-2">|</span>
-<a class="hover:text-neutral-300" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
-</p>
-</div>
-<!-- ARCKHÉ-backlink:v1 -->
-<p style="display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85"><a href="https://linnoff88-dev.github.io/arckhe-ai/" style="color:inherit;text-decoration:underline">Full course details on ARCKHÉ AI</a> Â· <a href="https://linnoff88-dev.github.io/arckhe-ai/" style="color:inherit;text-decoration:underline">Guide: How to Learn Artificial Intelligence</a></p>
-<!-- /ARCKHÉ-backlink:v1 -->
-</footer>
-<script>
-    const themeToggle = document.getElementById('theme-toggle');
+    } </script> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Atkinson+Hyperlegible&amp;display=swap" rel="stylesheet"> <style>body{font-family:Inter,sans-serif}.dark body{background-color:#111827}html:not(.dark) body{background:linear-gradient(135deg,#f8fafc 0,#e2e8f0 50%,#f1f5f9 100%)}html:not(.dark) .bg-dark-900{background-color:#fff}html:not(.dark) .bg-dark-800{background-color:#f9fafb}html:not(.dark) .bg-dark-700{background-color:#f3f4f6}html:not(.dark) .bg-dark-600{background-color:#e5e7eb}html:not(.dark) .text-neutral-100{color:#111827}html:not(.dark) .text-neutral-300{color:#4b5563}html:not(.dark) .text-neutral-400{color:#6b7280}html:not(.dark) .text-neutral-500{color:#9ca3af}html:not(.dark) .border-dark-600{border-color:#d1d5db}html:not(.dark) .border-dark-700{border-color:#e5e7eb}@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> <link href="https://linnoff88-dev.github.io/arckhe-atia/" hreflang="pt-BR" rel="alternate"><link href="https://linnoff88-dev.github.io/arckhe-atia/" hreflang="en" rel="alternate"><link href="https://linnoff88-dev.github.io/arckhe-atia/" hreflang="es" rel="alternate"> <meta name="viewport" content="width=device-width,initial-scale=1"> </head> <body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(108,103,189,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6c67bd">EN</a><a href="../es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div> <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"> <div class="flex justify-between items-center h-14"> <div class="flex items-center space-x-4"> <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="index.html"> <span class="text-2xl">ðŸŽ“</span> <span class="font-bold text-lg hidden sm:inline">ATIA</span> </a> <span class="text-neutral-600">|</span> <a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">Arckhé</a> </div> <div class="flex items-center space-x-1 sm:space-x-2"> <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="curso/trilha1/index.html"> <span class="sm:hidden">T1</span> <span class="hidden sm:inline">Fundamentals</span> </a> <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="curso/trilha2/index.html"> <span class="sm:hidden">T2</span> <span class="hidden sm:inline">Application</span> </a> <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="curso/trilha3/index.html"> <span class="sm:hidden">T3</span> <span class="hidden sm:inline">Strategic</span> </a> <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle"> <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"> <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path> </svg> <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"> <path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path> </svg> </button> </div> </div> </div> </nav> <header class="bg-gradient-to-br from-yellow-900/20 via-dark-800 to-dark-800 py-16 sm:py-24 border-b border-dark-600"> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center"> <span class="inline-block px-4 py-1.5 bg-primary/20 text-primary text-sm font-semibold rounded-full mb-6">FREE COURSE</span> <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6"> ðŸŽ“ Digital Opportunities<br>with <span class="text-primary">Artificial Intelligence</span> </h1> <p class="text-lg sm:text-xl text-neutral-400 max-w-3xl mx-auto mb-10"> From the Technology Tsunami to New Professions: master applied AI, prompt engineering, automation, and the careers of the future. </p> <div class="flex flex-col sm:flex-row gap-4 justify-center"> <a class="px-8 py-4 bg-primary text-dark-900 rounded-xl font-bold text-lg hover:bg-yellow-300 transition-colors" href="curso/trilha1/index.html"> Get Started â†’ </a> <a class="px-8 py-4 bg-dark-700 text-neutral-300 rounded-xl font-bold text-lg hover:bg-dark-600 transition-colors" href="#trilhas"> View Learning Paths </a> </div> <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-12 max-w-3xl mx-auto"> <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600"> <div class="text-2xl font-bold text-primary">3</div> <div class="text-sm text-neutral-400">Tracks</div> </div> <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600"> <div class="text-2xl font-bold text-primary">14</div> <div class="text-sm text-neutral-400">Modules</div> </div> <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600"> <div class="text-2xl font-bold text-primary">~15h</div> <div class="text-sm text-neutral-400">Duration</div> </div> <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600"> <div class="text-2xl font-bold text-primary">100%</div> <div class="text-sm text-neutral-400">Free</div> </div> </div> </div> </header> <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16" id="trilhas"> <h2 class="text-3xl font-bold text-center mb-4">Learning Tracks</h2> <p class="text-neutral-400 text-center mb-12 max-w-2xl mx-auto">Work through three progressive levels, from fundamentals to advanced AI strategy.</p> <div class="grid grid-cols-1 md:grid-cols-3 gap-8"> <a class="bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 transition-colors group" href="curso/trilha1/index.html"> <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-t-xl p-6"> <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-3">TRACK 1</span> <h3 class="text-2xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">ðŸŒ± Fundamentals</h3> <p class="text-neutral-400 text-sm">Understand the AI revolution, the new job market, and master prompt engineering.</p> </div> <div class="p-6"> <div class="grid grid-cols-3 gap-3 mb-4"> <div class="text-center"> <div class="text-lg font-bold text-emerald-400">5</div> <div class="text-xs text-neutral-500">Modules</div> </div> <div class="text-center"> <div class="text-lg font-bold text-emerald-400">~6h</div> <div class="text-xs text-neutral-500">Duration</div> </div> <div class="text-center"> <div class="text-lg font-bold text-emerald-400">Basic</div> <div class="text-xs text-neutral-500">Level</div> </div> </div> <ul class="space-y-2 text-sm text-neutral-400"> <li>1.1 The AI Tsunami</li> <li>1.2 The Job Market</li> <li>1.3 Prompt Engineering</li> <li>1.4 Context Engineering</li> <li>1.5 Process Automation</li> </ul> </div> </a> <a class="bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 transition-colors group" href="curso/trilha2/index.html"> <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-t-xl p-6"> <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-3">TRACK 2</span> <h3 class="text-2xl font-bold mb-2 group-hover:text-blue-400 transition-colors">âš¡ Application</h3> <p class="text-neutral-400 text-sm">Apply AI in practice: custom GPTs, new professions, marketing, and sales.</p> </div> <div class="p-6"> <div class="grid grid-cols-3 gap-3 mb-4"> <div class="text-center"> <div class="text-lg font-bold text-blue-400">5</div> <div class="text-xs text-neutral-500">Modules</div> </div> <div class="text-center"> <div class="text-lg font-bold text-blue-400">~7h</div> <div class="text-xs text-neutral-500">Duration</div> </div> <div class="text-center"> <div class="text-lg font-bold text-blue-400">Interm.</div> <div class="text-xs text-neutral-500">Level</div> </div> </div> <ul class="space-y-2 text-sm text-neutral-400"> <li>2.1 GPTs and AI Agents</li> <li>2.2 New AI Professions</li> <li>2.3 Digital Marketing with AI</li> <li>2.4 Automated Sales</li> <li>2.5 Education in the AI Era</li> </ul> </div> </a> <a class="bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 transition-colors group" href="curso/trilha3/index.html"> <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-t-xl p-6"> <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-3">TRACK 3</span> <h3 class="text-2xl font-bold mb-2 group-hover:text-purple-400 transition-colors">ðŸ‘‘ Strategic</h3> <p class="text-neutral-400 text-sm">Master ethics, governance, strategic implementation, and the future of work with AI.</p> </div> <div class="p-6"> <div class="grid grid-cols-3 gap-3 mb-4"> <div class="text-center"> <div class="text-lg font-bold text-purple-400">4</div> <div class="text-xs text-neutral-500">Modules</div> </div> <div class="text-center"> <div class="text-lg font-bold text-purple-400">~4h</div> <div class="text-xs text-neutral-500">Duration</div> </div> <div class="text-center"> <div class="text-lg font-bold text-purple-400">Advanced</div> <div class="text-xs text-neutral-500">Level</div> </div> </div> <ul class="space-y-2 text-sm text-neutral-400"> <li>3.1 Ethics and Governance</li> <li>3.2 Strategic Implementation</li> <li>3.3 Future of Work</li> <li>3.4 Practical Guide</li> </ul> </div> </a> </div> </main> <section class="border-t border-dark-600 py-16"> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"> <h2 class="text-3xl font-bold text-center mb-12">Who is this course for?</h2> <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"> <div class="bg-dark-800 rounded-xl border border-dark-600 p-6"> <div class="text-3xl mb-3">ðŸ’¼</div> <h3 class="font-bold mb-2">Career changers</h3> <p class="text-sm text-neutral-400">You want to reposition yourself in the market and master the tools of the new era.</p> </div> <div class="bg-dark-800 rounded-xl border border-dark-600 p-6"> <div class="text-3xl mb-3">ðŸ¢</div> <h3 class="font-bold mb-2">Business owners and managers</h3> <p class="text-sm text-neutral-400">Youâ€™re looking for automation, efficiency, and a competitive edge with AI.</p> </div> <div class="bg-dark-800 rounded-xl border border-dark-600 p-6"> <div class="text-3xl mb-3">ðŸŽ“</div> <h3 class="font-bold mb-2">Students</h3> <p class="text-sm text-neutral-400">You want to prepare for new professions and digital opportunities.</p> </div> <div class="bg-dark-800 rounded-xl border border-dark-600 p-6"> <div class="text-3xl mb-3">ðŸ’»</div> <h3 class="font-bold mb-2">Developers</h3> <p class="text-sm text-neutral-400">You want to integrate AI into projects and understand the full ecosystem.</p> </div> <div class="bg-dark-800 rounded-xl border border-dark-600 p-6"> <div class="text-3xl mb-3">ðŸ“ˆ</div> <h3 class="font-bold mb-2">Marketing and sales</h3> <p class="text-sm text-neutral-400">You want to scale results with automation and applied AI.</p> </div> <div class="bg-dark-800 rounded-xl border border-dark-600 p-6"> <div class="text-3xl mb-3">ðŸŒŸ</div> <h3 class="font-bold mb-2">Anyone who's curious</h3> <p class="text-sm text-neutral-400">You want to thrive in the age of AI, regardless of your field.</p> </div> </div> </div> </section> <section class="border-t border-dark-600 py-16"> <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center"> <h2 class="text-3xl font-bold mb-4">Ready to get started?</h2> <p class="text-neutral-400 mb-8">The revolution has already begun. The question is: are you ready to ride the wave?</p> <a class="inline-block px-10 py-4 bg-primary text-dark-900 rounded-xl font-bold text-lg hover:bg-yellow-300 transition-colors" href="curso/trilha1/index.html"> Start with Track 1 â†’ </a> </div> </section> <footer class="border-t border-dark-600 py-8"> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"> <p>ATIA - Digital Opportunities with AI - 2026</p> <p class="mt-2"> <a class="hover:text-neutral-300" href="2025/index.html">2025 Version</a> <span class="mx-2">|</span> <a class="hover:text-neutral-300" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">Arckhé</a> </p> </div> <p style="display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85"><a href="https://linnoff88-dev.github.io/arckhe-ai/" style="color:inherit;text-decoration:underline">Full course details on Arckhé</a> Â· <a href="https://linnoff88-dev.github.io/arckhe-ai/" style="color:inherit;text-decoration:underline">Guide: How to Learn Artificial Intelligence</a></p> </footer> <script> const themeToggle = document.getElementById('theme-toggle');
     const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
     const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
     const html = document.documentElement;
@@ -325,7 +56,45 @@
       themeToggleLightIcon.classList.toggle('hidden');
       html.classList.toggle('dark');
       localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+    }); </script> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
     });
-  </script>
-</body>
-</html>
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 
