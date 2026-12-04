@@ -742,8 +742,8 @@ Pense em 3 processos no seu trabalho que poderiam ser automatizados.
 
 ### Downloads
 
-- [📥 PDF: Linha do Tempo IA](downloads/timeline.pdf)
-- [📥 Checklist: Processos Automatizáveis](downloads/checklist.pdf)
+- [📥 PDF: Linha do Tempo IA](https://linnoff88-dev.github.io/arckhe-atia/)
+- [📥 Checklist: Processos Automatizáveis](https://linnoff88-dev.github.io/arckhe-atia/)
 
 ---
 

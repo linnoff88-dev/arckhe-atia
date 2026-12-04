@@ -153,7 +153,7 @@ Ao final deste manual, o leitor será capaz de:
 
 ---
 
-![Capa do Manual](/home/ubuntu/capa_manual_ia.png)
+![Capa do Manual](/)
 
 ---
 
@@ -162,7 +162,7 @@ Ao final deste manual, o leitor será capaz de:
 # **CAPÍTULO 1**
 # O Tsunami da IA - Compreendendo a Revoluçêo Digital
 
-![Tsunami Digital da IA](/home/ubuntu/capitulo1_tsunami_ia.png)
+![Tsunami Digital da IA](/)
 
 ## Introduçêo: A Metáfora que Define Nossa Era
 
@@ -381,7 +381,7 @@ Documente suas experiências e insights.
 # **CAPÍTULO 2**
 # Transformaçêo Digital e o Novo Mercado de Trabalho
 
-![Transformaçêo do Mercado de Trabalho](/home/ubuntu/capitulo2_mercado_trabalho.png)
+![Transformaçêo do Mercado de Trabalho](/)
 
 ## Introduçêo: Redefinindo o Conceito de Trabalho
 
@@ -617,7 +617,7 @@ Experimente IA em seu trabalho atual:
 # **CAPÍTULO 3**
 # Engenharia de Prompt - A Nova Linguagem do Futuro
 
-![Engenharia de Prompt](/home/ubuntu/capitulo3_engenharia_prompt.png)
+![Engenharia de Prompt](/)
 
 ## Introduçêo: A Arte e Ciência da Comunicaçêo com IA
 
@@ -1188,7 +1188,7 @@ Crie duas versões diferentes de um prompt para a mesma tarefa e teste qual prod
 # **CAPÍTULO 4**
 # Engenharia de Contexto - Criando Ecossistemas Inteligentes
 
-![Engenharia de Contexto](/home/ubuntu/capitulo4_engenharia_contexto.png)
+![Engenharia de Contexto](/)
 
 ## Introduçêo: Além dos Prompts - Construindo Inteligência Contextual
 
@@ -1572,7 +1572,7 @@ Avalie a qualidade contextual de um sistema existente:
 # **CAPÍTULO 5**
 # Automaçêo de Processos Empresariais com IA
 
-![Automaçêo de Processos Empresariais](/home/ubuntu/capitulo5_automacao_processos.png)
+![Automaçêo de Processos Empresariais](/)
 
 ## Introduçêo: A Revoluçêo da Automaçêo Inteligente
 
@@ -2255,7 +2255,7 @@ Desenvolva um sistema de métricas para uma iniciativa de automaçêo:
 # **CAPÍTULO 6**
 # GPTs Personalizados e Agentes de IA
 
-![GPTs Personalizados e Agentes de IA](/home/ubuntu/capitulo6_gpts_personalizados.png)
+![GPTs Personalizados e Agentes de IA](/)
 
 ## Introduçêo: A Era da IA Sob Medida
 
@@ -2820,7 +2820,7 @@ Projete um agente autônomo para um processo específico:
 
 # As Novas Profissões da Era da IA
 
-![Novas Profissões da Era da IA](/home/ubuntu/capitulo7_novas_profissoes.png)
+![Novas Profissões da Era da IA](/)
 
 ## Introduçêo: O Nascimento de Uma Nova Economia Profissional
 
@@ -3830,7 +3830,7 @@ Crie plano abrangente para manter-se atualizado com desenvolvimentos em IA:
 # **CAPÍTULO 8**
 # Criaçêo de Conteúdo e Marketing Digital com IA
 
-![Criaçêo de Conteúdo e Marketing Digital com IA](/home/ubuntu/capitulo8_marketing_digital.png)
+![Criaçêo de Conteúdo e Marketing Digital com IA](/)
 
 ## Introduçêo: A Revoluçêo Criativa que Está Redefinindo o Marketing
 
@@ -4788,7 +4788,7 @@ Crie plano detalhado para implementaçêo de IA em marketing:
 # **CAPÍTULO 9**
 # Prospecçêo e Vendas Automatizadas
 
-![Prospecçêo e Vendas Automatizadas](/home/ubuntu/capitulo9_vendas_automatizadas.png)
+![Prospecçêo e Vendas Automatizadas](/)
 
 ## Introduçêo: A Revoluçêo das Vendas Inteligentes
 
@@ -6061,7 +6061,7 @@ Desenvolva chatbot para qualificaçêo inicial:
 # **CAPÍTULO 10**
 # Educaçêo e Desenvolvimento de Habilidades na Era IA
 
-![Educaçêo e Desenvolvimento de Habilidades na Era IA](/home/ubuntu/capitulo10_educacao_ia.png)
+![Educaçêo e Desenvolvimento de Habilidades na Era IA](/)
 
 ## Introduçêo: A Revoluçêo Educacional Impulsionada pela IA
 
@@ -7528,7 +7528,7 @@ Projete programa de treinamento corporativo com IA:
 # **CAPÍTULO 11**
 # Ética, Governança e Responsabilidade em IA
 
-![Ética, Governança e Responsabilidade em IA](/home/ubuntu/capitulo11_etica_ia.png)
+![Ética, Governança e Responsabilidade em IA](/)
 
 ## Introduçêo: A Imperativa Moral da Era Digital
 
@@ -8904,7 +8904,7 @@ Crie programa de educaçêo organizacional:
 # **CAPÍTULO 12**
 # Implementaçêo Estratégica de IA nas Organizações
 
-![Implementaçêo Estratégica de IA nas Organizações](/home/ubuntu/capitulo12_implementacao_estrategica.png)
+![Implementaçêo Estratégica de IA nas Organizações](/)
 
 ## Introduçêo: Transformaçêo Organizacional na Era da IA
 
@@ -9089,7 +9089,7 @@ Construa business case para iniciativa de IA identificando oportunidade específ
 # **CAPÍTULO 13**
 # O Futuro do Trabalho e da Sociedade
 
-![O Futuro do Trabalho e da Sociedade](/home/ubuntu/capitulo13_futuro_trabalho.png)
+![O Futuro do Trabalho e da Sociedade](/)
 
 ## Introduçêo: Reimaginando o Futuro Humano na Era da IA
 
@@ -9569,7 +9569,7 @@ Desenvolva plano pessoal para futuro do trabalho:
 # **CAPÍTULO 14**
 # Guia Prático de Implementaçêo
 
-![Guia Prático de Implementaçêo](/home/ubuntu/capitulo14_guia_pratico.png)
+![Guia Prático de Implementaçêo](/)
 
 ## Introduçêo: Da Teoria à Prática
 

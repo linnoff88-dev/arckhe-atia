@@ -1,15 +1,15 @@
 ï»¿# ê°Å¸âÂºê¯Â¸Â ROADMAP DE DESENVOLVIMENTO - ATIA
 
-**êÅ¡ltima atualizaêÂ§êÂ£o:** 2025-11-04
+**Última atualização:** 2025-11-04
 **Status:** Em Desenvolvimento Ativo
 
 ---
 
-## ê¢Åâ¦ COMPLETADO
+## ✅ COMPLETADO
 
-### Fase 1: FundaêÂ§êÂ£o (100%)
+### Fase 1: Fundação (100%)
 - [x] Inicializar Git
-- [x] Criar estrutura de diretêÂ³rios
+- [x] Criar estrutura de diretórios
 - [x] Desenvolver landing page (index.html)
 - [x] Criar CSS customizado (main.css)
 - [x] Desenvolver JavaScript interativo (app.js)
@@ -20,41 +20,41 @@
 
 ### Fase 2: Curadoria Inicial (25%)
 - [x] Estruturar video-references.json
-- [x] Curar vêÂ­deos CapêÂ­tulo 1 (3 vêÂ­deos)
-- [x] Curar vêÂ­deos CapêÂ­tulo 2 (3 vêÂ­deos)
-- [x] Curar vêÂ­deos CapêÂ­tulo 3 (4 vêÂ­deos)
+- [x] Curar vídeos Capítulo 1 (3 vídeos)
+- [x] Curar vídeos Capítulo 2 (3 vídeos)
+- [x] Curar vídeos Capítulo 3 (4 vídeos)
 - [x] Definir canais recomendados PT-BR e EN
 
-### Fase 3: PêÂ¡ginas de NêÂ­veis (33%)
-- [x] Criar nivel-fundamentos.html (5 capêÂ­tulos)
-- [ ] Criar nivel-aplicacao.html (5 capêÂ­tulos)
-- [ ] Criar nivel-estrategico.html (4 capêÂ­tulos)
+### Fase 3: Páginas de Níveis (33%)
+- [x] Criar nivel-fundamentos.html (5 capítulos)
+- [ ] Criar nivel-aplicacao.html (5 capítulos)
+- [ ] Criar nivel-estrategico.html (4 capítulos)
 
 ---
 
-## ê°Å¸ââ EM ANDAMENTO
+## 🔄 EM ANDAMENTO
 
-### PRêâXIMAS Aêâ¡êâ¢ES (Ordem Recomendada)
+### PRÓXIMAS AÇÕES (Ordem Recomendada)
 
-#### **1. Completar PêÂ¡ginas de NêÂ­veis** ê¢ÂÂ³
+#### **1. Completar Páginas de Níveis** ⏳
 - [ ] **nivel-aplicacao.html**
-  - Caps 6-10: GPTs, ProfissêÂµes, Marketing, Vendas, EducaêÂ§êÂ£o
+  - Caps 6-10: GPTs, Profissões, Marketing, Vendas, Educação
   - Estilo: Azul (#3B82F6)
-  - Cards com imagens e descriêÂ§êÂµes
+  - Cards com imagens e descrições
 
 - [ ] **nivel-estrategico.html**
-  - Caps 11-14: êâ°tica, ImplementaêÂ§êÂ£o, Futuro, Guia PrêÂ¡tico
+  - Caps 11-14: Ética, Implementação, Futuro, Guia Prático
   - Estilo: Roxo (#8B5CF6)
-  - Foco em lideranêÂ§a e estratêÂ©gia
+  - Foco em liderança e estratégia
 
 **Tempo estimado:** 15-20 min
 **Prioridade:** ALTA
-**Bloqueador:** NêÂ£o
+**Bloqueador:** Não
 
 ---
 
-#### **2. Dividir Manual em CapêÂ­tulos MD** ê¢ÂÂ³
-Extrair do `doc/manual_ia_oportunidades_digitais (4).md` ê¢â â 14 arquivos:
+#### **2. Dividir Manual em Capítulos MD** ⏳
+Extrair do `doc/manual_ia_oportunidades_digitais (4).md` → 14 arquivos:
 
 **Fundamentos:**
 - [ ] `content/capitulo-01-tsunami-ia.md`
@@ -63,45 +63,45 @@ Extrair do `doc/manual_ia_oportunidades_digitais (4).md` ê¢â â 14 arq
 - [ ] `content/capitulo-04-engenharia-contexto.md`
 - [ ] `content/capitulo-05-automacao-processos.md`
 
-**AplicaêÂ§êÂ£o:**
+**Aplicação:**
 - [ ] `content/capitulo-06-gpts-personalizados.md`
 - [ ] `content/capitulo-07-novas-profissoes.md`
 - [ ] `content/capitulo-08-marketing-digital.md`
 - [ ] `content/capitulo-09-vendas-automatizadas.md`
 - [ ] `content/capitulo-10-educacao-ia.md`
 
-**EstratêÂ©gico:**
+**Estratégico:**
 - [ ] `content/capitulo-11-etica-governanca.md`
 - [ ] `content/capitulo-12-implementacao-estrategica.md`
 - [ ] `content/capitulo-13-futuro-trabalho.md`
 - [ ] `content/capitulo-14-guia-pratico.md`
 
-**AêÂ§êÂµes por capêÂ­tulo:**
-1. Extrair seêÂ§êÂ£o do manual original
+**Ações por capítulo:**
+1. Extrair seção do manual original
 2. Adicionar front matter (metadata)
 3. Formatar com callouts e recursos
-4. Adicionar seêÂ§êÂ£o "Recursos Complementares" com vêÂ­deos
-5. Incluir exercêÂ­cios prêÂ¡ticos
+4. Adicionar seção "Recursos Complementares" com vídeos
+5. Incluir exercícios práticos
 
 **Tempo estimado:** 30-40 min
 **Prioridade:** ALTA
-**Bloqueador:** NêÂ£o
+**Bloqueador:** Não
 
 ---
 
-#### **3. Implementar Sistema de Leitura** ê¢ÂÂ³
-Criar `capitulo.html` (template dinêÂ¢mico):
+#### **3. Implementar Sistema de Leitura** ⏳
+Criar `capitulo.html` (template dinâmico):
 
 **Funcionalidades:**
 - [ ] Carregar Markdown via JavaScript
 - [ ] Parser com marked.js
 - [ ] Reading progress bar
-- [ ] NavegaêÂ§êÂ£o anterior/prêÂ³ximo
-- [ ] êÂndice flutuante (TOC)
-- [ ] SeêÂ§êÂµes expansêÂ­veis
-- [ ] Tooltips de glossêÂ¡rio
-- [ ] Sistema de notas do usuêÂ¡rio
-- [ ] BotêÂµes de compartilhamento
+- [ ] Navegação anterior/próximo
+- [ ] Índice flutuante (TOC)
+- [ ] Seções expansíveis
+- [ ] Tooltips de glossário
+- [ ] Sistema de notas do usuário
+- [ ] Botões de compartilhamento
 - [ ] Estimativa de tempo de leitura
 
 **Arquivos a criar:**
@@ -109,7 +109,7 @@ Criar `capitulo.html` (template dinêÂ¢mico):
 - [ ] `js/reading-progress.js`
 - [ ] `capitulo.html`
 
-**IntegraêÂ§êÂ£o:**
+**Integração:**
 - [ ] Adicionar marked.js (CDN ou local)
 - [ ] Conectar com video-references.json
 - [ ] Implementar LocalStorage para progresso
@@ -120,48 +120,48 @@ Criar `capitulo.html` (template dinêÂ¢mico):
 
 ---
 
-#### **4. Completar Curadoria de VêÂ­deos** ê¢ÂÂ³
-Buscar e adicionar vêÂ­deos para capêÂ­tulos 4-14:
+#### **4. Completar Curadoria de Vídeos** ⏳
+Buscar e adicionar vídeos para capítulos 4-14:
 
 **Pendentes:**
-- [ ] Cap 4: Engenharia de Contexto (3-4 vêÂ­deos)
-- [ ] Cap 5: AutomaêÂ§êÂ£o de Processos (3-4 vêÂ­deos)
-- [ ] Cap 6: GPTs Personalizados (3-4 vêÂ­deos)
-- [ ] Cap 7: Novas ProfissêÂµes (3-4 vêÂ­deos)
-- [ ] Cap 8: Marketing Digital (3-4 vêÂ­deos)
-- [ ] Cap 9: Vendas Automatizadas (3-4 vêÂ­deos)
-- [ ] Cap 10: EducaêÂ§êÂ£o IA (3-4 vêÂ­deos)
-- [ ] Cap 11: êâ°tica e GovernanêÂ§a (3-4 vêÂ­deos)
-- [ ] Cap 12: ImplementaêÂ§êÂ£o (3-4 vêÂ­deos)
-- [ ] Cap 13: Futuro do Trabalho (3-4 vêÂ­deos)
-- [ ] Cap 14: Guia PrêÂ¡tico (3-4 vêÂ­deos)
+- [ ] Cap 4: Engenharia de Contexto (3-4 vídeos)
+- [ ] Cap 5: Automação de Processos (3-4 vídeos)
+- [ ] Cap 6: GPTs Personalizados (3-4 vídeos)
+- [ ] Cap 7: Novas Profissões (3-4 vídeos)
+- [ ] Cap 8: Marketing Digital (3-4 vídeos)
+- [ ] Cap 9: Vendas Automatizadas (3-4 vídeos)
+- [ ] Cap 10: Educação IA (3-4 vídeos)
+- [ ] Cap 11: Ética e Governança (3-4 vídeos)
+- [ ] Cap 12: Implementação (3-4 vídeos)
+- [ ] Cap 13: Futuro do Trabalho (3-4 vídeos)
+- [ ] Cap 14: Guia Prático (3-4 vídeos)
 
-**CritêÂ©rios:**
-- Idioma: PT-BR prioritêÂ¡rio
-- DuraêÂ§êÂ£o: 8-20 min
+**Critérios:**
+- Idioma: PT-BR prioritário
+- Duração: 8-20 min
 - Qualidade: Profissional
 - Atualidade: 2023-2025
 
 **Tempo estimado:** 25-35 min
-**Prioridade:** Mêâ°DIA
-**Bloqueador:** NêÂ£o (pode ser paralelo)
+**Prioridade:** MÉDIA
+**Bloqueador:** Não (pode ser paralelo)
 
 ---
 
-## ê°Å¸âÂ® BACKLOG (Futuro)
+## 🔮 BACKLOG (Futuro)
 
-### Fase 4: Interatividade AvanêÂ§ada
-- [ ] Quizzes por capêÂ­tulo
-- [ ] Sistema de badges/gamificaêÂ§êÂ£o
+### Fase 4: Interatividade Avançada
+- [ ] Quizzes por capítulo
+- [ ] Sistema de badges/gamificação
 - [ ] Certificado digital
-- [ ] Sistema de notas avanêÂ§ado
+- [ ] Sistema de notas avançado
 - [ ] Modo dark/light toggle
-- [ ] Busca global de conteêÂºdo
+- [ ] Busca global de conteúdo
 - [ ] Favoritos e bookmarks
 
-### Fase 5: ConteêÂºdo Complementar
+### Fase 5: Conteúdo Complementar
 - [ ] Criar PDFs para download
-- [ ] Templates prêÂ¡ticos
+- [ ] Templates práticos
 - [ ] Checklists interativos
 - [ ] 100 prompts library
 - [ ] Casos de estudo reais
@@ -173,69 +173,69 @@ Buscar e adicionar vêÂ­deos para capêÂ­tulos 4-14:
 - [ ] Install prompt
 
 ### Fase 7: Comunidade
-- [ ] IntegraêÂ§êÂ£o Discord/Slack
-- [ ] FêÂ³rum por capêÂ­tulo
-- [ ] ComentêÂ¡rios (Disqus)
+- [ ] Integração Discord/Slack
+- [ ] Fórum por capítulo
+- [ ] Comentários (Disqus)
 - [ ] Newsletter
 
 ---
 
-## ê°Å¸âÅ  Mêâ°TRICAS DE PROGRESSO
+## 📊 MÉTRICAS DE PROGRESSO
 
-### PêÂ¡ginas Principais
+### Páginas Principais
 - [x] Landing page (100%)
-- [x] NêÂ­vel Fundamentos (100%)
-- [ ] NêÂ­vel AplicaêÂ§êÂ£o (0%)
-- [ ] NêÂ­vel EstratêÂ©gico (0%)
-- [ ] Template CapêÂ­tulo (0%)
+- [x] Nível Fundamentos (100%)
+- [ ] Nível Aplicação (0%)
+- [ ] Nível Estratégico (0%)
+- [ ] Template Capítulo (0%)
 
-### ConteêÂºdo
-- [ ] CapêÂ­tulos MD: 0/14 (0%)
-- [ ] VêÂ­deos curados: 3/14 (21%)
+### Conteúdo
+- [ ] Capítulos MD: 0/14 (0%)
+- [ ] Vídeos curados: 3/14 (21%)
 - [ ] Downloads criados: 0/14 (0%)
 
 ### Features
-- [x] NavegaêÂ§êÂ£o responsiva (100%)
+- [x] Navegação responsiva (100%)
 - [x] Design system (100%)
-- [x] AnimaêÂ§êÂµes scroll (100%)
+- [x] Animações scroll (100%)
 - [ ] Sistema leitura MD (0%)
 - [ ] Progress tracking (30%)
-- [ ] GamificaêÂ§êÂ£o (0%)
+- [ ] Gamificação (0%)
 
 ### Deploy
 - [x] GitHub Repository (100%)
 - [x] GitHub Pages (100%)
-- [ ] DomêÂ­nio customizado (0%)
+- [ ] Domínio customizado (0%)
 - [ ] Analytics (0%)
 
 ---
 
-## ê°Å¸Å½Â¯ MARCOS (MILESTONES)
+## 🎯 MARCOS (MILESTONES)
 
-### Milestone 1: MVP NavegêÂ¡vel ê¢Åâ¦
-**Meta:** Site navegêÂ¡vel com estrutura completa
+### Milestone 1: MVP Navegável ✅
+**Meta:** Site navegável com estrutura completa
 **Status:** 80% completo
 **Faltam:**
-- 2 pêÂ¡ginas de nêÂ­veis
+- 2 páginas de níveis
 
-### Milestone 2: ConteêÂºdo Completo ê¢ÂÂ³
-**Meta:** Todos os 14 capêÂ­tulos acessêÂ­veis
+### Milestone 2: Conteúdo Completo ⏳
+**Meta:** Todos os 14 capítulos acessíveis
 **Status:** 0% completo
 **Precisa:**
 - Dividir manual em MDs
 - Implementar sistema de leitura
-- Completar vêÂ­deos
+- Completar vídeos
 
-### Milestone 3: ExperiêÂªncia Rica ê¢ÂÂ³
+### Milestone 3: Experiência Rica ⏳
 **Meta:** Features interativas funcionando
 **Status:** 20% completo
 **Precisa:**
 - Quizzes
-- GamificaêÂ§êÂ£o
+- Gamificação
 - Certificado
 
-### Milestone 4: LanêÂ§amento PêÂºblico ê¢ÂÂ³
-**Meta:** Marketing e divulgaêÂ§êÂ£o
+### Milestone 4: Lançamento Público ⏳
+**Meta:** Marketing e divulgação
 **Status:** 0% completo
 **Precisa:**
 - Tudo anterior completo
@@ -244,7 +244,7 @@ Buscar e adicionar vêÂ­deos para capêÂ­tulos 4-14:
 
 ---
 
-## ê°Å¸Å¡â¬ COMANDOS êÅ¡TEIS
+## 🚀 COMANDOS ÚTEIS
 
 ### Git
 ```bash
@@ -252,10 +252,10 @@ Buscar e adicionar vêÂ­deos para capêÂ­tulos 4-14:
 cd /c/Users/neima/projetosCC/ATIA
 git status
 
-# Commit rêÂ¡pido
-git add . && git commit -m "feat: descriêÂ§êÂ£o" && git push
+# Commit rápido
+git add . && git commit -m "feat: descrição" && git push
 
-# Ver histêÂ³rico
+# Ver histórico
 git log --oneline
 ```
 
@@ -271,7 +271,7 @@ start index.html
 ```
 
 ### URLs Importantes
-- **RepositêÂ³rio:** https://github.com/linnoff88-dev/ITIA
+- **Repositório:** https://github.com/linnoff88-dev/ITIA
 - **Site:** https://linnoff88-dev.github.io/arckhe-atia/
 - **Fundamentos:** https://linnoff88-dev.github.io/arckhe-atia/
 
@@ -279,14 +279,14 @@ start index.html
 
 ## ê°Å¸âÂ NOTAS
 
-### DecisêÂµes TêÂ©cnicas
+### Decisões Técnicas
 - **Framework:** Vanilla JS (sem React/Vue)
 - **CSS:** Tailwind CDN + Custom CSS
 - **Markdown:** marked.js para parsing
 - **Storage:** LocalStorage para progresso
 - **Deploy:** GitHub Pages (free)
 
-### PadrêÂµes de CêÂ³digo
+### Padrões de Código
 - Mobile-first design
 - Semantic HTML5
 - Acessibilidade WCAG 2.1 AA
@@ -300,22 +300,22 @@ start index.html
 
 ---
 
-## ê¢Å¡Â¡ MODO RêÂPIDO (YOLO)
+## ⚡ MODO RÁPIDO (YOLO)
 
-**Status:** ATIVADO ê°Å¸Å¡â¬
+**Status:** ATIVADO 🚀
 
 Quando ativado:
-- ê¢Åâ¦ NêÂ£o pedir confirmaêÂ§êÂµes
-- ê¢Åâ¦ Executar tarefas em sequêÂªncia
-- ê¢Åâ¦ Commits automêÂ¡ticos
-- ê¢Åâ¦ Push apêÂ³s cada milestone
+- ✅ Não pedir confirmações
+- ✅ Executar tarefas em sequência
+- ✅ Commits automáticos
+- ✅ Push após cada milestone
 
 **Para retomar de onde parou:**
 1. Ler este arquivo
-2. Ver seêÂ§êÂ£o "EM ANDAMENTO"
-3. Continuar da primeira tarefa nêÂ£o marcada
+2. Ver seção "EM ANDAMENTO"
+3. Continuar da primeira tarefa não marcada
 
 ---
 
-**êÅ¡ltima sessêÂ£o:** 2025-11-04
-**PrêÂ³xima aêÂ§êÂ£o:** Criar nivel-aplicacao.html e nivel-estrategico.html
+**Última sessão:** 2025-11-04
+**Próxima ação:** Criar nivel-aplicacao.html e nivel-estrategico.html

@@ -4,9 +4,9 @@
 
 > **Do Tsunami Tecnológico às Novas Profissões: Curso Completo de IA Aplicada**
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Ativo-brightgreen)](https://linnoff88-dev.github.io/arckhe-atia/ATIA/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Ativo-brightgreen)](https://linnoff88-dev.github.io/arckhe-atia/)
 [![Licença](https://img.shields.io/badge/Licença-MIT-blue.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellow)](https://github.com/linnoff88-dev/ATIA)
+[![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellow)](https://github.com/linnoff88-dev/arckhe-atia)
 
 ---
 
@@ -52,13 +52,13 @@ Baseado no manual "A Tsunami da Inteligência Artificial e as Novas Oportunidade
 ## 🚀 Acesso ao Curso
 
 ### 🌐 Online (GitHub Pages)
-**[Acessar Curso →](https://linnoff88-dev.github.io/arckhe-atia/ATIA/)**
+**[Acessar Curso →](https://linnoff88-dev.github.io/arckhe-atia/)**
 
 ### 💻 Local
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/linnoff88-dev/ATIA.git
+git clone https://github.com/linnoff88-dev/arckhe-atia.git
 cd ATIA
 ```
 
@@ -222,7 +222,7 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 
 <div align="center">
 
-**[🚀 Começar Curso](https://linnoff88-dev.github.io/arckhe-atia/ATIA/)** | **[📖 Documentação](docs/)** | **[🐛 Reportar Bug](https://github.com/linnoff88-dev/ATIA/issues)**
+**[🚀 Começar Curso](https://linnoff88-dev.github.io/arckhe-atia/)** | **[📖 Documentação](docs/)** | **[🐛 Reportar Bug](https://github.com/linnoff88-dev/arckhe-atia/issues)**
 
 ---
 
@@ -233,7 +233,7 @@ Feito com ❤️ por [linnoff88-dev](https://github.com/linnoff88-dev) | Powered
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-atia/cursos/2-atia-oportunidades-digitais-com-ia/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-atia/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-atia/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-atia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-atia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-atia/)
 <!-- /arckhe-backlink:v1 -->
