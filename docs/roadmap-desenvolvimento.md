@@ -1,4 +1,4 @@
-ï»¿# ê°Å¸âÂºê¯Â¸Â ROADMAP DE DESENVOLVIMENTO - ATIA
+# 🗺️ ROADMAP DE DESENVOLVIMENTO - ATIA
 
 **Última atualização:** 2025-11-04
 **Status:** Em Desenvolvimento Ativo
@@ -272,12 +272,12 @@ start index.html
 
 ### URLs Importantes
 - **Repositório:** https://github.com/linnoff88-dev/ITIA
-- **Site:** https://linnoff88-dev.github.io/arckhe-atia/
-- **Fundamentos:** https://linnoff88-dev.github.io/arckhe-atia/
+- **Site:** https://linnoff88-dev.github.io/arckhe-atia/ITIA/
+- **Fundamentos:** https://linnoff88-dev.github.io/arckhe-atia/ITIA/nivel-fundamentos.html
 
 ---
 
-## ê°Å¸âÂ NOTAS
+## 📝 NOTAS
 
 ### Decisões Técnicas
 - **Framework:** Vanilla JS (sem React/Vue)
